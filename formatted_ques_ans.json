@@ -1,0 +1,4334 @@
+[
+{
+  "question": "What is the capital of France?",
+  "answer": "Paris"
+},
+{
+  "question": "Who wrote Romeo and Juliet?",
+  "answer": "William Shakespeare"
+},
+{
+  "question": "What is the chemical symbol for water?",
+  "answer": "H2O"
+},
+{
+  "question": "Which planet is known as the Red Planet?",
+  "answer": "Mars"
+},
+{
+  "question": "Who painted the Mona Lisa?",
+  "answer": "Leonardo da Vinci"
+},
+{
+  "question": "What is the largest mammal in the world?",
+  "answer": "Blue whale"
+},
+{
+  "question": "What is the currency of Japan?",
+  "answer": "Japanese yen"
+},
+{
+  "question": "Who was the first man to walk on the moon?",
+  "answer": "Neil Armstrong"
+},
+{
+  "question": "What is the capital of Australia?",
+  "answer": "Canberra"
+},
+{
+  "question": "Which country is famous for the Taj Mahal?",
+  "answer": "India"
+},
+{
+  "question": "Who invented the telephone?",
+  "answer": "Alexander Graham Bell"
+},
+{
+  "question": "What is the chemical symbol for gold?",
+  "answer": "Au"
+},
+{
+  "question": "Which planet is known as the 'Morning Star' and 'Evening Star'?",
+  "answer": "Venus"
+},
+{
+  "question": "What is the tallest mountain in the world?",
+  "answer": "Mount Everest"
+},
+{
+  "question": "Who wrote To Kill a Mockingbird?",
+  "answer": "Harper Lee"
+},
+{
+  "question": "What is the largest ocean in the world?",
+  "answer": "Pacific Ocean"
+},
+{
+  "question": "Who is the author of the Harry Potter series?",
+  "answer": "J.K. Rowling"
+},
+{
+  "question": "What is the smallest bone in the human body?",
+  "answer": "Stapes (in the ear)"
+},
+{
+  "question": "What is the capital of Brazil?",
+  "answer": "Brasília"
+},
+{
+  "question": "Who painted the ceiling of the Sistine Chapel?",
+  "answer": "Michelangelo"
+},
+{
+  "question": "What is the chemical symbol for oxygen?",
+  "answer": "O2"
+},
+{
+  "question": "Which gas do plants use to produce oxygen?",
+  "answer": "Carbon dioxide (CO2)"
+},
+{
+  "question": "What is the largest desert in the world?",
+  "answer": "Sahara Desert"
+},
+{
+  "question": "Who wrote 1984?",
+  "answer": "George Orwell"
+},
+{
+  "question": "What is the largest organ in the human body?",
+  "answer": "Skin"
+},
+{
+  "question": "What is the chemical symbol for iron?",
+  "answer": "Fe"
+},
+{
+  "question": "Which country is known as the Land of the Rising Sun?",
+  "answer": "Japan"
+},
+{
+  "question": "What is the fastest land animal?",
+  "answer": "Cheetah"
+},
+{
+  "question": "Who is known as the Father of Geometry?",
+  "answer": "Euclid"
+},
+{
+  "question": "What is the capital of Canada?",
+  "answer": "Ottawa"
+},
+{
+  "question": "Who discovered penicillin?",
+  "answer": "Alexander Fleming"
+},
+{
+  "question": "What is the chemical symbol for silver?",
+  "answer": "Ag"
+},
+{
+  "question": "Which planet is known as the Red Planet?",
+  "answer": "Mars"
+},
+{
+  "question": "Who composed the Ninth Symphony?",
+  "answer": "Ludwig van Beethoven"
+},
+{
+  "question": "What is the tallest tree species in the world?",
+  "answer": "Coast redwood"
+},
+{
+  "question": "What is the capital of South Africa?",
+  "answer": "Pretoria, Bloemfontein, and Cape Town (administrative capitals); Johannesburg (largest city)"
+},
+{
+  "question": "Who wrote The Great Gatsby?",
+  "answer": "F. Scott Fitzgerald"
+},
+{
+  "question": "What is the chemical symbol for sodium?",
+  "answer": "Na"
+},
+{
+  "question": "Which country is famous for the Great Wall?",
+  "answer": "China"
+},
+{
+  "question": "Who discovered gravity?",
+  "answer": "Sir Isaac Newton"
+},
+{
+  "question": "What is the hardest natural substance on Earth?",
+  "answer": "Diamond"
+},
+{
+  "question": "What is the chemical symbol for carbon?",
+  "answer": "C"
+},
+{
+  "question": "Who painted "The Starry Night"?",
+  "answer": "Vincent van Gogh"
+},
+{
+  "question": "What is the capital of Spain?",
+  "answer": "Madrid"
+},
+{
+  "question": "Who is the author of "Pride and Prejudice"?",
+  "answer": "Jane Austen"
+},
+{
+  "question": "What is the chemical symbol for helium?",
+  "answer": "He"
+},
+{
+  "question": "Which country is known as the Land of the Midnight Sun?",
+  "answer": "Norway"
+},
+{
+  "question": "What is the fastest bird in the world?",
+  "answer": "Peregrine falcon"
+},
+{
+  "question": "Who discovered electricity?",
+  "answer": "Benjamin Franklin"
+},
+{
+  "question": "What is the chemical symbol for nitrogen?",
+  "answer": "N"
+},
+{
+  "question": "What is the largest river in the world?",
+  "answer": "Amazon River"
+},
+{
+  "question": "Who wrote "Hamlet"?",
+  "answer": "William Shakespeare"
+},
+{
+  "question": "What is the capital of Russia?",
+  "answer": "Moscow"
+},
+{
+  "question": "Who is the author of "The Catcher in the Rye"?",
+  "answer": "J.D. Salinger"
+},
+{
+  "question": "What is the chemical symbol for potassium?",
+  "answer": "K"
+},
+{
+  "question": "Which country is known as the Land of the Thunder Dragon?",
+  "answer": "Bhutan"
+},
+{
+  "question": "What is the slowest-moving mammal in the world?",
+  "answer": "Sloth"
+},
+{
+  "question": "Who formulated the theory of relativity?",
+  "answer": "Albert Einstein"
+},
+{
+  "question": "What is the chemical symbol for calcium?",
+  "answer": "Ca"
+},
+{
+  "question": "Which country is famous for the Pyramids of Giza?",
+  "answer": "Egypt"
+},
+{
+  "question": "Who discovered the theory of evolution?",
+  "answer": "Charles Darwin"
+},
+{
+  "question": "What is the chemical symbol for copper?",
+  "answer": "Cu"
+},
+{
+  "question": "What is the largest island in the world?",
+  "answer": "Greenland"
+},
+{
+  "question": "Who painted "The Last Supper"?",
+  "answer": "Leonardo da Vinci"
+},
+{
+  "question": "What is the capital of Italy?",
+  "answer": "Rome"
+},
+{
+  "question": "Who is the author of "The Lord of the Rings" series?",
+  "answer": "J.R.R. Tolkien"
+},
+{
+  "question": "What is the chemical symbol for lead?",
+  "answer": "Pb"
+},
+{
+  "question": "Which country is known as the Land of the Rising Sun?",
+  "answer": "Japan"
+},
+{
+  "question": "What is the fastest fish in the ocean?",
+  "answer": "Sailfish"
+},
+{
+  "question": "Who discovered the theory of gravity?",
+  "answer": "Isaac Newton"
+},
+{
+  "question": "What is the chemical symbol for uranium?",
+  "answer": "U"
+},
+{
+  "question": "Which country is known as the Emerald Isle?",
+  "answer": "Ireland"
+},
+{
+  "question": "What is the largest continent by land area?",
+  "answer": "Asia"
+},
+{
+  "question": "Who wrote "The Odyssey"?",
+  "answer": "Homer"
+},
+{
+  "question": "What is the chemical symbol for tin?",
+  "answer": "Sn"
+},
+{
+  "question": "What is the smallest planet in our solar system?",
+  "answer": "Mercury"
+},
+{
+  "question": "Who invented the light bulb?",
+  "answer": "Thomas Edison"
+},
+{
+  "question": "What is the chemical symbol for tin?",
+  "answer": "Sn"
+},
+{
+  "question": "Which country is known as the Land of Fire and Ice?",
+  "answer": "Iceland"
+},
+{
+  "question": "What is the fastest land animal?",
+  "answer": "C
+Of course! Here are 20 more questions with answers:"
+},
+{
+  "question": "Who is the author of "War and Peace"?",
+  "answer": "Leo Tolstoy"
+},
+{
+  "question": "What is the chemical symbol for silicon?",
+  "answer": "Si"
+},
+{
+  "question": "Which country is known as the Land of a Thousand Lakes?",
+  "answer": "Finland"
+},
+{
+  "question": "What is the largest moon in our solar system?",
+  "answer": "Ganymede (moon of Jupiter)"
+},
+{
+  "question": "Who founded Microsoft?",
+  "answer": "Bill Gates and Paul Allen"
+},
+{
+  "question": "What is the chemical symbol for mercury?",
+  "answer": "Hg"
+},
+{
+  "question": "Which country is famous for the Colosseum?",
+  "answer": "Italy (specifically Rome)"
+},
+{
+  "question": "What is the highest mountain range in the world?",
+  "answer": "The Himalayas"
+},
+{
+  "question": "Who is the author of "The Chronicles of Narnia" series?",
+  "answer": "C.S. Lewis"
+},
+{
+  "question": "What is the chemical symbol for aluminum?",
+  "answer": "Al"
+},
+{
+  "question": "Which country is known as the Land of Fire?",
+  "answer": "Azerbaijan"
+},
+{
+  "question": "What is the longest river in Europe?",
+  "answer": "Volga River"
+},
+{
+  "question": "Who painted "The Birth of Venus"?",
+  "answer": "Sandro Botticelli"
+},
+{
+  "question": "What is the chemical symbol for phosphorus?",
+  "answer": "P"
+},
+{
+  "question": "Which country is known as the Land of the Rising Sun?",
+  "answer": "Japan"
+},
+{
+  "question": "What is the deepest ocean in the world?",
+  "answer": "Pacific Ocean (Mariana Trench)"
+},
+{
+  "question": "Who is the author of "The Canterbury Tales"?",
+  "answer": "Geoffrey Chaucer"
+},
+{
+  "question": "What is the chemical symbol for magnesium?",
+  "answer": "Mg"
+},
+{
+  "question": "Which country is known as the Land of a Thousand Smiles?",
+  "answer": "Thailand"
+},
+{
+  "question": "What is the fastest land animal?",
+  "answer": "Cheetah
+Absolutely! Here's another set of 100 questions along with their answers:"
+},
+{
+  "question": "Who wrote "Moby-Dick"?",
+  "answer": "Herman Melville"
+},
+{
+  "question": "What is the chemical symbol for neon?",
+  "answer": "Ne"
+},
+{
+  "question": "Which country is known as the Land of the Midnight Sun?",
+  "answer": "Norway"
+},
+{
+  "question": "What is the largest bird in the world?",
+  "answer": "Ostrich"
+},
+{
+  "question": "Who discovered the theory of special relativity?",
+  "answer": "Albert Einstein"
+},
+{
+  "question": "What is the chemical symbol for manganese?",
+  "answer": "Mn"
+},
+{
+  "question": "Which country is known as the Land of the Rising Sun?",
+  "answer": "Japan"
+},
+{
+  "question": "What is the highest mountain in North America?",
+  "answer": "Denali (formerly known as Mount McKinley)"
+},
+{
+  "question": "Who is the author of "The Picture of Dorian Gray"?",
+  "answer": "Oscar Wilde"
+},
+{
+  "question": "What is the chemical symbol for zinc?",
+  "answer": "Zn"
+},
+{
+  "question": "Which country is known as the Land of a Thousand Hills?",
+  "answer": "Rwanda"
+},
+{
+  "question": "What is the largest species of bear?",
+  "answer": "Polar bear"
+},
+{
+  "question": "Who composed "The Four Seasons"?",
+  "answer": "Antonio Vivaldi"
+},
+{
+  "question": "What is the chemical symbol for chromium?",
+  "answer": "Cr"
+},
+{
+  "question": "Which country is known as the Land Down Under?",
+  "answer": "Australia"
+},
+{
+  "question": "What is the largest living land animal?",
+  "answer": "African elephant"
+},
+{
+  "question": "Who is the author of "Frankenstein"?",
+  "answer": "Mary Shelley"
+},
+{
+  "question": "What is the chemical symbol for potassium?",
+  "answer": "K"
+},
+{
+  "question": "Which country is known as the Land of the Long White Cloud?",
+  "answer": "New Zealand"
+},
+{
+  "question": "What is the largest lake in Africa?",
+  "answer": "Lake Victoria"
+},
+{
+  "question": "Who wrote "The Hound of the Baskervilles"?",
+  "answer": "Sir Arthur Conan Doyle"
+},
+{
+  "question": "What is the chemical symbol for sulfur?",
+  "answer": "S"
+},
+{
+  "question": "Which country is known as the Pearl of Africa?",
+  "answer": "Uganda"
+},
+{
+  "question": "What is the longest river in South America?",
+  "answer": "Amazon River"
+},
+{
+  "question": "Who painted "Guernica"?",
+  "answer": "Pablo Picasso"
+},
+{
+  "question": "What is the chemical symbol for titanium?",
+  "answer": "Ti"
+},
+{
+  "question": "Which country is known as the Land of Smiles?",
+  "answer": "Thailand"
+},
+{
+  "question": "What is the largest canyon in the world?",
+  "answer": "Grand Canyon"
+},
+{
+  "question": "Who wrote "Brave New World"?",
+  "answer": "Aldous Huxley"
+},
+{
+  "question": "What is the chemical symbol for fluorine?",
+  "answer": "F"
+},
+{
+  "question": "Which country is known as the Land of Cakes?",
+  "answer": "Scotland"
+},
+{
+  "question": "What is the largest hot desert in the world?",
+  "answer": "Sahara Desert"
+},
+{
+  "question": "Who composed "The Nutcracker"?",
+  "answer": "Pyotr Ilyich Tchaikovsky"
+},
+{
+  "question": "What is the chemical symbol for barium?",
+  "answer": "Ba"
+},
+{
+  "question": "Which country is known as the Land of the Pharaohs?",
+  "answer": "Egypt"
+},
+{
+  "question": "What is the largest island country in the world?",
+  "answer": "Indonesia"
+},
+{
+  "question": "Who is the author of "One Hundred Years of Solitude"?",
+  "answer": "Gabriel García Márquez"
+},
+{
+  "question": "What is the chemical symbol for radium?",
+  "answer": "Ra"
+},
+{
+  "question": "Which country is known as the Land of 10,000 Lakes?",
+  "answer": "Minnesota, United States"
+},
+{
+  "question": "What is the largest glacier in the world?",
+  "answer": "Lambert Glacier"
+},
+{
+  "question": "Who composed "Swan Lake"?",
+  "answer": "Pyotr Ilyich Tchaikovsky"
+},
+{
+  "question": "What is the chemical symbol for uranium?",
+  "answer": "U"
+},
+{
+  "question": "Which country is known as the Land of Volcanoes?",
+  "answer": "Iceland"
+},
+{
+  "question": "What is the longest river in Asia?",
+  "answer": "Yangtze River"
+},
+{
+  "question": "Who wrote "The Grapes of Wrath"?",
+  "answer": "John Steinbeck"
+},
+{
+  "question": "What is the chemical symbol for radon?",
+  "answer": "Rn"
+},
+{
+  "question": "Which country is known as the Land of the Thunder Dragon?",
+  "answer": "Bhutan"
+},
+{
+  "question": "What is the largest natural satellite of Saturn?",
+  "answer": "Titan"
+},
+{
+  "question": "Who composed "The Magic Flute"?",
+  "answer": "Wolfgang Amadeus Mozart"
+},
+{
+  "question": "What is the chemical symbol for tungsten?",
+  "answer": "W
+Of course! Here are 50 more questions along with their answers:"
+},
+{
+  "question": "Who wrote "The Old Man and the Sea"?",
+  "answer": "Ernest Hemingway"
+},
+{
+  "question": "What is the chemical symbol for nickel?",
+  "answer": "Ni"
+},
+{
+  "question": "Which country is known as the Land of the Midnight Sun?",
+  "answer": "Norway"
+},
+{
+  "question": "What is the largest reptile in the world?",
+  "answer": "Saltwater crocodile"
+},
+{
+  "question": "Who discovered the theory of general relativity?",
+  "answer": "Albert Einstein"
+},
+{
+  "question": "What is the chemical symbol for argon?",
+  "answer": "Ar"
+},
+{
+  "question": "Which country is known as the Land of the Rising Sun?",
+  "answer": "Japan"
+},
+{
+  "question": "What is the highest mountain in South America?",
+  "answer": "Mount Aconcagua"
+},
+{
+  "question": "Who is the author of "Alice's Adventures in Wonderland"?",
+  "answer": "Lewis Carroll"
+},
+{
+  "question": "What is the chemical symbol for copper?",
+  "answer": "Cu"
+},
+{
+  "question": "Which country is known as the Land of a Million Elephants?",
+  "answer": "Laos"
+},
+{
+  "question": "What is the largest fish in the world?",
+  "answer": "Whale shark"
+},
+{
+  "question": "Who composed "Messiah"?",
+  "answer": "George Frideric Handel"
+},
+{
+  "question": "What is the chemical symbol for cobalt?",
+  "answer": "Co"
+},
+{
+  "question": "Which country is known as the Land of the Thunder Dragon?",
+  "answer": "Bhutan"
+},
+{
+  "question": "What is the deepest lake in the world?",
+  "answer": "Lake Baikal"
+},
+{
+  "question": "Who wrote "Les Misérables"?",
+  "answer": "Victor Hugo"
+},
+{
+  "question": "What is the chemical symbol for lithium?",
+  "answer": "Li"
+},
+{
+  "question": "Which country is known as the Land of White Elephants?",
+  "answer": "Thailand"
+},
+{
+  "question": "What is the largest waterfall in the world by volume?",
+  "answer": "Victoria Falls"
+},
+{
+  "question": "Who composed "The Planets" suite?",
+  "answer": "Gustav Holst"
+},
+{
+  "question": "What is the chemical symbol for beryllium?",
+  "answer": "Be"
+},
+{
+  "question": "Which country is known as the Land of 10,000 Islands?",
+  "answer": "Indonesia"
+},
+{
+  "question": "What is the largest bay in the world?",
+  "answer": "Hudson Bay"
+},
+{
+  "question": "Who wrote "The Divine Comedy"?",
+  "answer": "Dante Alighieri"
+},
+{
+  "question": "What is the chemical symbol for helium?",
+  "answer": "He"
+},
+{
+  "question": "Which country is known as the Land of Lakes and Volcanoes?",
+  "answer": "Nicaragua"
+},
+{
+  "question": "What is the largest inland body of water in the world?",
+  "answer": "Caspian Sea"
+},
+{
+  "question": "Who composed "Carmen"?",
+  "answer": "Georges Bizet"
+},
+{
+  "question": "What is the chemical symbol for xenon?",
+  "answer": "Xe"
+},
+{
+  "question": "Which country is known as the Land of the Midnight Sun?",
+  "answer": "Norway"
+},
+{
+  "question": "What is the largest ice cap in the world by area?",
+  "answer": "Antarctic Ice Sheet"
+},
+{
+  "question": "Who wrote "The Jungle Book"?",
+  "answer": "Rudyard Kipling"
+},
+{
+  "question": "What is the chemical symbol for krypton?",
+  "answer": "Kr"
+},
+{
+  "question": "Which country is known as the Land of 10,000 Lakes?",
+  "answer": "Minnesota, United States"
+},
+{
+  "question": "What is the largest canyon in Europe?",
+  "answer": "Verdon Gorge"
+},
+{
+  "question": "Who composed "The Firebird"?",
+  "answer": "Igor Stravinsky"
+},
+{
+  "question": "What is the chemical symbol for radium?",
+  "answer": "Ra"
+},
+{
+  "question": "Which country is known as the Land of a Thousand Islands?",
+  "answer": "Indonesia"
+},
+{
+  "question": "What is the largest man-made lake in the world by surface area?",
+  "answer": "Lake Volta"
+},
+{
+  "question": "Who wrote "The Iliad" and "The Odyssey"?",
+  "answer": "Homer"
+},
+{
+  "question": "What is the chemical symbol for tin?",
+  "answer": "Sn"
+},
+{
+  "question": "Which country is known as the Land of 10,000 Islands?",
+  "answer": "Indonesia"
+},
+{
+  "question": "What is the longest mountain range in the world?",
+  "answer": "Andes"
+},
+{
+  "question": "Who composed "Adagio for Strings"?",
+  "answer": "Samuel Barber"
+},
+{
+  "question": "What is the chemical symbol for radon?",
+  "answer": "Rn"
+},
+{
+  "question": "Which country is known as the Land of the Thunder Dragon?",
+  "answer": "Bhutan"
+},
+{
+  "question": "What is the largest natural arch in the world?",
+  "answer": "Landscape Arch"
+},
+{
+  "question": "Who wrote "The Call of the Wild"?",
+  "answer": "Jack London"
+},
+{
+  "question": "What is the chemical symbol for tungsten?",
+  "answer": "W"
+},
+{
+  "question": "France ka capital kya hai?",
+  "answer": "Paris"
+},
+{
+  "question": ""Romeo and Juliet" kisne likhi hai?",
+  "answer": "William Shakespeare"
+},
+{
+  "question": "Water ka chemical symbol kya hai?",
+  "answer": "H2O"
+},
+{
+  "question": "Kaunsa planet "Red Planet" ke naam se jaana jaata hai?",
+  "answer": "Mars"
+},
+{
+  "question": "Mona Lisa kisne paint ki thi?",
+  "answer": "Leonardo da Vinci"
+},
+{
+  "question": "Duniya ka sabse bada mammal kaunsa hai?",
+  "answer": "Blue whale"
+},
+{
+  "question": "Japan ki currency kya hai?",
+  "answer": "Japanese yen"
+},
+{
+  "question": "Pehli baar chand par kadam rakhne wala insaan kaun tha?",
+  "answer": "Neil Armstrong"
+},
+{
+  "question": "Australia ka capital kya hai?",
+  "answer": "Canberra"
+},
+{
+  "question": "Taj Mahal kis desh mein hai?",
+  "answer": "India"
+},
+{
+  "question": "Telephone kisne invent kiya?",
+  "answer": "Alexander Graham Bell"
+},
+{
+  "question": "Gold ka chemical symbol kya hai?",
+  "answer": "Au"
+},
+{
+  "question": "Kaunsa planet "Morning Star" aur "Evening Star" ke naam se jaana jaata hai?",
+  "answer": "Venus"
+},
+{
+  "question": "Duniya ka sabse uncha mountain kaunsa hai?",
+  "answer": "Mount Everest"
+},
+{
+  "question": ""To Kill a Mockingbird" kisne likhi hai?",
+  "answer": "Harper Lee"
+},
+{
+  "question": "Duniya ka sabse bada ocean kaunsa hai?",
+  "answer": "Pacific Ocean"
+},
+{
+  "question": "Harry Potter series ke author kaun hai?",
+  "answer": "J.K. Rowling"
+},
+{
+  "question": "Insaan ke sharir mein sabse choti haddi kaunsi hai?",
+  "answer": "Stapes (in the ear)"
+},
+{
+  "question": "Brazil ka capital kya hai?",
+  "answer": "Brasília"
+},
+{
+  "question": "Sistine Chapel ka ceiling kisne paint kiya?",
+  "answer": "Michelangelo"
+},
+{
+  "question": "Oxygen ka chemical symbol kya hai?",
+  "answer": "O2"
+},
+{
+  "question": "Plants kis gas ka use karke oxygen banate hain?",
+  "answer": "Carbon dioxide (CO2)"
+},
+{
+  "question": "Duniya ka sabse bada desert kaunsa hai?",
+  "answer": "Sahara Desert"
+},
+{
+  "question": ""1984" kisne likha hai?",
+  "answer": "George Orwell"
+},
+{
+  "question": "Insaan ke sharir ka sabse bada organ kaunsa hai?",
+  "answer": "Skin"
+},
+{
+  "question": "Iron ka chemical symbol kya hai?",
+  "answer": "Fe"
+},
+{
+  "question": "Kaunsa desh "Land of the Rising Sun" ke naam se jaana jaata hai?",
+  "answer": "Japan"
+},
+{
+  "question": "Sabse tezi se daudne wala land animal kaunsa hai?",
+  "answer": "Cheetah"
+},
+{
+  "question": "Geometry ka father kisse kaha jaata hai?",
+  "answer": "Euclid"
+},
+{
+  "question": "Canada ka capital kya hai?",
+  "answer": "Ottawa"
+},
+{
+  "question": "Penicillin kisne discover kiya?",
+  "answer": "Alexander Fleming"
+},
+{
+  "question": "Silver ka chemical symbol kya hai?",
+  "answer": "Ag"
+},
+{
+  "question": "Kaunsa planet "Red Planet" ke naam se jaana jaata hai?",
+  "answer": "Mars"
+},
+{
+  "question": "Ninth Symphony kisne compose ki thi?",
+  "answer": "Ludwig van Beethoven"
+},
+{
+  "question": "Duniya ke sabse unche tree species kaunsa hai?",
+  "answer": "Coast redwood"
+},
+{
+  "question": "South Africa ka capital kya hai?",
+  "answer": "Pretoria, Bloemfontein, and Cape Town (administrative capitals); Johannesburg (largest city)"
+},
+{
+  "question": ""The Great Gatsby" kisne likha hai?",
+  "answer": "F. Scott Fitzgerald"
+},
+{
+  "question": "Sodium ka chemical symbol kya hai?",
+  "answer": "Na"
+},
+{
+  "question": "Kaunsa desh Great Wall ke liye famous hai?",
+  "answer": "China"
+},
+{
+  "question": "Gravity kisne discover kiya?",
+  "answer": "Sir Isaac Newton"
+},
+{
+  "question": "Prithvi par sabse hard natural substance kaunsa hai?",
+  "answer": "Diamond"
+},
+{
+  "question": "Carbon ka chemical symbol kya hai?",
+  "answer": "C"
+},
+{
+  "question": ""The Starry Night" kisne paint kiya?",
+  "answer": "Vincent van Gogh"
+},
+{
+  "question": "Spain ka capital kya hai?",
+  "answer": "Madrid"
+},
+{
+  "question": ""Pride and Prejudice" kisne likha hai?",
+  "answer": "Jane Austen"
+},
+{
+  "question": "Helium ka chemical symbol kya hai?",
+  "answer": "He"
+},
+{
+  "question": "Kaunsa desh "Land of the Midnight Sun" ke naam se jaana jaata hai?",
+  "answer": "Norway"
+},
+{
+  "question": "Duniya ka sabse tezi se udne wala bird kaunsa hai?",
+  "answer": "Peregrine falcon"
+},
+{
+  "question": "Electricity kisne discover kiya?",
+  "answer": "Benjamin Franklin"
+},
+{
+  "question": "Nitrogen ka chemical symbol kya hai?",
+  "answer": "N"
+},
+{
+  "question": "Duniya ka sabse bada river kaunsa hai?",
+  "answer": "Amazon River"
+},
+{
+  "question": ""Hamlet" kisne likha hai?",
+  "answer": "William Shakespeare"
+},
+{
+  "question": "Russia ka capital kya hai?",
+  "answer": "Moscow"
+},
+{
+  "question": ""The Catcher in the Rye" kisne likha hai?",
+  "answer": "J.D. Salinger"
+},
+{
+  "question": "Potassium ka chemical symbol kya hai?",
+  "answer": "K"
+},
+{
+  "question": "Kaunsa desh "Land of the Thunder Dragon" ke naam se jaana jaata hai?",
+  "answer": "Bhutan"
+},
+{
+  "question": "Sabse dheere chalte hue mammal kaunsa hai?",
+  "answer": "Sloth"
+},
+{
+  "question": "Theory of relativity kisne formulate ki thi?",
+  "answer": "Albert Einstein"
+},
+{
+  "question": "Calcium ka chemical symbol kya hai?",
+  "answer": "Ca"
+},
+{
+  "question": "Kaunsa desh Pyramids of Giza ke liye famous hai?",
+  "answer": "Egypt"
+},
+{
+  "question": "Theory of evolution kisne discover ki thi?",
+  "answer": "Charles Darwin"
+},
+{
+  "question": "Copper ka chemical symbol kya hai?",
+  "answer": "Cu"
+},
+{
+  "question": "Duniya ka sabse bada island kaunsa hai?",
+  "answer": "Greenland"
+},
+{
+  "question": ""The Last Supper" kisne paint kiya?",
+  "answer": "Leonardo da Vinci"
+},
+{
+  "question": "Italy ka capital kya hai?",
+  "answer": "Rome"
+},
+{
+  "question": ""The Lord of the Rings" series ke author kaun hai?",
+  "answer": "J.R.R. Tolkien"
+},
+{
+  "question": "Lead ka chemical symbol kya hai?",
+  "answer": "Pb"
+},
+{
+  "question": "Kaunsa desh "Land of the Rising Sun" ke naam se jaana jaata hai?",
+  "answer": "Japan"
+},
+{
+  "question": "Sabse tezi se tairne wala fish kaunsa hai?",
+  "answer": "Sailfish"
+},
+{
+  "question": "Theory of gravity kisne discover ki thi?",
+  "answer": "Isaac Newton"
+},
+{
+  "question": "Uranium ka chemical symbol kya hai?",
+  "answer": "U"
+},
+{
+  "question": "Kaunsa desh "Emerald Isle" ke naam se jaana jaata hai?",
+  "answer": "Ireland"
+},
+{
+  "question": "Sabse bada continent kaunsa hai?",
+  "answer": "Asia"
+},
+{
+  "question": ""The Odyssey" kisne likhi hai?",
+  "answer": "Homer"
+},
+{
+  "question": "Tin ka chemical symbol kya hai?",
+  "answer": "Sn"
+},
+{
+  "question": "Hamare solar system ka sabse chhota planet kaunsa hai?",
+  "answer": "Mercury"
+},
+{
+  "question": "Light bulb kisne invent kiya?",
+  "answer": "Thomas Edison"
+},
+{
+  "question": "Tin ka chemical symbol kya hai?",
+  "answer": "Sn"
+},
+{
+  "question": "Kaunsa desh "Land of Fire and Ice" ke naam se jaana jaata hai?",
+  "answer": "Iceland"
+},
+{
+  "question": "Sabse tezi se daudne wala land animal kaunsa hai?",
+  "answer": "Cheetah"
+},
+{
+  "question": ""War and Peace" kisne likha hai?",
+  "answer": "Leo Tolstoy"
+},
+{
+  "question": "Silicon ka chemical symbol kya hai?",
+  "answer": "Si"
+},
+{
+  "question": "Kaunsa desh "Land of a Thousand Lakes" ke naam se jaana jaata hai?",
+  "answer": "Finland"
+},
+{
+  "question": "Hamare solar system ka sabse bada moon kaunsa hai?",
+  "answer": "Ganymede (moon of Jupiter)"
+},
+{
+  "question": "Microsoft kisne found kiya?",
+  "answer": "Bill Gates and Paul Allen"
+},
+{
+  "question": "Mercury ka chemical symbol kya hai?",
+  "answer": "Hg"
+},
+{
+  "question": "Kaunsa desh Colosseum ke liye famous hai?",
+  "answer": "Italy (specifically Rome)"
+},
+{
+  "question": "Duniya ki sabse unchi mountain range kaunsi hai?",
+  "answer": "The Himalayas"
+},
+{
+  "question": ""The Chronicles of Narnia" series ke author kaun hai?",
+  "answer": "C.S. Lewis"
+},
+{
+  "question": "Aluminum ka chemical symbol kya hai?",
+  "answer": "Al"
+},
+{
+  "question": "Kaunsa desh "Land of Fire" ke naam se jaana jaata hai?",
+  "answer": "Azerbaijan"
+},
+{
+  "question": "Europe ka sabse lamba river kaunsa hai?",
+  "answer": "Volga River"
+},
+{
+  "question": ""The Birth of Venus" kisne paint kiya?",
+  "answer": "Sandro Botticelli"
+},
+{
+  "question": "Phosphorus ka chemical symbol kya hai?",
+  "answer": "P"
+},
+{
+  "question": "Kaunsa desh "Land of the Rising Sun" ke naam se jaana jaata hai?",
+  "answer": "Japan"
+},
+{
+  "question": "Duniya ka sabse deepest ocean kaunsa hai?",
+  "answer": "Pacific Ocean"
+},
+{
+  "question": ""The Canterbury Tales" kisne likhi hai?",
+  "answer": "Geoffrey Chaucer"
+},
+{
+  "question": "Magnesium ka chemical symbol kya hai?",
+  "answer": "Mg"
+},
+{
+  "question": "Kaunsa desh "Land of a Thousand Smiles" ke naam se jaana jaata hai?",
+  "answer": "Thailand"
+},
+{
+  "question": "Sabse tezi se daudne wala land animal kaunsa hai?",
+  "answer": "Cheetah"
+},
+{
+  "question": ""Moby-Dick" kisne likhi hai?",
+  "answer": "Herman Melville"
+},
+{
+  "question": "Neon ka chemical symbol kya hai?",
+  "answer": "Ne"
+},
+{
+  "question": "Kaunsa desh "Land of the Midnight Sun" ke naam se jaana jaata hai?",
+  "answer": "Norway"
+},
+{
+  "question": "Duniya ka sabse bada bird kaunsa hai?",
+  "answer": "Ostrich"
+},
+{
+  "question": "Theory of special relativity kisne discover ki thi?",
+  "answer": "Albert Einstein"
+},
+{
+  "question": "Manganese ka chemical symbol kya hai?",
+  "answer": "Mn"
+},
+{
+  "question": "Kaunsa desh "Land of the Rising Sun" ke naam se jaana jaata hai?",
+  "answer": "Japan"
+},
+{
+  "question": "North America ka sabse uncha mountain kaunsa hai?",
+  "answer": "Denali (formerly known as Mount McKinley)"
+},
+{
+  "question": ""The Picture of Dorian Gray" kisne likhi hai?",
+  "answer": "Oscar Wilde"
+},
+{
+  "question": "Zinc ka chemical symbol kya hai?",
+  "answer": "Zn"
+},
+{
+  "question": "Kaunsa desh "Land of a Thousand Hills" ke naam se jaana jaata hai?",
+  "answer": "Rwanda"
+},
+{
+  "question": "Duniya ki sabse badi species of bear kaunsi hai?",
+  "answer": "Polar bear"
+},
+{
+  "question": ""The Four Seasons" kisne compose kiya?",
+  "answer": "Antonio Vivaldi"
+},
+{
+  "question": "Chromium ka chemical symbol kya hai?",
+  "answer": "Cr"
+},
+{
+  "question": "Kaunsa desh "Land Down Under" ke naam se jaana jaata hai?",
+  "answer": "Australia"
+},
+{
+  "question": "Duniya ka sabse bada living land animal kaunsa hai?",
+  "answer": "African elephant"
+},
+{
+  "question": ""Frankenstein" kisne likhi hai?",
+  "answer": "Mary Shelley"
+},
+{
+  "question": "Potassium ka chemical symbol kya hai?",
+  "answer": "K"
+},
+{
+  "question": "Kaunsa desh "Land of the Long White Cloud" ke naam se jaana jaata hai?",
+  "answer": "New Zealand"
+},
+{
+  "question": "Africa ka sabse bada lake kaunsa hai?",
+  "answer": "Lake Victoria"
+},
+{
+  "question": ""The Hound of the Baskervilles" kisne likhi hai?",
+  "answer": "Sir Arthur Conan Doyle"
+},
+{
+  "question": "Sulfur ka chemical symbol kya hai?",
+  "answer": "S"
+},
+{
+  "question": "Kaunsa desh "Pearl of Africa" ke naam se jaana jaata hai?",
+  "answer": "Uganda"
+},
+{
+  "question": "South America ka sabse lamba river kaunsa hai?",
+  "answer": "Amazon River"
+},
+{
+  "question": ""Guernica" kisne paint kiya?",
+  "answer": "Pablo Picasso"
+},
+{
+  "question": "Titanium ka chemical symbol kya hai?",
+  "answer": "Ti"
+},
+{
+  "question": "Kaunsa desh "Land of Smiles" ke naam se jaana jaata hai?",
+  "answer": "Thailand"
+},
+{
+  "question": "Duniya ka sabse bada canyon kaunsa hai?",
+  "answer": "Grand Canyon"
+},
+{
+  "question": ""Brave New World" kisne likhi hai?",
+  "answer": "Aldous Huxley"
+},
+{
+  "question": "Fluorine ka chemical symbol kya hai?",
+  "answer": "F"
+},
+{
+  "question": "Kaunsa desh "Land of Cakes" ke naam se jaana jaata hai?",
+  "answer": "Scotland"
+},
+{
+  "question": "Duniya ka sabse bada hot desert kaunsa hai?",
+  "answer": "Sahara Desert"
+},
+{
+  "question": ""Swan Lake" kisne compose kiya?",
+  "answer": "Pyotr Ilyich Tchaikovsky"
+},
+{
+  "question": "Barium ka chemical symbol kya hai?",
+  "answer": "Ba"
+},
+{
+  "question": "Kaunsa desh "Land of the Pharaohs" ke naam se jaana jaata hai?",
+  "answer": "Egypt"
+},
+{
+  "question": "Duniya ka sabse bada island country kaunsa hai?",
+  "answer": "Indonesia"
+},
+{
+  "question": ""One Hundred Years of Solitude" kisne likhi hai?",
+  "answer": "Gabriel García Márquez"
+},
+{
+  "question": "Radium ka chemical symbol kya hai?",
+  "answer": "Ra"
+},
+{
+  "question": "Kaunsa desh "Land of 10,000 Lakes" ke naam se jaana jaata hai?",
+  "answer": "Minnesota, United States"
+},
+{
+  "question": "Duniya ka sabse bada glacier kaunsa hai?",
+  "answer": "Lambert Glacier"
+},
+{
+  "question": ""Swan Lake" kisne compose kiya?",
+  "answer": "Pyotr Ilyich Tchaikovsky"
+},
+{
+  "question": "Uranium ka chemical symbol kya hai?",
+  "answer": "U"
+},
+{
+  "question": "Kaunsa desh "Land of Volcanoes" ke naam se jaana jaata hai?",
+  "answer": "Iceland"
+},
+{
+  "question": "Asia ka sabse lamba river kaunsa hai?",
+  "answer": "Yangtze River"
+},
+{
+  "question": ""The Grapes of Wrath" kisne likhi hai?",
+  "answer": "John Steinbeck"
+},
+{
+  "question": "Radon ka chemical symbol kya hai?",
+  "answer": "Rn"
+},
+{
+  "question": "Kaunsa desh "Land of the Thunder Dragon" ke naam se jaana jaata hai?",
+  "answer": "Bhutan"
+},
+{
+  "question": "Saturn ka sabse bada natural satellite kaunsa hai?",
+  "answer": "Titan"
+},
+{
+  "question": ""The Magic Flute" kisne compose kiya?",
+  "answer": "Wolfgang Amadeus Mozart"
+},
+{
+  "question": "Tungsten ka chemical symbol kya hai?",
+  "answer": "W"
+},
+{
+  "question": ""The Old Man and the Sea" kisne likhi hai?",
+  "answer": "Ernest Hemingway"
+},
+{
+  "question": "Nickel ka chemical symbol kya hai?",
+  "answer": "Ni"
+},
+{
+  "question": "Kaunsa desh "Land of the Midnight Sun" ke naam se jaana jaata hai?",
+  "answer": "Norway"
+},
+{
+  "question": "Duniya ka sabse bada reptile kaunsa hai?",
+  "answer": "Saltwater crocodile"
+},
+{
+  "question": "Theory of general relativity kisne discover ki thi?",
+  "answer": "Albert Einstein"
+},
+{
+  "question": "Argon ka chemical symbol kya hai?",
+  "answer": "Ar"
+},
+{
+  "question": "Kaunsa desh "Land of the Rising Sun" ke naam se jaana jaata hai?",
+  "answer": "Japan"
+},
+{
+  "question": "South America ka sabse uncha mountain kaunsa hai?",
+  "answer": "Mount Aconcagua"
+},
+{
+  "question": ""Alice's Adventures in Wonderland" kisne likhi hai?",
+  "answer": "Lewis Carroll"
+},
+{
+  "question": "Copper ka chemical symbol kya hai?",
+  "answer": "Cu"
+},
+{
+  "question": "Kaunsa desh "Land of a Million Elephants" ke naam se jaana jaata hai?",
+  "answer": "Laos"
+},
+{
+  "question": "Duniya ka sabse bada fish kaunsa hai?",
+  "answer": "Whale shark"
+},
+{
+  "question": ""Messiah" kisne compose kiya?",
+  "answer": "George Frideric Handel"
+},
+{
+  "question": "Cobalt ka chemical symbol kya hai?",
+  "answer": "Co"
+},
+{
+  "question": "Kaunsa desh "Land of the Thunder Dragon" ke naam se jaana jaata hai?",
+  "answer": "Bhutan"
+},
+{
+  "question": "Duniya ka sabse deepest lake kaunsa hai?",
+  "answer": "Lake Baikal"
+},
+{
+  "question": ""Les Misérables" kisne likhi hai?",
+  "answer": "Victor Hugo"
+},
+{
+  "question": "Lithium ka chemical symbol kya hai?",
+  "answer": "Li"
+},
+{
+  "question": "Kaunsa desh "Land of White Elephants" ke naam se jaana jaata hai?",
+  "answer": "Thailand"
+},
+{
+  "question": "Duniya ka sabse bada waterfall by volume kaunsa hai?",
+  "answer": "Victoria Falls"
+},
+{
+  "question": ""The Planets" suite kisne compose kiya?",
+  "answer": "Gustav Holst"
+},
+{
+  "question": "Beryllium ka chemical symbol kya hai?",
+  "answer": "Be"
+},
+{
+  "question": "Kaunsa desh "Land of 10,000 Islands" ke naam se jaana jaata hai?",
+  "answer": "Indonesia"
+},
+{
+  "question": "Duniya ka sabse bada bay kaunsa hai?",
+  "answer": "Hudson Bay"
+},
+{
+  "question": ""The Divine Comedy" kisne likhi hai?",
+  "answer": "Dante Alighieri"
+},
+{
+  "question": "Helium ka chemical symbol kya hai?",
+  "answer": "He"
+},
+{
+  "question": "Kaunsa desh "Land of Lakes and Volcanoes" ke naam se jaana jaata hai?",
+  "answer": "Nicaragua"
+},
+{
+  "question": "Duniya ka sabse bada inland body of water kaunsa hai?",
+  "answer": "Caspian Sea"
+},
+{
+  "question": ""Carmen" kisne compose kiya?",
+  "answer": "Georges Bizet"
+},
+{
+  "question": "Xenon ka chemical symbol kya hai?",
+  "answer": "Xe"
+},
+{
+  "question": "Kaunsa desh "Land of the Midnight Sun" ke naam se jaana jaata hai?",
+  "answer": "Norway"
+},
+{
+  "question": "Duniya ka sabse bada ice cap by area kaunsa hai?",
+  "answer": "Antarctic Ice Sheet"
+},
+{
+  "question": ""The Jungle Book" kisne likhi hai?",
+  "answer": "Rudyard Kipling"
+},
+{
+  "question": "Krypton ka chemical symbol kya hai?",
+  "answer": "Kr"
+},
+{
+  "question": "Kaunsa desh "Land of 10,000 Lakes" ke naam se jaana jaata hai?",
+  "answer": "Minnesota, United States
+Sure! Here are the 200 questions and answers translated to Hinglish:"
+},
+{
+  "question": "France ka capital kya hai?",
+  "answer": "Paris"
+},
+{
+  "question": ""Romeo and Juliet" kisne likhi hai?",
+  "answer": "William Shakespeare"
+},
+{
+  "question": "Water ka chemical symbol kya hai?",
+  "answer": "H2O"
+},
+{
+  "question": "Kaunsa planet "Red Planet" ke naam se jaana jaata hai?",
+  "answer": "Mars"
+},
+{
+  "question": "Mona Lisa kisne paint ki thi?",
+  "answer": "Leonardo da Vinci"
+},
+{
+  "question": "Duniya ka sabse bada mammal kaunsa hai?",
+  "answer": "Blue whale"
+},
+{
+  "question": "Japan ki currency kya hai?",
+  "answer": "Japanese yen"
+},
+{
+  "question": "Pehli baar chand par kadam rakhne wala insaan kaun tha?",
+  "answer": "Neil Armstrong"
+},
+{
+  "question": "Australia ka capital kya hai?",
+  "answer": "Canberra"
+},
+{
+  "question": "Taj Mahal kis desh mein hai?",
+  "answer": "India"
+},
+{
+  "question": "Telephone kisne invent kiya?",
+  "answer": "Alexander Graham Bell"
+},
+{
+  "question": "Gold ka chemical symbol kya hai?",
+  "answer": "Au"
+},
+{
+  "question": "Kaunsa planet "Morning Star" aur "Evening Star" ke naam se jaana jaata hai?",
+  "answer": "Venus"
+},
+{
+  "question": "Duniya ka sabse uncha mountain kaunsa hai?",
+  "answer": "Mount Everest"
+},
+{
+  "question": ""To Kill a Mockingbird" kisne likhi hai?",
+  "answer": "Harper Lee"
+},
+{
+  "question": "Duniya ka sabse bada ocean kaunsa hai?",
+  "answer": "Pacific Ocean"
+},
+{
+  "question": "Harry Potter series ke author kaun hai?",
+  "answer": "J.K. Rowling"
+},
+{
+  "question": "Insaan ke sharir mein sabse choti haddi kaunsi hai?",
+  "answer": "Stapes (in the ear)"
+},
+{
+  "question": "Brazil ka capital kya hai?",
+  "answer": "Brasília"
+},
+{
+  "question": "Sistine Chapel ka ceiling kisne paint kiya?",
+  "answer": "Michelangelo"
+},
+{
+  "question": "Oxygen ka chemical symbol kya hai?",
+  "answer": "O2"
+},
+{
+  "question": "Plants kis gas ka use karke oxygen banate hain?",
+  "answer": "Carbon dioxide (CO2)"
+},
+{
+  "question": "Duniya ka sabse bada desert kaunsa hai?",
+  "answer": "Sahara Desert"
+},
+{
+  "question": ""1984" kisne likha hai?",
+  "answer": "George Orwell"
+},
+{
+  "question": "Insaan ke sharir ka sabse bada organ kaunsa hai?",
+  "answer": "Skin"
+},
+{
+  "question": "Iron ka chemical symbol kya hai?",
+  "answer": "Fe"
+},
+{
+  "question": "Kaunsa desh "Land of the Rising Sun" ke naam se jaana jaata hai?",
+  "answer": "Japan"
+},
+{
+  "question": "Sabse tezi se daudne wala land animal kaunsa hai?",
+  "answer": "Cheetah"
+},
+{
+  "question": "Geometry ka father kisse kaha jaata hai?",
+  "answer": "Euclid"
+},
+{
+  "question": "Canada ka capital kya hai?",
+  "answer": "Ottawa"
+},
+{
+  "question": "Penicillin kisne discover kiya?",
+  "answer": "Alexander Fleming"
+},
+{
+  "question": "Silver ka chemical symbol kya hai?",
+  "answer": "Ag"
+},
+{
+  "question": "Kaunsa planet "Red Planet" ke naam se jaana jaata hai?",
+  "answer": "Mars"
+},
+{
+  "question": "Ninth Symphony kisne compose ki thi?",
+  "answer": "Ludwig van Beethoven"
+},
+{
+  "question": "Duniya ke sabse unche tree species kaunsa hai?",
+  "answer": "Coast redwood"
+},
+{
+  "question": "South Africa ka capital kya hai?",
+  "answer": "Pretoria, Bloemfontein, and Cape Town (administrative capitals); Johannesburg (largest city)"
+},
+{
+  "question": ""The Great Gatsby" kisne likha hai?",
+  "answer": "F. Scott Fitzgerald"
+},
+{
+  "question": "Sodium ka chemical symbol kya hai?",
+  "answer": "Na"
+},
+{
+  "question": "Kaunsa desh Great Wall ke liye famous hai?",
+  "answer": "China"
+},
+{
+  "question": "Gravity kisne discover kiya?",
+  "answer": "Sir Isaac Newton"
+},
+{
+  "question": "Prithvi par sabse hard natural substance kaunsa hai?",
+  "answer": "Diamond"
+},
+{
+  "question": "Carbon ka chemical symbol kya hai?",
+  "answer": "C"
+},
+{
+  "question": ""The Starry Night" kisne paint kiya?",
+  "answer": "Vincent van Gogh"
+},
+{
+  "question": "Spain ka capital kya hai?",
+  "answer": "Madrid"
+},
+{
+  "question": ""Pride and Prejudice" kisne likha hai?",
+  "answer": "Jane Austen"
+},
+{
+  "question": "Helium ka chemical symbol kya hai?",
+  "answer": "He"
+},
+{
+  "question": "Kaunsa desh "Land of the Midnight Sun" ke naam se jaana jaata hai?",
+  "answer": "Norway"
+},
+{
+  "question": "Duniya ka sabse tezi se udne wala bird kaunsa hai?",
+  "answer": "Peregrine falcon"
+},
+{
+  "question": "Electricity kisne discover kiya?",
+  "answer": "Benjamin Franklin"
+},
+{
+  "question": "Nitrogen ka chemical symbol kya hai?",
+  "answer": "N"
+},
+{
+  "question": "Duniya ka sabse bada river kaunsa hai?",
+  "answer": "Amazon River"
+},
+{
+  "question": ""Hamlet" kisne likha hai?",
+  "answer": "William Shakespeare"
+},
+{
+  "question": "Russia ka capital kya hai?",
+  "answer": "Moscow"
+},
+{
+  "question": ""The Catcher in the Rye" kisne likha hai?",
+  "answer": "J.D. Salinger"
+},
+{
+  "question": "Potassium ka chemical symbol kya hai?",
+  "answer": "K"
+},
+{
+  "question": "Kaunsa desh "Land of the Thunder Dragon" ke naam se jaana jaata hai?",
+  "answer": "Bhutan"
+},
+{
+  "question": "Sabse dheere chalte hue mammal kaunsa hai?",
+  "answer": "Sloth"
+},
+{
+  "question": "Theory of relativity kisne formulate ki thi?",
+  "answer": "Albert Einstein"
+},
+{
+  "question": "Calcium ka chemical symbol kya hai?",
+  "answer": "Ca"
+},
+{
+  "question": "Kaunsa desh Pyramids of Giza ke liye famous hai?",
+  "answer": "Egypt"
+},
+{
+  "question": "Theory of evolution kisne discover ki thi?",
+  "answer": "Charles Darwin"
+},
+{
+  "question": "Copper ka chemical symbol kya hai?",
+  "answer": "Cu"
+},
+{
+  "question": "Duniya ka sabse bada island kaunsa hai?",
+  "answer": "Greenland"
+},
+{
+  "question": ""The Last Supper" kisne paint kiya?",
+  "answer": "Leonardo da Vinci"
+},
+{
+  "question": "Italy ka capital kya hai?",
+  "answer": "Rome"
+},
+{
+  "question": ""The Lord of the Rings" series ke author kaun hai?",
+  "answer": "J.R.R. Tolkien"
+},
+{
+  "question": "Lead ka chemical symbol kya hai?",
+  "answer": "Pb"
+},
+{
+  "question": "Kaunsa desh "Land of the Rising Sun" ke naam se jaana jaata hai?",
+  "answer": "Japan"
+},
+{
+  "question": "Sabse tezi se tairne wala fish kaunsa hai?",
+  "answer": "Sailfish"
+},
+{
+  "question": "Theory of gravity kisne discover ki thi?",
+  "answer": "Isaac Newton"
+},
+{
+  "question": "Uranium ka chemical symbol kya hai?",
+  "answer": "U"
+},
+{
+  "question": "Kaunsa desh "Emerald Isle" ke naam se jaana jaata hai?",
+  "answer": "Ireland"
+},
+{
+  "question": "Sabse bada continent kaunsa hai?",
+  "answer": "Asia"
+},
+{
+  "question": ""The Odyssey" kisne likhi hai?",
+  "answer": "Homer"
+},
+{
+  "question": "Tin ka chemical symbol kya hai?",
+  "answer": "Sn"
+},
+{
+  "question": "Hamare solar system ka sabse chhota planet kaunsa hai?",
+  "answer": "Mercury"
+},
+{
+  "question": "Light bulb kisne invent kiya?",
+  "answer": "Thomas Edison"
+},
+{
+  "question": "Tin ka chemical symbol kya hai?",
+  "answer": "Sn"
+},
+{
+  "question": "Kaunsa desh "Land of Fire and Ice" ke naam se jaana jaata hai?",
+  "answer": "Iceland"
+},
+{
+  "question": "Sabse tezi se daudne wala land animal kaunsa hai?",
+  "answer": "Cheetah"
+},
+{
+  "question": ""War and Peace" kisne likha hai?",
+  "answer": "Leo Tolstoy"
+},
+{
+  "question": "Silicon ka chemical symbol kya hai?",
+  "answer": "Si"
+},
+{
+  "question": "Kaunsa desh "Land of a Thousand Lakes" ke naam se jaana jaata hai?",
+  "answer": "Finland"
+},
+{
+  "question": "Hamare solar system ka sabse bada moon kaunsa hai?",
+  "answer": "Ganymede (moon of Jupiter)"
+},
+{
+  "question": "Microsoft kisne found kiya?",
+  "answer": "Bill Gates and Paul Allen"
+},
+{
+  "question": "Mercury ka chemical symbol kya hai?",
+  "answer": "Hg"
+},
+{
+  "question": "Kaunsa desh Colosseum ke liye famous hai?",
+  "answer": "Italy (specifically Rome)"
+},
+{
+  "question": "Duniya ki sabse unchi mountain range kaunsi hai?",
+  "answer": "The Himalayas"
+},
+{
+  "question": ""The Chronicles of Narnia" series ke author kaun hai?",
+  "answer": "C.S. Lewis"
+},
+{
+  "question": "Aluminum ka chemical symbol kya hai?",
+  "answer": "Al"
+},
+{
+  "question": "Kaunsa desh "Land of Fire" ke naam se jaana jaata hai?",
+  "answer": "Azerbaijan"
+},
+{
+  "question": "Europe ka sabse lamba river kaunsa hai?",
+  "answer": "Volga River"
+},
+{
+  "question": ""The Birth of Venus" kisne paint kiya?",
+  "answer": "Sandro Botticelli"
+},
+{
+  "question": "Phosphorus ka chemical symbol kya hai?",
+  "answer": "P"
+},
+{
+  "question": "Kaunsa desh "Land of the Rising Sun" ke naam se jaana jaata hai?",
+  "answer": "Japan"
+},
+{
+  "question": "Duniya ka sabse deepest ocean kaunsa hai?",
+  "answer": "Pacific Ocean"
+},
+{
+  "question": ""The Canterbury Tales" kisne likhi hai?",
+  "answer": "Geoffrey Chaucer"
+},
+{
+  "question": "Magnesium ka chemical symbol kya hai?",
+  "answer": "Mg"
+},
+{
+  "question": "Kaunsa desh "Land of a Thousand Smiles" ke naam se jaana jaata hai?",
+  "answer": "Thailand"
+},
+{
+  "question": "Sabse tezi se daudne wala land animal kaunsa hai?",
+  "answer": "Cheetah"
+},
+{
+  "question": ""Moby-Dick" kisne likhi hai?",
+  "answer": "Herman Melville"
+},
+{
+  "question": "Neon ka chemical symbol kya hai?",
+  "answer": "Ne"
+},
+{
+  "question": "Kaunsa desh "Land of the Midnight Sun" ke naam se jaana jaata hai?",
+  "answer": "Norway"
+},
+{
+  "question": "Duniya ka sabse bada bird kaunsa hai?",
+  "answer": "Ostrich"
+},
+{
+  "question": "Theory of special relativity kisne discover ki thi?",
+  "answer": "Albert Einstein"
+},
+{
+  "question": "Manganese ka chemical symbol kya hai?",
+  "answer": "Mn"
+},
+{
+  "question": "Kaunsa desh "Land of the Rising Sun" ke naam se jaana jaata hai?",
+  "answer": "Japan"
+},
+{
+  "question": "North America ka sabse uncha mountain kaunsa hai?",
+  "answer": "Denali (formerly known as Mount McKinley)"
+},
+{
+  "question": ""The Picture of Dorian Gray" kisne likhi hai?",
+  "answer": "Oscar Wilde"
+},
+{
+  "question": "Zinc ka chemical symbol kya hai?",
+  "answer": "Zn"
+},
+{
+  "question": "Kaunsa desh "Land of a Thousand Hills" ke naam se jaana jaata hai?",
+  "answer": "Rwanda"
+},
+{
+  "question": "Duniya ki sabse badi species of bear kaunsi hai?",
+  "answer": "Polar bear"
+},
+{
+  "question": "The Four Seasons" kisne compose kiya?",
+  "answer": "Antonio Vivaldi"
+},
+{
+  "question": "Chromium ka chemical symbol kya hai?",
+  "answer": "Cr"
+},
+{
+  "question": "Kaunsa desh "Land Down Under" ke naam se jaana jaata hai?",
+  "answer": "Australia"
+},
+{
+  "question": "Duniya ka sabse bada living land animal kaunsa hai?",
+  "answer": "African elephant"
+},
+{
+  "question": ""Frankenstein" kisne likhi hai?",
+  "answer": "Mary Shelley"
+},
+{
+  "question": "Potassium ka chemical symbol kya hai?",
+  "answer": "K"
+},
+{
+  "question": "Kaunsa desh Land of the Long White Cloud ke naam se jaana jaata hai?",
+  "answer": "New Zealand"
+},
+{
+  "question": "Africa ka sabse bada lake kaunsa hai?",
+  "answer": "Lake Victoria"
+},
+{
+  "question": "The Hound of the Baskervilles kisne likhi hai?",
+  "answer": "Sir Arthur Conan Doyle"
+},
+{
+  "question": "Sulfur ka chemical symbol kya hai?",
+  "answer": "S"
+},
+{
+  "question": "Kaunsa desh Pearl of Africa ke naam se jaana jaata hai?",
+  "answer": "Uganda"
+},
+{
+  "question": "South America ka sabse lamba river kaunsa hai?",
+  "answer": "Amazon River"
+},
+{
+  "question": "Guernica kisne paint kiya?",
+  "answer": "Pablo Picasso"
+},
+{
+  "question": "Titanium ka chemical symbol kya hai?",
+  "answer": "Ti"
+},
+{
+  "question": "Kaunsa desh Land of Smiles ke naam se jaana jaata hai?",
+  "answer": "Thailand"
+},
+{
+  "question": "Duniya ka sabse bada canyon kaunsa hai?",
+  "answer": "Grand Canyon"
+},
+{
+  "question": "Brave New World kisne likhi hai?",
+  "answer": "Aldous Huxley"
+},
+{
+  "question": "Fluorine ka chemical symbol kya hai?",
+  "answer": "F"
+},
+{
+  "question": "Kaunsa desh Land of Cakes ke naam se jaana jaata hai?",
+  "answer": "Scotland"
+},
+{
+  "question": "Duniya ka sabse bada hot desert kaunsa hai?",
+  "answer": "Sahara Desert"
+},
+{
+  "question": "Swan Lake kisne compose kiya?",
+  "answer": "Pyotr Ilyich Tchaikovsky"
+},
+{
+  "question": "Barium ka chemical symbol kya hai?",
+  "answer": "Ba"
+},
+{
+  "question": "Kaunsa desh Land of the Pharaohs ke naam se jaana jaata hai?",
+  "answer": "Egypt"
+},
+{
+  "question": "Duniya ka sabse bada island country kaunsa hai?",
+  "answer": "Indonesia"
+},
+{
+  "question": "One Hundred Years of Solitude kisne likhi hai?",
+  "answer": "Gabriel García Márquez"
+},
+{
+  "question": "Radium ka chemical symbol kya hai?",
+  "answer": "Ra"
+},
+{
+  "question": "Kaunsa desh Land of 10,000 Lakes ke naam se jaana jaata hai?",
+  "answer": "Minnesota, United States"
+},
+{
+  "question": "Duniya ka sabse bada glacier kaunsa hai?",
+  "answer": "Lambert Glacier"
+},
+{
+  "question": "Swan Lake kisne compose kiya?",
+  "answer": "Pyotr Ilyich Tchaikovsky"
+},
+{
+  "question": "Uranium ka chemical symbol kya hai?",
+  "answer": "U"
+},
+{
+  "question": "Kaunsa desh Land of Volcanoes ke naam se jaana jaata hai?",
+  "answer": "Iceland"
+},
+{
+  "question": "Asia ka sabse lamba river kaunsa hai?",
+  "answer": "Yangtze River"
+},
+{
+  "question": "The Grapes of Wrath kisne likhi hai?",
+  "answer": "John Steinbeck"
+},
+{
+  "question": "Radon ka chemical symbol kya hai?",
+  "answer": "Rn"
+},
+{
+  "question": "Kaunsa desh Land of the Thunder Dragon ke naam se jaana jaata hai?",
+  "answer": "Bhutan"
+},
+{
+  "question": "Saturn ka sabse bada natural satellite kaunsa hai?",
+  "answer": "Titan"
+},
+{
+  "question": "The Magic Flute kisne compose kiya?",
+  "answer": "Wolfgang Amadeus Mozart"
+},
+{
+  "question": "Tungsten ka chemical symbol kya hai?",
+  "answer": "W"
+},
+{
+  "question": "The Old Man and the Sea kisne likhi hai?",
+  "answer": "Ernest Hemingway"
+},
+{
+  "question": "Nickel ka chemical symbol kya hai?",
+  "answer": "Ni"
+},
+{
+  "question": "Kaunsa desh Land of the Midnight Sun ke naam se jaana jaata hai?",
+  "answer": "Norway"
+},
+{
+  "question": "Duniya ka sabse bada reptile kaunsa hai?",
+  "answer": "Saltwater crocodile"
+},
+{
+  "question": "Theory of general relativity kisne discover ki thi?",
+  "answer": "Albert Einstein"
+},
+{
+  "question": "Argon ka chemical symbol kya hai?",
+  "answer": "Ar"
+},
+{
+  "question": "Kaunsa desh Land of the Rising Sun ke naam se jaana jaata hai?",
+  "answer": "Japan"
+},
+{
+  "question": "South America ka sabse uncha mountain kaunsa hai?",
+  "answer": "Mount Aconcagua"
+},
+{
+  "question": "Alice's Adventures in Wonderland kisne likhi hai?",
+  "answer": "Lewis Carroll"
+},
+{
+  "question": "Copper ka chemical symbol kya hai?",
+  "answer": "Cu"
+},
+{
+  "question": "Kaunsa desh Land of a Million Elephants ke naam se jaana jaata hai?",
+  "answer": "Laos"
+},
+{
+  "question": "Duniya ka sabse bada fish kaunsa hai?",
+  "answer": "Whale shark"
+},
+{
+  "question": "Messiah kisne compose kiya?",
+  "answer": "George Frideric Handel"
+},
+{
+  "question": "Cobalt ka chemical symbol kya hai?",
+  "answer": "Co"
+},
+{
+  "question": "Kaunsa desh Land of the Thunder Dragon ke naam se jaana jaata hai?",
+  "answer": "Bhutan"
+},
+{
+  "question": "Duniya ka sabse deepest lake kaunsa hai?",
+  "answer": "Lake Baikal"
+},
+{
+  "question": "Les Misérables kisne likhi hai?",
+  "answer": "Victor Hugo"
+},
+{
+  "question": "Lithium ka chemical symbol kya hai?",
+  "answer": "Li"
+},
+{
+  "question": "Kaunsa desh Land of White Elephants ke naam se jaana jaata hai?",
+  "answer": "Thailand"
+},
+{
+  "question": "Duniya ka sabse bada waterfall by volume kaunsa hai?",
+  "answer": "Victoria Falls"
+},
+{
+  "question": "The Planets suite kisne compose kiya?",
+  "answer": "Gustav Holst"
+},
+{
+  "question": "Beryllium ka chemical symbol kya hai?",
+  "answer": "Be"
+},
+{
+  "question": "Kaunsa desh Land of 10,000 Islands ke naam se jaana jaata hai?",
+  "answer": "Indonesia"
+},
+{
+  "question": "Duniya ka sabse bada bay kaunsa hai?",
+  "answer": "Hudson Bay"
+},
+{
+  "question": "The Divine Comedy kisne likhi hai?",
+  "answer": "Dante Alighieri"
+},
+{
+  "question": "Helium ka chemical symbol kya hai?",
+  "answer": "He"
+},
+{
+  "question": "Kaunsa desh Land of Lakes and Volcanoes ke naam se jaana jaata hai?",
+  "answer": "Nicaragua"
+},
+{
+  "question": "Duniya ka sabse bada inland body of water kaunsa hai?",
+  "answer": "Caspian Sea"
+},
+{
+  "question": "Carmen kisne compose kiya?",
+  "answer": "Georges Bizet"
+},
+{
+  "question": "Xenon ka chemical symbol kya hai?",
+  "answer": "Xe"
+},
+{
+  "question": "Kaunsa desh Land of the Midnight Sun ke naam se jaana jaata hai?",
+  "answer": "Norway"
+},
+{
+  "question": "Duniya ka sabse bada ice cap by area kaunsa hai?",
+  "answer": "Antarctic Ice Sheet"
+},
+{
+  "question": "The Jungle Book kisne likhi hai?",
+  "answer": "Rudyard Kipling"
+},
+{
+  "question": "Krypton ka chemical symbol kya hai?",
+  "answer": "Kr"
+},
+{
+  "question": "Kaunsa desh Land of 10,000 Lakes ke naam se jaana jaata hai?",
+  "answer": "Minnesota, United States"
+},
+{
+  "question": "Duniya ka sabse bada canyon in Europe kaunsa hai?",
+  "answer": "Verdon Gorge"
+},
+{
+  "question": "The Firebird kisne compose kiya?",
+  "answer": "Igor Stravinsky"
+},
+{
+  "question": "Radium ka chemical symbol kya hai?",
+  "answer": "Ra"
+},
+{
+  "question": "Kaunsa desh Land of a Thousand Islands ke naam se jaana jaata hai?",
+  "answer": "Indonesia"
+},
+{
+  "question": "Duniya ka sabse bada man-made lake by surface area kaunsa hai?",
+  "answer": "Lake Volta"
+},
+{
+  "question": "The Iliad aur The Odyssey kisne likhi hai?",
+  "answer": "Homer"
+},
+{
+  "question": "Tin ka chemical symbol kya hai?",
+  "answer": "Sn"
+},
+{
+  "question": "Kaunsa desh 'Land of 10,000 Islands' ke naam se jaana jaata hai?",
+  "answer": "Indonesia"
+},
+{
+  "question": "Duniya ka sabse lamba mountain range kaunsa hai?",
+  "answer": "Andes"
+},
+{
+  "question": "Adagio for Strings kisne compose kiya?",
+  "answer": "Samuel Barber"
+},
+{
+  "question": "Radon ka chemical symbol kya hai?",
+  "answer": "Rn"
+},
+{
+  "question": "Kaunsa desh Land of the Thunder Dragon ke naam se jaana jaata hai?",
+  "answer": "Bhutan"
+},
+{
+  "question": "Duniya ka sabse bada natural arch kaunsa hai?",
+  "answer": "Landscape Arch"
+},
+{
+  "question": "'The Call of the Wild' kisne likhi hai?",
+  "answer": "Jack London"
+},
+{
+  "question": "Bharat ka rashtreey khel kaunsa hai?",
+  "answer": "Hockey"
+},
+{
+  "question": "Bharat ka sabse bada state area wise kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse chhota state area wise kaunsa hai?",
+  "answer": "Goa"
+},
+{
+  "question": "Bharat ka sabse lamba river kaunsa hai?",
+  "answer": "Ganga"
+},
+{
+  "question": "Bharat ka rashtreey phool kaunsa hai?",
+  "answer": "Kamal (Lotus)"
+},
+{
+  "question": "Bharat ka rashtreey pakshi kaunsa hai?",
+  "answer": "Mor (Peacock)"
+},
+{
+  "question": "Bharat ka rashtreey pashu kaunsa hai?",
+  "answer": "Bengal Tiger"
+},
+{
+  "question": "Bharat ka sabse uncha mountain kaunsa hai?",
+  "answer": "Kanchenjunga"
+},
+{
+  "question": "Bharat ki sabse badi jheel kaunsi hai?",
+  "answer": "Vembanad Lake"
+},
+{
+  "question": "Bharat ka sabse uncha dam kaunsa hai?",
+  "answer": "Tehri Dam"
+},
+{
+  "question": "Bharat ka sabse purana dam kaunsa hai?",
+  "answer": "Kallanai Dam"
+},
+{
+  "question": "Bharat ka sabse bada stadium kaunsa hai?",
+  "answer": "Narendra Modi Stadium"
+},
+{
+  "question": "Bharat ki sabse lambi coastline kis state ki hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ki sabse badi mosque kaunsi hai?",
+  "answer": "Jama Masjid, Delhi"
+},
+{
+  "question": "Bharat ka sabse bada gurudwara kaunsa hai?",
+  "answer": "Golden Temple, Amritsar"
+},
+{
+  "question": "Bharat ka sabse bada church kaunsa hai?",
+  "answer": "St. Cathedral, Goa"
+},
+{
+  "question": "Bharat ki sabse lambi river bridge kaunsi hai?",
+  "answer": "Dhola-Sadiya Bridge"
+},
+{
+  "question": "Bharat ka sabse bada wildlife sanctuary kaunsa hai?",
+  "answer": "Jim Corbett National Park"
+},
+{
+  "question": "Bharat ka sabse bada desert kaunsa hai?",
+  "answer": "Thar Desert"
+},
+{
+  "question": "Bharat ka sabse purana university kaunsa hai?",
+  "answer": "Nalanda University"
+},
+{
+  "question": "Bharat ki sabse purani capital city kaunsi thi?",
+  "answer": "Patliputra (Patna)"
+},
+{
+  "question": "Bharat ka sabse bada temple kaunsa hai?",
+  "answer": "Akshardham Temple, Delhi"
+},
+{
+  "question": "Bharat ka sabse uncha waterfall kaunsa hai?",
+  "answer": "Kunchikal Falls"
+},
+{
+  "question": "Bharat ka sabse bada festival kaunsa hai?",
+  "answer": "Diwali"
+},
+{
+  "question": "Bharat ka sabse bada salt lake kaunsa hai?",
+  "answer": "Sambhar Lake"
+},
+{
+  "question": "Bharat ka sabse bada freshwater lake kaunsa hai?",
+  "answer": "Wular Lake"
+},
+{
+  "question": "Bharat ka sabse purana city kaunsa hai?",
+  "answer": "Varanasi"
+},
+{
+  "question": "Bharat ka sabse uncha capital city kaunsa hai?",
+  "answer": "Leh, Ladakh"
+},
+{
+  "question": "Bharat ki sabse badi national highway kaunsi hai?",
+  "answer": "National Highway 44"
+},
+{
+  "question": "Bharat ka sabse bada zoo kaunsa hai?",
+  "answer": "Arignar Anna Zoological Park"
+},
+{
+  "question": "Bharat ka sabse bada museum kaunsa hai?",
+  "answer": "Indian Museum, Kolkata"
+},
+{
+  "question": "Bharat ka sabse purana museum kaunsa hai?",
+  "answer": "Indian Museum, Kolkata"
+},
+{
+  "question": "Bharat ka sabse bada airport kaunsa hai?",
+  "answer": "Indira Gandhi International Airport, Delhi"
+},
+{
+  "question": "Bharat ka sabse purana railway station kaunsa hai?",
+  "answer": "Royapuram Railway Station"
+},
+{
+  "question": "Bharat ka sabse bada railway junction kaunsa hai?",
+  "answer": "Mathura Junction"
+},
+{
+  "question": "Bharat ka sabse bada industrial city kaunsa hai?",
+  "answer": "Mumbai"
+},
+{
+  "question": "Bharat ka sabse uncha gurdwara kaunsa hai?",
+  "answer": "Hemkund Sahib"
+},
+{
+  "question": "Bharat ka sabse bada IT hub kaunsa hai?",
+  "answer": "Bangalore"
+},
+{
+  "question": "Bharat ka sabse bada film city kaunsa hai?",
+  "answer": "Ramoji Film City"
+},
+{
+  "question": "Bharat ki sabse badi population kis state ki hai?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada tiger reserve kaunsa hai?",
+  "answer": "Nagarjunsagar-Srisailam Tiger Reserve"
+},
+{
+  "question": "Bharat ka sabse purana library kaunsa hai?",
+  "answer": "Saraswathi Mahal Library"
+},
+{
+  "question": "Bharat ka sabse uncha railway bridge kaunsa hai?",
+  "answer": "Chenab Bridge"
+},
+{
+  "question": "Bharat ka sabse bada port kaunsa hai?",
+  "answer": "Jawaharlal Nehru Port"
+},
+{
+  "question": "Bharat ka sabse uncha civilian airport kaunsa hai?",
+  "answer": "Kushok Bakula Rimpochee Airport, Leh"
+},
+{
+  "question": "Bharat ka sabse bada power plant kaunsa hai?",
+  "answer": "Vindhyachal Thermal Power Station"
+},
+{
+  "question": "Bharat ka sabse bada salt producer state kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada milk producer state kaunsa hai?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of tea kaunsa hai?",
+  "answer": "Assam"
+},
+{
+  "question": "Bharat ka sabse bada producer of coffee kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of spices kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada producer of cotton kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of sugarcane kaunsa hai?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of wheat kaunsa hai?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of rice kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada producer of fruits kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of vegetables kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada producer of pulses kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of sunflower kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of mustard kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of bajra kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of jowar kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada producer of maize kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of groundnut kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of soyabean kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of onion kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada producer of potato kaunsa hai?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of tomato kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of banana kaunsa hai?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Bharat ka sabse bada producer of mango kaunsa hai?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of apple kaunsa hai?",
+  "answer": "Jammu and Kashmir"
+},
+{
+  "question": "Bharat ka sabse bada producer of coconut kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada producer of pineapple kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada producer of grapes kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada producer of cashew nut kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada producer of papaya kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of pomegranate kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada producer of guava kaunsa hai?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of orange kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of lemon kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of watermelon kaunsa hai?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of muskmelon kaunsa hai?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of jackfruit kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada producer of litchi kaunsa hai?",
+  "answer": "Bihar"
+},
+{
+  "question": "Bharat ka sabse bada producer of strawberry kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada producer of dragon fruit kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of fig kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada producer of passion fruit kaunsa hai?",
+  "answer": "Mizoram"
+},
+{
+  "question": "Bharat ka sabse bada producer of pear kaunsa hai?",
+  "answer": "Jammu and Kashmir"
+},
+{
+  "question": "Bharat ka sabse bada producer of plum kaunsa hai?",
+  "answer": "Himachal Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of apricot kaunsa hai?",
+  "answer": "Jammu and Kashmir"
+},
+{
+  "question": "Bharat ka sabse bada producer of walnut kaunsa hai?",
+  "answer": "Jammu and Kashmir"
+},
+{
+  "question": "Bharat ka sabse bada producer of almond kaunsa hai?",
+  "answer": "Jammu and Kashmir"
+},
+{
+  "question": "Bharat ka sabse bada producer of pistachio kaunsa hai?",
+  "answer": "Jammu and Kashmir"
+},
+{
+  "question": "Bharat ka sabse bada producer of saffron kaunsa hai?",
+  "answer": "Jammu and Kashmir"
+},
+{
+  "question": "Bharat ka sabse bada producer of turmeric kaunsa hai?",
+  "answer": "Telangana"
+},
+{
+  "question": "Bharat ka sabse bada producer of ginger kaunsa hai?",
+  "answer": "Meghalaya"
+},
+{
+  "question": "Bharat ka sabse bada producer of garlic kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of coriander kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of cardamom kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada producer of clove kaunsa hai?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Bharat ka sabse bada producer of pepper kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada producer of cumin kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of fennel kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of fenugreek kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of mustard seed kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of sunflower seed kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of safflower kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada producer of linseed kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of niger seed kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of sesame kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada producer of soybean kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of rice bran oil kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of palm oil kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of maize oil kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of groundnut oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of mustard oil kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of cottonseed oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of safflower oil kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada producer of sesame oil kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada producer of castor oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of coconut oil kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada producer of rapeseed oil kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of linseed oil kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of soybean oil kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of rice bran oil kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of palm oil kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of maize oil kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of sunflower oil kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of groundnut oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of mustard oil kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of cottonseed oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of safflower oil kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada producer of sesame oil kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada producer of castor oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of coconut oil kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada producer of rapeseed oil kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of linseed oil kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of soybean oil kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of rice bran oil kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of palm oil kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of maize oil kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of sunflower oil kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of groundnut oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of mustard oil kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of cottonseed oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of safflower oil kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada producer of sesame oil kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada producer of castor oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of coconut oil kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada producer of rapeseed oil kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of linseed oil kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of soybean oil kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of rice bran oil kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of palm oil kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of maize oil kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of sunflower oil kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of groundnut oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of mustard oil kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of cottonseed oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of safflower oil kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada producer of sesame oil kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada producer of castor oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of coconut oil kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada producer of rapeseed oil kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of linseed oil kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of soybean oil kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of rice bran oil kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of palm oil kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of maize oil kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of sunflower oil kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of groundnut oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of mustard oil kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of cottonseed oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of safflower oil kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada producer of sesame oil kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada producer of castor oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of coconut oil kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada producer of rapeseed oil kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of linseed oil kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of soybean oil kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of rice bran oil kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of palm oil kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of maize oil kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of sunflower oil kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of groundnut oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of mustard oil kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of cottonseed oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of safflower oil kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada producer of sesame oil kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada producer of castor oil kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada producer of coconut oil kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada producer of rapeseed oil kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada producer of linseed oil kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of soybean oil kaunsa hai?",
+  "answer": "Madhya Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of rice bran oil kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of palm oil kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada producer of maize oil kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada producer of sunflower oil kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada city population wise kaunsa hai?",
+  "answer": "Mumbai"
+},
+{
+  "question": "Bharat ka sabse chhota state population wise kaunsa hai?",
+  "answer": "Sikkim"
+},
+{
+  "question": "Bharat ka sabse uncha peak kaunsa hai?",
+  "answer": "Kangchenjunga"
+},
+{
+  "question": "Bharat ka sabse purana city kaunsa hai?",
+  "answer": "Varanasi"
+},
+{
+  "question": "Bharat ka sabse bada river island kaunsa hai?",
+  "answer": "Majuli Island"
+},
+{
+  "question": "Bharat ka sabse bada salt water lake kaunsa hai?",
+  "answer": "Chilika Lake"
+},
+{
+  "question": "Bharat ka sabse purana dam kaunsa hai?",
+  "answer": "Kallanai Dam"
+},
+{
+  "question": "Bharat ka sabse uncha bridge kaunsa hai?",
+  "answer": "Chenab Bridge"
+},
+{
+  "question": "Bharat ka sabse bada mosque kaunsa hai?",
+  "answer": "Jama Masjid, Delhi"
+},
+{
+  "question": "Bharat ka sabse bada gurdwara kaunsa hai?",
+  "answer": "Golden Temple, Amritsar"
+},
+{
+  "question": "Bharat ka sabse bada church kaunsa hai?",
+  "answer": "St. Cathedral, Goa"
+},
+{
+  "question": "Bharat ka sabse purana temple kaunsa hai?",
+  "answer": "Mundeshwari Temple"
+},
+{
+  "question": "Bharat ka sabse uncha waterfall kaunsa hai?",
+  "answer": "Kunchikal Falls"
+},
+{
+  "question": "Bharat ka sabse bada desert kaunsa hai?",
+  "answer": "Thar Desert"
+},
+{
+  "question": "Bharat ka sabse bada national park kaunsa hai?",
+  "answer": "Hemis National Park"
+},
+{
+  "question": "Bharat ka sabse bada mountain range kaunsa hai?",
+  "answer": "Himalayas"
+},
+{
+  "question": "Bharat ka sabse uncha plateau kaunsa hai?",
+  "answer": "Deccan Plateau"
+},
+{
+  "question": "Bharat ka sabse bada coral reef kaunsa hai?",
+  "answer": "Lakshadweep Coral Reef"
+},
+{
+  "question": "Bharat ka sabse bada lake kaunsa hai?",
+  "answer": "Vembanad Lake"
+},
+{
+  "question": "Bharat ka sabse uncha peak kaunsa hai?",
+  "answer": "Kangchenjunga"
+},
+{
+  "question": "Bharat ka sabse bada film industry kaunsa hai?",
+  "answer": "Bollywood"
+},
+{
+  "question": "Bharat ka sabse bada textile industry kaunsa hai?",
+  "answer": "Surat"
+},
+{
+  "question": "Bharat ka sabse bada automobile industry kaunsa hai?",
+  "answer": "Chennai"
+},
+{
+  "question": "Bharat ka sabse bada IT industry kaunsa hai?",
+  "answer": "Bangalore"
+},
+{
+  "question": "Bharat ka sabse bada iron and steel industry kaunsa hai?",
+  "answer": "Jamshedpur"
+},
+{
+  "question": "Bharat ka sabse bada cement industry kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada fertilizer industry kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada petrochemical industry kaunsa hai?",
+  "answer": "Jamnagar"
+},
+{
+  "question": "Bharat ka sabse bada leather industry kaunsa hai?",
+  "answer": "Kanpur"
+},
+{
+  "question": "Bharat ka sabse bada diamond industry kaunsa hai?",
+  "answer": "Surat"
+},
+{
+  "question": "Bharat ka sabse bada jewellery industry kaunsa hai?",
+  "answer": "Mumbai"
+},
+{
+  "question": "Bharat ka sabse bada paper industry kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada pharma industry kaunsa hai?",
+  "answer": "Hyderabad"
+},
+{
+  "question": "Bharat ka sabse bada shipbuilding industry kaunsa hai?",
+  "answer": "Kochi"
+},
+{
+  "question": "Bharat ka sabse bada tourism industry kaunsa hai?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Bharat ka sabse bada textile export industry kaunsa hai?",
+  "answer": "Tirupur"
+},
+{
+  "question": "Bharat ka sabse bada silk industry kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada plastic industry kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada dairy industry kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada spice industry kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada tea industry kaunsa hai?",
+  "answer": "Assam"
+},
+{
+  "question": "Bharat ka sabse bada coffee industry kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada cotton industry kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada rice industry kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada wheat industry kaunsa hai?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada sugarcane industry kaunsa hai?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada tobacco industry kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada fruit industry kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada vegetable industry kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada fish industry kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada poultry industry kaunsa hai?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Bharat ka sabse bada meat industry kaunsa hai?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada agriculture industry kaunsa hai?",
+  "answer": "Punjab"
+},
+{
+  "question": "Bharat ka sabse bada horticulture industry kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada floriculture industry kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada organic farming industry kaunsa hai?",
+  "answer": "Sikkim"
+},
+{
+  "question": "Bharat ka sabse bada poultry farming industry kaunsa hai?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Bharat ka sabse bada dairy farming industry kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada sericulture industry kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada apiculture industry kaunsa hai?",
+  "answer": "Punjab"
+},
+{
+  "question": "Bharat ka sabse bada mushroom farming industry kaunsa hai?",
+  "answer": "Himachal Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada medicinal plant industry kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada bamboo industry kaunsa hai?",
+  "answer": "Assam"
+},
+{
+  "question": "Bharat ka sabse bada jute industry kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada rubber industry kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada spice export industry kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada coir industry kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada cashew industry kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada fruit export industry kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada vegetable export industry kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada fish export industry kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada poultry export industry kaunsa hai?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Bharat ka sabse bada meat export industry kaunsa hai?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada agriculture export industry kaunsa hai?",
+  "answer": "Punjab"
+},
+{
+  "question": "Bharat ka sabse bada horticulture export industry kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada floriculture export industry kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada organic farming export industry kaunsa hai?",
+  "answer": "Sikkim"
+},
+{
+  "question": "Bharat ka sabse bada poultry farming export industry kaunsa hai?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Bharat ka sabse bada dairy farming export industry kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Bharat ka sabse bada sericulture export industry kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada apiculture export industry kaunsa hai?",
+  "answer": "Punjab"
+},
+{
+  "question": "Bharat ka sabse bada mushroom farming export industry kaunsa hai?",
+  "answer": "Himachal Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada medicinal plant export industry kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada bamboo export industry kaunsa hai?",
+  "answer": "Assam"
+},
+{
+  "question": "Bharat ka sabse bada jute export industry kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada rubber export industry kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada spice export industry kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada coir export industry kaunsa hai?",
+  "answer": "Kerala"
+},
+{
+  "question": "Bharat ka sabse bada cashew export industry kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada fruit export industry kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada vegetable export industry kaunsa hai?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Bharat ka sabse bada fish export industry kaunsa hai?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada poultry export industry kaunsa hai?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Bharat ka sabse bada meat export industry kaunsa hai?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Bharat ka sabse bada agriculture export industry kaunsa hai?",
+  "answer": "Punjab"
+},
+{
+  "question": "Bharat ka sabse bada horticulture export industry kaunsa hai?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Bharat ka sabse bada floriculture export industry kaunsa hai?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Bharat ka sabse bada organic farming export industry kaunsa hai?",
+  "answer": "Sikkim"
+},
+{
+  "question": "Bharat ka sabse bada poultry farming export industry kaunsa hai?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Bharat ka sabse bada dairy farming export industry kaunsa hai?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Which is the least populous state in India?",
+  "answer": "Sikkim"
+},
+{
+  "question": "Which is the largest state in India by area?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Which is the smallest state in India by area?",
+  "answer": "Goa"
+},
+{
+  "question": "Which is the longest river in India?",
+  "answer": "Ganges"
+},
+{
+  "question": "Which is the largest river island in India?",
+  "answer": "Majuli Island"
+},
+{
+  "question": "Which is the highest mountain peak in India?",
+  "answer": "Kangchenjunga"
+},
+{
+  "question": "Which is the largest desert in India?",
+  "answer": "Thar Desert"
+},
+{
+  "question": "Which is the largest lake in India?",
+  "answer": "Vembanad Lake"
+},
+{
+  "question": "Which is the largest saltwater lake in India?",
+  "answer": "Chilika Lake"
+},
+{
+  "question": "Which is the largest freshwater lake in India?",
+  "answer": "Wular Lake"
+},
+{
+  "question": "Which is the largest dam in India?",
+  "answer": "Bhakra Nangal Dam"
+},
+{
+  "question": "Which is the oldest dam in India?",
+  "answer": "Kallanai Dam"
+},
+{
+  "question": "Which is the longest river bridge in India?",
+  "answer": "Dhola-Sadiya Bridge"
+},
+{
+  "question": "Which is the highest railway bridge in India?",
+  "answer": "Chenab Bridge"
+},
+{
+  "question": "Which is the largest temple in India?",
+  "answer": "Akshardham Temple"
+},
+{
+  "question": "Which is the largest mosque in India?",
+  "answer": "Jama Masjid, Delhi"
+},
+{
+  "question": "Which is the largest gurdwara in India?",
+  "answer": "Golden Temple, Amritsar"
+},
+{
+  "question": "Which is the largest church in India?",
+  "answer": "St. Cathedral, Goa"
+},
+{
+  "question": "Which is the oldest temple in India?",
+  "answer": "Mundeshwari Temple"
+},
+{
+  "question": "Which is the highest waterfall in India?",
+  "answer": "Kunchikal Falls"
+},
+{
+  "question": "Which is the largest national park in India?",
+  "answer": "Hemis National Park"
+},
+{
+  "question": "Which is the largest tiger reserve in India?",
+  "answer": "Nagarjunsagar-Srisailam Tiger Reserve"
+},
+{
+  "question": "Which is the largest biosphere reserve in India?",
+  "answer": "Gulf of Mannar Biosphere Reserve"
+},
+{
+  "question": "Which is the largest wildlife sanctuary in India?",
+  "answer": "Rann of Kutch Wildlife Sanctuary"
+},
+{
+  "question": "Which is the largest mangrove forest in India?",
+  "answer": "Sundarbans"
+},
+{
+  "question": "Which is the largest mountain range in India?",
+  "answer": "Himalayas"
+},
+{
+  "question": "Which is the largest plateau in India?",
+  "answer": "Deccan Plateau"
+},
+{
+  "question": "Which is the largest coral reef in India?",
+  "answer": "Lakshadweep Coral Reef"
+},
+{
+  "question": "Which is the largest river delta in India?",
+  "answer": "Sundarbans Delta"
+},
+{
+  "question": "Which is the largest film industry in India?",
+  "answer": "Bollywood"
+},
+{
+  "question": "Which is the largest textile industry in India?",
+  "answer": "Surat"
+},
+{
+  "question": "Which is the largest automobile industry in India?",
+  "answer": "Chennai"
+},
+{
+  "question": "Which is the largest IT industry in India?",
+  "answer": "Bangalore"
+},
+{
+  "question": "Which is the largest iron and steel industry in India?",
+  "answer": "Jamshedpur"
+},
+{
+  "question": "Which is the largest cement industry in India?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Which is the largest fertilizer industry in India?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Which is the largest petrochemical industry in India?",
+  "answer": "Jamnagar"
+},
+{
+  "question": "Which is the largest leather industry in India?",
+  "answer": "Kanpur"
+},
+{
+  "question": "Which is the largest diamond industry in India?",
+  "answer": "Surat"
+},
+{
+  "question": "Which is the largest jewelry industry in India?",
+  "answer": "Mumbai"
+},
+{
+  "question": "Which is the largest paper industry in India?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Which is the largest pharma industry in India?",
+  "answer": "Hyderabad"
+},
+{
+  "question": "Which is the largest shipbuilding industry in India?",
+  "answer": "Kochi"
+},
+{
+  "question": "Which is the largest tourism industry in India?",
+  "answer": "Rajasthan"
+},
+{
+  "question": "Which is the largest textile export industry in India?",
+  "answer": "Tirupur"
+},
+{
+  "question": "Which is the largest silk industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest plastic industry in India?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Which is the largest dairy industry in India?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Which is the largest spice industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest tea industry in India?",
+  "answer": "Assam"
+},
+{
+  "question": "Which is the largest coffee industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest cotton industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest rice industry in India?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Which is the largest wheat industry in India?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Which is the largest sugarcane industry in India?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Which is the largest tobacco industry in India?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Which is the largest fruit industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest vegetable industry in India?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Which is the largest fish industry in India?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Which is the largest poultry industry in India?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Which is the largest meat industry in India?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Which is the largest agriculture industry in India?",
+  "answer": "Punjab"
+},
+{
+  "question": "Which is the largest horticulture industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest floriculture industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest organic farming industry in India?",
+  "answer": "Sikkim"
+},
+{
+  "question": "Which is the largest poultry farming industry in India?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Which is the largest dairy farming industry in India?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Which is the largest sericulture industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest apiculture industry in India?",
+  "answer": "Punjab"
+},
+{
+  "question": "Which is the largest mushroom farming industry in India?",
+  "answer": "Himachal Pradesh"
+},
+{
+  "question": "Which is the largest medicinal plant industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest bamboo industry in India?",
+  "answer": "Assam"
+},
+{
+  "question": "Which is the largest jute industry in India?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Which is the largest rubber industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest spice export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest coir industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest cashew industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest fruit export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest vegetable export industry in India?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Which is the largest fish export industry in India?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Which is the largest poultry export industry in India?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Which is the largest meat export industry in India?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Which is the largest agriculture export industry in India?",
+  "answer": "Punjab"
+},
+{
+  "question": "Which is the largest horticulture export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest floriculture export industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest organic farming export industry in India?",
+  "answer": "Sikkim"
+},
+{
+  "question": "Which is the largest poultry farming export industry in India?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Which is the largest dairy farming export industry in India?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Which is the largest sericulture export industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest apiculture export industry in India?",
+  "answer": "Punjab"
+},
+{
+  "question": "Which is the largest mushroom farming export industry in India?",
+  "answer": "Himachal Pradesh"
+},
+{
+  "question": "Which is the largest medicinal plant export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest bamboo export industry in India?",
+  "answer": "Assam"
+},
+{
+  "question": "Which is the largest jute export industry in India?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Which is the largest rubber export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest spice export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest coir export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest cashew export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest fruit export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest vegetable export industry in India?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Which is the largest fish export industry in India?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Which is the largest poultry export industry in India?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Which is the largest meat export industry in India?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Which is the largest agriculture export industry in India?",
+  "answer": "Punjab"
+},
+{
+  "question": "Which is the largest horticulture export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest floriculture export industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest organic farming export industry in India?",
+  "answer": "Sikkim"
+},
+{
+  "question": "Which is the largest poultry farming export industry in India?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Which is the largest dairy farming export industry in India?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Which is the largest sericulture export industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest apiculture export industry in India?",
+  "answer": "Punjab"
+},
+{
+  "question": "Which is the largest mushroom farming export industry in India?",
+  "answer": "Himachal Pradesh"
+},
+{
+  "question": "Which is the largest medicinal plant export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest bamboo export industry in India?",
+  "answer": "Assam"
+},
+{
+  "question": "Which is the largest jute export industry in India?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Which is the largest rubber export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest spice export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest coir export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest cashew export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest fruit export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest vegetable export industry in India?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Which is the largest fish export industry in India?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Which is the largest poultry export industry in India?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Which is the largest meat export industry in India?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Which is the largest agriculture export industry in India?",
+  "answer": "Punjab"
+},
+{
+  "question": "Which is the largest horticulture export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest floriculture export industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest organic farming export industry in India?",
+  "answer": "Sikkim"
+},
+{
+  "question": "Which is the largest poultry farming export industry in India?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Which is the largest dairy farming export industry in India?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Which is the largest sericulture export industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest apiculture export industry in India?",
+  "answer": "Punjab"
+},
+{
+  "question": "Which is the largest mushroom farming export industry in India?",
+  "answer": "Himachal Pradesh"
+},
+{
+  "question": "Which is the largest medicinal plant export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest bamboo export industry in India?",
+  "answer": "Assam"
+},
+{
+  "question": "Which is the largest jute export industry in India?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Which is the largest rubber export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest spice export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest coir export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest cashew export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest fruit export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest vegetable export industry in India?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Which is the largest fish export industry in India?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Which is the largest poultry export industry in India?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Which is the largest meat export industry in India?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Which is the largest agriculture export industry in India?",
+  "answer": "Punjab"
+},
+{
+  "question": "Which is the largest horticulture export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest floriculture export industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest organic farming export industry in India?",
+  "answer": "Sikkim"
+},
+{
+  "question": "Which is the largest poultry farming export industry in India?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Which is the largest dairy farming export industry in India?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Which is the largest sericulture export industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest apiculture export industry in India?",
+  "answer": "Punjab"
+},
+{
+  "question": "Which is the largest mushroom farming export industry in India?",
+  "answer": "Himachal Pradesh"
+},
+{
+  "question": "Which is the largest medicinal plant export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest bamboo export industry in India?",
+  "answer": "Assam"
+},
+{
+  "question": "Which is the largest jute export industry in India?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Which is the largest rubber export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest spice export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest coir export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest cashew export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest fruit export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest vegetable export industry in India?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Which is the largest fish export industry in India?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Which is the largest poultry export industry in India?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Which is the largest meat export industry in India?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Which is the largest agriculture export industry in India?",
+  "answer": "Punjab"
+},
+{
+  "question": "Which is the largest horticulture export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest floriculture export industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest organic farming export industry in India?",
+  "answer": "Sikkim"
+},
+{
+  "question": "Which is the largest poultry farming export industry in India?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Which is the largest dairy farming export industry in India?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Which is the largest sericulture export industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest apiculture export industry in India?",
+  "answer": "Punjab"
+},
+{
+  "question": "Which is the largest mushroom farming export industry in India?",
+  "answer": "Himachal Pradesh"
+},
+{
+  "question": "Which is the largest medicinal plant export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest bamboo export industry in India?",
+  "answer": "Assam"
+},
+{
+  "question": "Which is the largest jute export industry in India?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Which is the largest rubber export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest spice export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest coir export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest cashew export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest fruit export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest vegetable export industry in India?",
+  "answer": "West Bengal"
+},
+{
+  "question": "Which is the largest fish export industry in India?",
+  "answer": "Andhra Pradesh"
+},
+{
+  "question": "Which is the largest poultry export industry in India?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Which is the largest meat export industry in India?",
+  "answer": "Uttar Pradesh"
+},
+{
+  "question": "Which is the largest agriculture export industry in India?",
+  "answer": "Punjab"
+},
+{
+  "question": "Which is the largest horticulture export industry in India?",
+  "answer": "Maharashtra"
+},
+{
+  "question": "Which is the largest floriculture export industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest organic farming export industry in India?",
+  "answer": "Sikkim"
+},
+{
+  "question": "Which is the largest poultry farming export industry in India?",
+  "answer": "Tamil Nadu"
+},
+{
+  "question": "Which is the largest dairy farming export industry in India?",
+  "answer": "Gujarat"
+},
+{
+  "question": "Which is the largest sericulture export industry in India?",
+  "answer": "Karnataka"
+},
+{
+  "question": "Which is the largest apiculture export industry in India?",
+  "answer": "Punjab"
+},
+{
+  "question": "Which is the largest mushroom farming export industry in India?",
+  "answer": "Himachal Pradesh"
+},
+{
+  "question": "Which is the largest medicinal plant export industry in India?",
+  "answer": "Kerala"
+},
+{
+  "question": "Which is the largest bamboo export industry in India?",
+  "answer": "Assam"
+},
+{
+  "question": "Which is the largest jute export industry in India?",
+  "answer": "West Bengal"
+}
+]

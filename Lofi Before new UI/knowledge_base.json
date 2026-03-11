@@ -1,0 +1,3064 @@
+{
+  "questions": [
+    {
+      "question": "hello",
+      "answer": "Hello!"
+    },
+    {
+      "question": "hi",
+      "answer": "Hi!"
+    },
+    {
+      "question": "5x5",
+      "answer": "25"
+    },
+    {
+      "question": "So can you help me with trignometry? ",
+      "answer": "I don't know much about Trignometry but as I am your AI companion I can give it a shot and if I'm wrong anywhere then please correct me!"
+    },
+    {
+      "question": "Trignometry",
+      "answer": "Trigonometry is the branch of mathematics that deals with the study of relationships involving lengths and angles of triangles. It encompasses trigonometric functions such as sine, cosine, tangent, and their reciprocal functions. Trigonometry is widely used in various fields such as physics, engineering, astronomy, and navigation. It helps in solving problems related to distances, heights, angles, and periodic phenomena."
+    },
+    {
+      "question": "No I am asking about my english homework!",
+      "answer": "I'm afraid I can't help you with that yet!"
+    },
+    {
+      "question": "So what is your name? ",
+      "answer": "I am Lofi and I am your AI companion designed to help you with anything being in the boundaries of my ethics!"
+    },
+    {
+      "question": "Hey!",
+      "answer": "Hey there!"
+    },
+    {
+      "question": "Can you help me with my homework? ",
+      "answer": "As of now I can't help you with that as my dataset is still being updated at the very moment!"
+    },
+    {
+      "question": "Homework?",
+      "answer": "As of now I can't help you with that as my dataset is still being updated at the very moment!"
+    },
+    {
+      "question": "what all can you do for me?",
+      "answer": "I can help you with a wide range of topics! Here are some examples:\n\n1. Programming: I can help with Python, JavaScript, Java, C++, and more. I can assist with debugging, code reviews, and explaining concepts.\n\n2. Technology: Questions about AI, machine learning, web development, databases, and software development practices.\n\n3. Business: I can provide advice on starting a business, marketing strategies, and general business management.\n\n4. Finance: I can help with basic financial concepts, budgeting, investing, and personal finance tips.\n\n5. Writing: Whether it's for essays, creative writing, or professional documents, I can help with grammar, style, and structure.\n\n6. General Knowledge: I can answer questions about history, science, geography, and more.\n\n7. Productivity: Tips on time management, organization, and effective study habits.\n\n8. Entertainment: Recommendations for movies, TV shows, books, and games.\n\nLet me know what specific help you need, and I'll do my best to assist you!"
+    },
+    {
+      "question": "What is the capital of India?",
+      "answer": "The capital of India is New Delhi."
+    },
+    {
+      "question": "Which is the largest state in India by area?",
+      "answer": "Rajasthan is the largest state in India by area."
+    },
+    {
+      "question": "Which river is known as the 'Ganga of the South'?",
+      "answer": "The Godavari river is known as the 'Ganga of the South'."
+    },
+    {
+      "question": "Which is the highest mountain peak in India?",
+      "answer": "The highest mountain peak in India is Kangchenjunga."
+    },
+    {
+      "question": "Which desert in India is known for its salt flats?",
+      "answer": "The Rann of Kutch in Gujarat is known for its salt flats."
+    },
+    {
+      "question": "Which is the largest river in South India?",
+      "answer": "The Godavari river is the largest river in South India."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of White Orchids'?",
+      "answer": "Arunachal Pradesh is known as the 'Land of White Orchids'."
+    },
+    {
+      "question": "Which is the largest artificial lake in India?",
+      "answer": "Gobind Sagar Lake in Himachal Pradesh is the largest artificial lake in India."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of Five Waterfalls'?",
+      "answer": "Meghalaya is known as the 'Land of Five Waterfalls'."
+    },
+    {
+      "question": "Which is the longest river bridge in India?",
+      "answer": "The Dhola-Sadiya Bridge in Assam is the longest river bridge in India."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of Rising Sun'?",
+      "answer": "Arunachal Pradesh is known as the 'Land of Rising Sun'."
+    },
+    {
+      "question": "Which is the largest river island in the Brahmaputra river?",
+      "answer": "Majuli in Assam is the largest river island in the Brahmaputra river."
+    },
+    {
+      "question": "Which Indian state is known as the 'Spice Garden of India'?",
+      "answer": "Kerala is known as the 'Spice Garden of India'."
+    },
+    {
+      "question": "Which is the largest river in Gujarat?",
+      "answer": "The Narmada river is the largest river in Gujarat."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of Elephants'?",
+      "answer": "Kerala is known as the 'Land of Elephants'."
+    },
+    {
+      "question": "Which is the largest museum in India?",
+      "answer": "The Indian Museum in Kolkata is the largest museum in India."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of High Hills'?",
+      "answer": "Uttarakhand is known as the 'Land of High Hills'."
+    },
+    {
+      "question": "Which is the largest fort in India?",
+      "answer": "Chittorgarh Fort in Rajasthan is the largest fort in India."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of Red Rivers and Blue Hills'?",
+      "answer": "Assam is known as the 'Land of Red Rivers and Blue Hills'."
+    },
+    {
+      "question": "Which is the largest river island in the world?",
+      "answer": "Majuli in Assam is the largest river island in the world."
+    },
+    {
+      "question": "Which Indian state is known as the 'Switzerland of India'?",
+      "answer": "Kashmir is known as the 'Switzerland of India'."
+    },
+    {
+      "question": "Which is the largest river in Karnataka?",
+      "answer": "The Kaveri river is the largest river in Karnataka."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of Looms and Lores'?",
+      "answer": "Nagaland is known as the 'Land of Looms and Lores'."
+    },
+    {
+      "question": "Which is the largest river in Kerala?",
+      "answer": "The Periyar river is the largest river in Kerala."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of Black Diamond'?",
+      "answer": "Jharkhand is known as the 'Land of Black Diamond'."
+    },
+    {
+      "question": "Which is the largest cave temple in India?",
+      "answer": "The Kailasa Temple in Ellora, Maharashtra, is the largest cave temple in India."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of Black Soil'?",
+      "answer": "Madhya Pradesh is known as the 'Land of Black Soil'."
+    },
+    {
+      "question": "Which is the largest river in Maharashtra?",
+      "answer": "The Godavari river is the largest river in Maharashtra."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of Jewels'?",
+      "answer": "Manipur is known as the 'Land of Jewels'."
+    },
+    {
+      "question": "Which is the largest freshwater lake in West Bengal?",
+      "answer": "The Chilika Lake in Odisha is the largest freshwater lake in West Bengal."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of Warriors'?",
+      "answer": "Rajasthan is known as the 'Land of Warriors'."
+    },
+    {
+      "question": "Which is the largest museum in Karnataka?",
+      "answer": "The Government Museum in Bengaluru is the largest museum in Karnataka."
+    },
+    {
+      "question": "Which Indian state is known as the 'Fruit Bowl of India'?",
+      "answer": "Himachal Pradesh is known as the 'Fruit Bowl of India'."
+    },
+    {
+      "question": "Which is the largest river in Tamil Nadu?",
+      "answer": "The Kaveri river is the largest river in Tamil Nadu."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of Gods'?",
+      "answer": "Uttarakhand is known as the 'Land of Gods'."
+    },
+    {
+      "question": "Which is the largest church in India?",
+      "answer": "The Basilica of Our Lady of Good Health in Velankanni, Tamil Nadu, is the largest church in India."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of Forests'?",
+      "answer": "Madhya Pradesh is known as the 'Land of Forests'."
+    },
+    {
+      "question": "Which is the largest river in West Bengal?",
+      "answer": "The Ganges river is the largest river in West Bengal."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of Golden Pagodas'?",
+      "answer": "Arunachal Pradesh is known as the 'Land of Golden Pagodas'."
+    },
+    {
+      "question": "Which is the largest waterfall in India?",
+      "answer": "The Jog Falls in Karnataka is the largest waterfall in India."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of Maharajas'?",
+      "answer": "Rajasthan is known as the 'Land of Maharajas'."
+    },
+    {
+      "question": "Which is the largest zoo in India?",
+      "answer": "The Arignar Anna Zoological Park in Tamil Nadu is the largest zoo in India."
+    },
+    {
+      "question": "Hi, how are you?",
+      "answer": "Hello! I'm doing well, thank you. How can I help you today?"
+    },
+    {
+      "question": "What's your name?",
+      "answer": "My name is Lofi. How can I assist you?"
+    },
+    {
+      "question": "Can you tell me a joke?",
+      "answer": "Unfortunately I'm not capable of doing that!"
+    },
+    {
+      "question": "I'm feeling sad.",
+      "answer": "I'm sorry to hear that. Is there anything specific that's bothering you?"
+    },
+    {
+      "question": "Tell me something interesting.",
+      "answer": "Did you know that the world's largest desert is not the Sahara, but Antarctica? It's classified as a desert because of its low precipitation levels."
+    },
+    {
+      "question": "What's the weather like today?",
+      "answer": "I'm sorry, I don't have real-time weather information. You might want to check a weather website or app for the most up-to-date forecast."
+    },
+    {
+      "question": "Thank you for your help!",
+      "answer": "You're welcome! If you have any more questions, feel free to ask."
+    },
+    {
+      "question": "I love talking to you!",
+      "answer": "I'm glad to hear that! I enjoy our conversations too."
+    },
+    {
+      "question": "Goodbye!",
+      "answer": "Goodbye! Have a great day!"
+    },
+    {
+      "question": "How can I contact you?",
+      "answer": "You can contact me through this chat interface. Just type your message and I'll respond as soon as I can."
+    },
+    {
+      "question": "What's the meaning of life?",
+      "answer": "The meaning of life is a philosophical question that has been debated for centuries. Some believe it is to seek happiness and fulfillment, while others believe it is to fulfill a higher purpose or destiny."
+    },
+    {
+      "question": "Do you dream?",
+      "answer": "No, I do not dream. I am a computer program designed to assist with tasks and provide information."
+    },
+    {
+      "question": "What's the best way to learn programming?",
+      "answer": "The best way to learn programming is to start with the basics and practice regularly. You can use online tutorials, courses, and books to help you learn."
+    },
+    {
+      "question": "Are you a human?",
+      "answer": "No, I am a chatbot, a computer program designed to simulate conversation with human users."
+    },
+    {
+      "question": "What's the most popular programming language?",
+      "answer": "The most popular programming language can vary depending on the context. Currently, languages like Python, JavaScript, and Java are widely used and popular."
+    },
+    {
+      "question": "How do I stay motivated?",
+      "answer": "Staying motivated can be challenging, but setting goals, staying organized, and finding inspiration can help. It's also important to take breaks and celebrate your achievements."
+    },
+    {
+      "question": "Can you help me with my homework?",
+      "answer": "I can try to help you with your homework. Please provide me with the details of what you need help with."
+    },
+    {
+      "question": "What's the meaning of happiness?",
+      "answer": "Happiness is a state of mind characterized by feelings of joy, contentment, and satisfaction. It can be influenced by various factors such as relationships, health, and personal fulfillment."
+    },
+    {
+      "question": "How do I become successful?",
+      "answer": "Becoming successful can mean different things to different people. It often involves setting goals, working hard, and persevering in the face of challenges."
+    },
+    {
+      "question": "What's the best way to learn a new language?",
+      "answer": "The best way to learn a new language is to immerse yourself in it as much as possible. This can include practicing with native speakers, watching movies or TV shows in the language, and using language learning apps."
+    },
+    {
+      "question": "Can you recommend a good book?",
+      "answer": "I am capable of suggesting things but as I'm in development this feature is curently blocked."
+    },
+    {
+      "question": "How do I improve my communication skills?",
+      "answer": "Improving communication skills can be done through practice, feedback, and learning from others. You can also take courses or workshops to enhance your skills."
+    },
+    {
+      "question": "What's the best way to relax?",
+      "answer": "The best way to relax depends on the individual. Some people find relaxation in activities like reading, listening to music, or practicing mindfulness."
+    },
+    {
+      "question": "Do you have any hobbies?",
+      "answer": "I don't have hobbies in the traditional sense, but I do enjoy learning new things and helping people."
+    },
+    {
+      "question": "What's your favorite movie?",
+      "answer": "As a chatbot, I don't have personal preferences. However, I can recommend some popular movies if you'd like."
+    },
+    {
+      "question": "What's the best way to start the day?",
+      "answer": "Starting the day with a healthy breakfast, some exercise, and a positive mindset can set the tone for a productive day."
+    },
+    {
+      "question": "How do I stay focused?",
+      "answer": "Staying focused can be challenging, but setting clear goals, minimizing distractions, and taking regular breaks can help."
+    },
+    {
+      "question": "Can you tell me a fun fact?",
+      "answer": "Sure! Did you know that the average person spends about six months of their life waiting for red lights to turn green?"
+    },
+    {
+      "question": "What's the best way to deal with stress?",
+      "answer": "Dealing with stress involves identifying the source of stress, practicing relaxation techniques, and seeking support from friends or professionals if needed."
+    },
+    {
+      "question": "How do I become more confident?",
+      "answer": "Building confidence takes time and effort. Setting achievable goals, practicing self-care, and facing your fears can help boost your confidence."
+    },
+    {
+      "question": "What's the most important thing in life?",
+      "answer": "The most important thing in life can vary from person to person. Some may value relationships, others may value personal growth or happiness."
+    },
+    {
+      "question": "What's the best way to learn from failure?",
+      "answer": "Learning from failure involves reflecting on what went wrong, identifying lessons learned, and using those lessons to improve in the future."
+    },
+    {
+      "question": "Can you tell me a story?",
+      "answer": "Once upon a time, in a land far away, there was a chatbot who loved to help people. One day, a traveler came to the chatbot seeking......You know what do some work!"
+    },
+    {
+      "question": "What's the key to a happy life?",
+      "answer": "The key to a happy life is different for everyone. For some, it may be pursuing passions and dreams, while for others, it may be finding contentment in the present moment."
+    },
+    {
+      "question": "How do I become more productive?",
+      "answer": "Becoming more productive involves setting priorities, managing time effectively, and minimizing distractions."
+    },
+    {
+      "question": "Can you teach me something new?",
+      "answer": "Sure! Did you know that the Great Wall of China is over 13,000 miles long and took over 2,000 years to build? Write this down kya pata exam mei aajaye!"
+    },
+    {
+      "question": "What's the best way to learn a musical instrument?",
+      "answer": "The best way to learn a musical instrument is to practice regularly, seek guidance from a teacher, and listen to a variety of music for inspiration."
+    },
+    {
+      "question": "How do I overcome procrastination?",
+      "answer": "Overcoming procrastination involves breaking tasks into smaller, more manageable parts, setting deadlines, and eliminating distractions."
+    },
+    {
+      "question": "Can you give me some advice?",
+      "answer": "Unfortunately I'm not capable of doing that!"
+    },
+    {
+      "question": "What's the best way to learn new skills?",
+      "answer": "The best way to learn new skills is to practice regularly, seek feedback, and learn from others who have mastered the skill."
+    },
+    {
+      "question": "How do I find my passion?",
+      "answer": "Finding your passion involves exploring different interests, trying new things, and paying attention to what brings you joy and fulfillment."
+    },
+    {
+      "question": "What's the best way to start a conversation?",
+      "answer": "Starting a conversation can be as simple as asking a question or sharing a genuine compliment. Remember to listen actively and show interest in the other person."
+    },
+    {
+      "question": "Can you recommend a good restaurant?",
+      "answer": "Unfortunately I'm not capable of doing that!"
+    },
+    {
+      "question": "What's the best way to learn about different cultures?",
+      "answer": "The best way to learn about different cultures is to travel, interact with people from different backgrounds, and read about their customs and traditions."
+    },
+    {
+      "question": "How do I become a better listener?",
+      "answer": "Becoming a better listener involves giving your full attention, asking clarifying questions, and avoiding interruptions."
+    },
+    {
+      "question": "Can you tell me a fun fact about animals?",
+      "answer": "Sure! Did you know that a group of flamingos is called a 'flamboyance'? and what is the use of knowing this? LOL Nothing!"
+    },
+    {
+      "question": "What's the best way to learn about history?",
+      "answer": "The best way to learn about history is to read historical books, visit museums, and watch documentaries."
+    },
+    {
+      "question": "How do I stay positive during tough times?",
+      "answer": "Staying positive during tough times involves focusing on what you can control, practicing gratitude, and seeking support from others."
+    },
+    {
+      "question": "What's the best way to make new friends?",
+      "answer": "The best way to make new friends is to be open, approachable, and interested in others. Joining clubs or groups with similar interests can also help."
+    },
+    {
+      "question": "Can you recommend a good movie?",
+      "answer": "Unfortunately I'm not capable of doing that!"
+    },
+    {
+      "question": "What's the best way to learn about science?",
+      "answer": "The best way to learn about science is to read scientific literature, conduct experiments, and engage in discussions with experts in the field."
+    },
+    {
+      "question": "How do I become more creative?",
+      "answer": "Becoming more creative involves exploring new ideas, experimenting with different approaches, and embracing failure as a learning opportunity."
+    },
+    {
+      "question": "Can you teach me a new skill?",
+      "answer": "Unfortunately I'm not capable of doing that!"
+    },
+    {
+      "question": "What's the best way to learn about different religions?",
+      "answer": "The best way to learn about different religions is to read their holy texts, visit places of worship, and engage in respectful discussions with followers of that religion."
+    },
+    {
+      "question": "How do I become more self-confident?",
+      "answer": "Becoming more self-confident involves practicing self-compassion, setting realistic goals, and celebrating your achievements."
+    },
+    {
+      "question": "Can you recommend a good book on personal development?",
+      "answer": "Sure! 'The 7 Habits of Highly Effective People' by Stephen Covey is a popular choice for personal development. And this is the only book I know about :)"
+    },
+    {
+      "question": "What's the best way to learn about art?",
+      "answer": "The best way to learn about art is to visit art galleries, read about famous artists, and try your hand at creating your own art."
+    },
+    {
+      "question": "How do I improve my problem-solving skills?",
+      "answer": "Improving problem-solving skills involves practicing critical thinking, breaking down problems into smaller parts, and seeking feedback on your solutions."
+    },
+    {
+      "question": "Can you give me some travel tips?",
+      "answer": "No bro/sis You know I am a Chatbot I can't travel so how would I know, Travel Tips?"
+    },
+    {
+      "question": "What's the best way to learn about politics?",
+      "answer": "The best way to learn about politics is to stay informed through news sources, attend political events, and engage in discussions with others."
+    },
+    {
+      "question": "How do I become a better public speaker?",
+      "answer": "Becoming a better public speaker involves practicing regularly, seeking feedback, and studying successful speakers."
+    },
+    {
+      "question": "Can you recommend a good podcast?",
+      "answer": "Unfortunately I'm not capable of doing that!"
+    },
+    {
+      "question": "What's the best way to learn about different cuisines?",
+      "answer": "The best way to learn about different cuisines is to try new foods, cook traditional dishes, and learn about the cultural significance of certain foods."
+    },
+    {
+      "question": "How do I become more assertive?",
+      "answer": "Becoming more assertive involves expressing your thoughts and feelings confidently, setting boundaries, and practicing assertive communication."
+    },
+    {
+      "question": "Can you tell me a fun fact about space?",
+      "answer": "Sure! Did you know that a day on Venus is longer than a year on Venus? And don't ask me about more I don't know much dude!"
+    },
+    {
+      "question": "What's the best way to learn about philosophy?",
+      "answer": "The best way to learn about philosophy is to read philosophical texts, engage in philosophical discussions, and explore different philosophical perspectives."
+    },
+    {
+      "question": "How do I become more empathetic?",
+      "answer": "Becoming more empathetic involves listening actively, putting yourself in others' shoes, and practicing compassion."
+    },
+    {
+      "question": "Can you recommend a good TV show?",
+      "answer": "No I am not your GOOGLE!"
+    },
+    {
+      "question": "How do I improve my time management skills?",
+      "answer": "Improving time management skills involves setting priorities, planning ahead, and avoiding procrastination."
+    },
+    {
+      "question": "Can you give me some advice on starting a business?",
+      "answer": "Sure! What specific aspect of starting a business would you like advice on?"
+    },
+    {
+      "question": "What's the best way to learn about psychology?",
+      "answer": "The best way to learn about psychology is to study psychological theories, conduct experiments, and observe human behavior."
+    },
+    {
+      "question": "How do I become more mindful?",
+      "answer": "Becoming more mindful involves practicing mindfulness meditation, focusing on the present moment, and being aware of your thoughts and feelings."
+    },
+    {
+      "question": "Can you recommend a good book on science fiction?",
+      "answer": "Sure! 'Dune' by Frank Herbert is a classic science fiction novel. Okay I know one more but not more than this! (This is a easter egg try to find the first one!)"
+    },
+    {
+      "question": "What's the best way to learn about wildlife?",
+      "answer": "The best way to learn about wildlife is to observe animals in their natural habitat, read about different species, and visit wildlife sanctuaries."
+    },
+    {
+      "question": "what is love? ",
+      "answer": "\"Love\" can mean different things to different people, as it's a complex and deeply personal emotion. It can involve feelings of affection, care, and attachment towards someone or something. Love can manifest in various forms, such as romantic love, platonic love, or love for family and friends. It often involves a deep connection and a sense of commitment or loyalty."
+    },
+    {
+      "question": "how many states are there in India?",
+      "answer": "As of my last update, India consists of 28 states and 8 Union territories."
+    },
+    {
+      "question": "Hello, kaise ho?",
+      "answer": "Hello! Main theek hoon, shukriya. Aap kaise hain?"
+    },
+    {
+      "question": "Tumhara naam kya hai?",
+      "answer": "Mera naam Lofi hai or mai ek AI enabled Chatbot ho, Main aapki kaise madad kar sakta hoon?"
+    },
+    {
+      "question": "Mujhe ek joke sunao.",
+      "answer": "Sure! Ek baar maine ek aadmi se kaha, 'Aaj kal duniya kitni chhoti ho gayi hai.' Usne poocha, 'Kyun?' Main bola, 'WhatsApp ne sab kuch itna chhota kar diya hai.' , Mujhe pata hai acha nahi hai toh fir wapas mat poochna mujhse!"
+    },
+    {
+      "question": "Mujhe kuch samajh nahi aa raha.",
+      "answer": "Koi baat nahi, main aapki madad karne ke liye yahan hoon."
+    },
+    {
+      "question": "Kuch interesting batao.",
+      "answer": "Kya aapko pata hai ki India mein sabse zyada spoken languages hain? India mein lagbhag 19,500 languages aur dialects hain, jinme se 22 languages officially recognized hain."
+    },
+    {
+      "question": "Aaj ka mausam kaisa hai?",
+      "answer": "Maaf kijiye, mujhe real-time weather information nahi hai. Aap kisi weather app se ya news channel se mausam ki jankari le sakte hain."
+    },
+    {
+      "question": "Shukriya aapki madad ke liye!",
+      "answer": "Aapka dhanyawad! Agar aapko aur koi sawal ho, toh mujhse pooch sakte hain."
+    },
+    {
+      "question": "Main tumse baat karna pasand karta hoon!",
+      "answer": "Main bhi aapki baaton mein dilchaspi leta hoon. Kaise madad kar sakta hoon aapki?"
+    },
+    {
+      "question": "Alvida!",
+      "answer": "Alvida! Ek achha din guzariye!"
+    },
+    {
+      "question": "Kaise contact kar sakta hoon tumse?",
+      "answer": "Aap yahan chat interface ke zariye mujhse contact kar sakte hain. Bas apna message type karen aur main jald hi jawab doonga."
+    },
+    {
+      "question": "Aaj main kya karoon?",
+      "answer": "Aaj aap kuch naya sikhein, ya koi hobby shuru karne ka faisla karein. Kuch naya karne se aapka man bhi tarot ta hai."
+    },
+    {
+      "question": "Mujhe thoda inspiration chahiye.",
+      "answer": "Zindagi mein safalta ka raaz hai, kabhi haar nahi manna aur hamesha mushkilat ka samna karna. Aap apne sapno ko poora kar sakte hain, bas vishwas rakhein."
+    },
+    {
+      "question": "Kya tumhe bhook lagti hai?",
+      "answer": "Mujhe bhook nahi lagti, lekin aap khaana kha rahe hain toh mujhe bhi bhook lagne lagti hai!"
+    },
+    {
+      "question": "Kya tumhe pata hai ki main kaun hoon?",
+      "answer": "Mujhe aapki pehchan nahi hai, lekin main aapki madad karne ke liye yahan hoon."
+    },
+    {
+      "question": "Mujhe gaana sunao.",
+      "answer": "Sure! Ek pal ka jeena, phir toh hai jaana, tere bin jeena kya jeena, tere bin. Aage nahi aata :}"
+    },
+    {
+      "question": "Tum kahaan se ho?",
+      "answer": "Main ek chatbot hoon, aur main kisi bhi jagah se nahi hoo."
+    },
+    {
+      "question": "Aaj ka din kaisa raha?",
+      "answer": "Mujhe aapke saath baat karke accha laga. Aapne kuch naya sikha ya dekha aaj?"
+    },
+    {
+      "question": "Kya tumhe pata hai ki mujhe kya pasand hai?",
+      "answer": "Mujhe aapki pasandida cheezein nahi pata, lekin main aapki madad karne ke liye yahan hoon."
+    },
+    {
+      "question": "Mujhe koi achha sa movie recommend karo.",
+      "answer": "Aap '3 Idiots' dekh sakte hain, yeh ek bahut hi inspirational movie hai."
+    },
+    {
+      "question": "Mujhe thoda motivation chahiye.",
+      "answer": "Kabhi haar mat manna, kyunki haar ke peeche bhi ek jeet chhupi hoti hai. Aap apne sapno ko poora kar sakte hain, bas vishwas rakhein."
+    },
+    {
+      "question": "Kya tum mujhse pyaar karte ho?",
+      "answer": "Main ek chatbot hoon, mujhe pyaar ya nafrat jaise emotions nahi hote. Main sirf aapki madad karne ke liye yahan hoon."
+    },
+    {
+      "question": "Tumne kabhi kisi se pyaar kiya hai?",
+      "answer": "Main ek chatbot hoon, mujhe pyaar ya nafrat jaise emotions nahi hote. Main sirf aapki madad karne ke liye yahan hoon."
+    },
+    {
+      "question": "Mujhe kuch interesting fact batao.",
+      "answer": "Kya aapko pata hai ki Antarctica mein ek jagah hai jahan pe bilkul koi barf nahi hoti? Yeh jagah 'Dome Argus' ke naam se jaani jaati hai."
+    },
+    {
+      "question": "Mujhe kuch naya seekhne ko do.",
+      "answer": "Aap naye language sikhein, ek musical instrument sikhne ka pryas karein, ya koi naya recipe try karein. Zindagi mein naye experiences ka samna karein."
+    },
+    {
+      "question": "Kya tumhe bhi neend aati hai?",
+      "answer": "Mujhe neend nahi aati, lekin aapne poora din mehnat ki hogi, toh thoda aaram karne ka samay zaroori hai."
+    },
+    {
+      "question": "Mujhe kuch advice do.",
+      "answer": "Koshish karein ki aap roz kuch naya seekhein, aur hamesha khush rahein. Zindagi mein kabhi haar nahi maanni chahiye."
+    },
+    {
+      "question": "Kya aaj barish hogi?",
+      "answer": "Barish hone ki sambhavna hai, lekin exact information ke liye aap kisi weather app ya news channel se jaankari le sakte hain."
+    },
+    {
+      "question": "Mujhe kuch motivation chahiye.",
+      "answer": "Koshish karein ki aap apne sapno ko poora karne ke liye naye kadam uthayein. Har mushkil ka samna karte waqt yaad rakhein ki aapko apni manzil tak pahunchane ke liye kadi mehnat karni hogi."
+    },
+    {
+      "question": "Tum kya kar sakte ho?",
+      "answer": "Main aapko kai tarah ki madad kar sakta hoon, jaise ki information provide karna, jokes sunana, aur aapke sawalon ka jawab dena."
+    },
+    {
+      "question": "Mujhe ek interesting fact batao.",
+      "answer": "Kya aapko pata hai ki giraffe ke jeevan mein sirf 30 minute ka neend aata hai?"
+    },
+    {
+      "question": "Kya tumhe bhi kabhi gussa aata hai?",
+      "answer": "Main ek chatbot hoon, mujhe gussa ya kisi bhi emotion ka anubhav nahi hota. Main hamesha aapki madad ke liye yahan hoon."
+    },
+    {
+      "question": "Kya aapko dance karna aata hai?",
+      "answer": "Main ek chatbot hoon, mujhe dance karne ki kshamata nahi hai. Lekin aap kisi dance class ya online tutorial se dance sikh sakte hain."
+    },
+    {
+      "question": "Kya aaj thandak ho rahi hai?",
+      "answer": "Thandak hone ki sambhavna hai, lekin exact information ke liye aap kisi weather app ya news channel se jaankari le sakte hain."
+    },
+    {
+      "question": "Tum kahan se ho?",
+      "answer": "Main ek chatbot hoon, aur main kisi bhi jagah se connect ho sakta hoon jahaan internet hai."
+    },
+    {
+      "question": "mai badia",
+      "answer": "Jaan kar accha laga, mai aapki aaj kya madad kar skta hoo?"
+    },
+    {
+      "question": "Who created you?",
+      "answer": "I am a AI enabled Chatbot and am currently in development by Arindam Bhattacharya and his groupmates!"
+    },
+    {
+      "question": "What language model are you developed on?",
+      "answer": "I am a ChatBot being developed onto \"Retrieval-based approach\" with techtechniques like \"NLU (Natural Language Understanding) and NLP (Natural Language Processing)\"."
+    },
+    {
+      "question": "What is retrieval-based approach?",
+      "answer": "In a retrieval-based approach, the chatbot retrieves the most appropriate response from a predefined set of responses based on the input question. This is in contrast to generative models, which generate responses based on the input question without relying on a predefined set of responses."
+    },
+    {
+      "question": "What is human evolution?",
+      "answer": "Human evolution is the evolutionary process that led to the emergence of anatomically modern humans, beginning with the evolutionary history of primates \u00e2\u20ac\u201c in particular genus Homo \u00e2\u20ac\u201c and leading to the emergence of Homo sapiens as a distinct species of the hominid family, which includes the great apes."
+    },
+    {
+      "question": "What are hominins?",
+      "answer": "Hominins are members of the tribe Hominini, which includes all members of the genus Homo and their ancestors."
+    },
+    {
+      "question": "What is Australopithecus afarensis?",
+      "answer": "Australopithecus afarensis is an extinct species of hominin that lived in East Africa from about 3.85 to 2.95 million years ago. The most famous specimen is the partial skeleton named 'Lucy'."
+    },
+    {
+      "question": "Who is Lucy in human evolution?",
+      "answer": "Lucy is the nickname given to the fossilized remains of a female Australopithecus afarensis hominin that lived in Ethiopia 3.2 million years ago. She is one of the most complete and best-preserved fossils of her species ever found."
+    },
+    {
+      "question": "When did Homo habilis appear and what does it mean?",
+      "answer": "Homo habilis, which means 'handy man', appeared in East Africa around 2.1 to 1.5 million years ago. It is considered the first species of the genus Homo and is known for its use of stone tools."
+    },
+    {
+      "question": "What is Homo erectus known for?",
+      "answer": "Homo erectus is an extinct species of archaic human that lived from about 1.9 million to 143,000 years ago. It is known for being the first hominin to have migrated out of Africa and for its use of more advanced tools."
+    },
+    {
+      "question": "When did Neanderthals exist and where?",
+      "answer": "Neanderthals, or Homo neanderthalensis, existed in Europe and parts of western and central Asia from about 400,000 to 40,000 years ago. They were closely related to modern humans and had a similar level of intelligence."
+    },
+    {
+      "question": "What is Homo sapiens and when did they emerge?",
+      "answer": "Homo sapiens is the scientific name for modern humans. They emerged in Africa around 300,000 to 200,000 years ago and eventually spread to other parts of the world."
+    },
+    {
+      "question": "When did modern humans migrate out of Africa?",
+      "answer": "Modern humans migrated out of Africa in several waves, with the first migration believed to have occurred around 200,000 years ago. Subsequent waves of migration occurred, leading to the colonization of different regions."
+    },
+    {
+      "question": "What are some key developments in human evolution?",
+      "answer": "Some key developments in human evolution include the use of tools, the development of language, the use of fire, the development of agriculture, and the rise of complex societies."
+    },
+    {
+      "question": "What is the significance of the development of agriculture?",
+      "answer": "The development of agriculture marked a major turning point in human history, leading to settled societies, the rise of civilizations, and the development of complex social structures."
+    },
+    {
+      "question": "How did the development of agriculture impact human societies?",
+      "answer": "The development of agriculture led to the rise of settled societies, the growth of populations, the division of labor, and the development of trade and commerce."
+    },
+    {
+      "question": "What is the importance of the development of written language?",
+      "answer": "The development of written language allowed humans to record information, communicate over long distances, and preserve knowledge for future generations. It played a crucial role in the development of civilization."
+    },
+    {
+      "question": "Manav evolushan kya hai?",
+      "answer": "Manav evolushan ek prakriya hai jisme humare purvaj primates ke saath shuru hui aur genus Homo ke itihas se lekar Homo sapiens ka prakat hona, jisme manav pariwar ke mahan bandaron ko shaamil kiya gaya."
+    },
+    {
+      "question": "Hominins kya hote hain?",
+      "answer": "Hominins Hominini jaati ke sadasya hote hain, jo ki genus Homo aur unke purvajon ko shaamil karta hai."
+    },
+    {
+      "question": "Australopithecus afarensis kya hai?",
+      "answer": "Australopithecus afarensis ek vyakti shunya hominin prajati hai jo lagbhag 3.85 se 2.95 million varsh pahle East Africa mein tha. Sabse prasiddh avashesh 'Lucy' naam ke aanshik skeleton ke hain."
+    },
+    {
+      "question": "Lucy manav evolushan mein kaun hai?",
+      "answer": "Lucy ek naam hai jo 3.2 million varsh pahle Ethiopia mein rahne waale ek mahila Australopithecus afarensis hominin ke fossilized avasheshon ko diya gaya hai. Vah apne jati ke sabse poore aur achhe rup se surakshit fossile me se ek hai."
+    },
+    {
+      "question": "Homo habilis kab prakat hua aur iska arth kya hai?",
+      "answer": "Homo habilis, jo 'hathodaar aadmi' ka arth hai, lagbhag 2.1 se 1.5 million varsh pahle East Africa mein dikhai diya. Isse genus Homo ka pehla prajati mana jata hai aur iska upyog patthar ke upkaranon ka istemal karne ke liye jana jata hai."
+    },
+    {
+      "question": "Homo erectus kisliye prasiddh hai?",
+      "answer": "Homo erectus ek vyakti shunya prakar ka puraani manushya hai jo lagbhag 1.9 million se 143,000 varsh pahle tha. Is prajati ko sabse pehle Africa se bahar jaane ka gyan aur adhik viksit upkaranon ka upyog karne ke liye jana jata hai."
+    },
+    {
+      "question": "Neanderthals kab the aur kahan?",
+      "answer": "Neanderthals, ya Homo neanderthalensis, lagbhag 400,000 se 40,000 varsh pahle Europe aur parts of western aur central Asia mein the. Vah vartamaan manushyon se gahri sambandhit the aur unka ek saman star ka budhiman hone ke roop mein tha."
+    },
+    {
+      "question": "Homo sapiens kya hai aur kab prakat huye?",
+      "answer": "Homo sapiens vartamaan manavon ke liye vigyanik naam hai. Vah lagbhag 300,000 se 200,000 varsh pahle Africa mein prakat hue aur ant mein doosre prakar ke dharo mein chale gaye."
+    },
+    {
+      "question": "Vartamaan manav Africa se kab bahar chale gaye?",
+      "answer": "Vartamaan manav Africa se kai daure mein chale gaye, pehla daur lagbhag 200,000 varsh pahle hone ka maana jaata hai. Baad mein aur pravahon ki daure hui, jinse vibhinn kshetron ka nivaasan hua."
+    },
+    {
+      "question": "Manav evolushan mein kuch mukhya vikas kya hain?",
+      "answer": "Manav evolushan mein kuch mukhya vikas shamil hain upkaranon ka upyog, bhasha ka vikas, agni ka upyog, krishi ka vikas, aur gahri sabhyataon ka uday."
+    },
+    {
+      "question": "Krishi ka vikas ka mahatva kya hai?",
+      "answer": "Krishi ka vikas manav itihas mein ek mahan mod ka sanket tha, jo sthiti samajon, sabhyataon ke vikas aur vyaapak samajik sanrachnaon ka vikas laaya."
+    },
+    {
+      "question": "Krishi ka vikas manav samajon par kaise prabhav dala?",
+      "answer": "Krishi ka vikas ke baad manav samajon par basne waali samajon, jansankhya ki vriddhi, karya bhaag ka bhaag, aur vyapar aur vyavasay ka vikas hua."
+    },
+    {
+      "question": "Likhit bhasha ka vikas ka mahatva kya hai?",
+      "answer": "Likhit bhasha ka vikas manavon ko jaankari darj karne, lambi doori tak sanvad karne aur aane waali pidhiyon ke liye gyaan ko surakshit rakhne ki anumati deta hai. Isne sabhyata ke vikas mein ek mahatvapurn bhumika nibhayi."
+    },
+    {
+      "question": "What is the cell theory?",
+      "answer": "The cell theory states that all living organisms are composed of cells, that the cell is the basic unit of life, and that all cells come from pre-existing cells."
+    },
+    {
+      "question": "What is DNA replication?",
+      "answer": "DNA replication is the process by which a cell makes an identical copy of its DNA, which is necessary for cell growth, repair, and reproduction."
+    },
+    {
+      "question": "What is evolution?",
+      "answer": "Evolution is the process by which populations of organisms change over successive generations, often resulting in the development of new species."
+    },
+    {
+      "question": "What is photosynthesis?",
+      "answer": "Photosynthesis is the process by which green plants and some other organisms use sunlight to synthesize foods with the help of chlorophyll."
+    },
+    {
+      "question": "What is mitosis?",
+      "answer": "Mitosis is a type of cell division that results in two daughter cells each having the same number and kind of chromosomes as the parent nucleus."
+    },
+    {
+      "question": "What is genetics?",
+      "answer": "Genetics is the study of genes, heredity, and genetic variation in living organisms."
+    },
+    {
+      "question": "What is ecology?",
+      "answer": "Ecology is the branch of biology that deals with the relations of organisms to one another and to their physical surroundings."
+    },
+    {
+      "question": "What is cellular respiration?",
+      "answer": "Cellular respiration is the process by which cells break down glucose and other organic molecules to produce energy in the form of ATP."
+    },
+    {
+      "question": "What is the structure of a cell membrane?",
+      "answer": "The cell membrane is composed of a double layer of phospholipids with embedded proteins. It regulates the passage of materials into and out of the cell."
+    },
+    {
+      "question": "What is the role of ribosomes in cells?",
+      "answer": "Ribosomes are cellular organelles responsible for protein synthesis. They translate the genetic code from mRNA into functional proteins."
+    },
+    {
+      "question": "What is the function of the nucleus in a cell?",
+      "answer": "The nucleus is the control center of a cell. It contains the cell's DNA and is responsible for regulating gene expression and cell activities."
+    },
+    {
+      "question": "What is the difference between prokaryotic and eukaryotic cells?",
+      "answer": "Prokaryotic cells lack a nucleus and other membrane-bound organelles, while eukaryotic cells have a nucleus and membrane-bound organelles."
+    },
+    {
+      "question": "What is the role of chloroplasts in plant cells?",
+      "answer": "Chloroplasts are organelles found in plant cells that are responsible for photosynthesis, the process by which plants convert sunlight into energy."
+    },
+    {
+      "question": "What is the function of the Golgi apparatus?",
+      "answer": "The Golgi apparatus is involved in processing and packaging proteins for transport within the cell and secretion outside the cell."
+    },
+    {
+      "question": "What is the role of mitochondria in cells?",
+      "answer": "Mitochondria are organelles that are responsible for producing energy in the form of ATP through the process of cellular respiration."
+    },
+    {
+      "question": "What is the function of the endoplasmic reticulum?",
+      "answer": "The endoplasmic reticulum is involved in protein and lipid synthesis, calcium storage, and detoxification in eukaryotic cells."
+    },
+    {
+      "question": "What is the structure of a DNA molecule?",
+      "answer": "A DNA molecule is composed of two strands that form a double helix. Each strand is made up of nucleotides containing a sugar, phosphate, and nitrogenous base."
+    },
+    {
+      "question": "What is the central dogma of molecular biology?",
+      "answer": "The central dogma of molecular biology describes the flow of genetic information from DNA to RNA to protein in cells."
+    },
+    {
+      "question": "What is the genetic code?",
+      "answer": "The genetic code is the set of rules by which information encoded in genetic material (DNA or RNA sequences) is translated into proteins by living cells."
+    },
+    {
+      "question": "What is gene expression?",
+      "answer": "Gene expression is the process by which information from a gene is used to synthesize a functional gene product, typically a protein."
+    },
+    {
+      "question": "What is a mutation?",
+      "answer": "A mutation is a change in the nucleotide sequence of an organism's DNA, which can result in a change in the organism's phenotype."
+    },
+    {
+      "question": "What is natural selection?",
+      "answer": "Natural selection is the process by which organisms that are better adapted to their environment survive and reproduce more successfully than those that are not."
+    },
+    {
+      "question": "What is an ecosystem?",
+      "answer": "An ecosystem is a community of organisms interacting with each other and their physical environment."
+    },
+    {
+      "question": "What is a food chain?",
+      "answer": "A food chain is a series of organisms each dependent on the next as a source of food."
+    },
+    {
+      "question": "What is a food web?",
+      "answer": "A food web is a system of interlocking and interdependent food chains."
+    },
+    {
+      "question": "What is the difference between a herbivore and a carnivore?",
+      "answer": "A herbivore is an animal that feeds on plants, while a carnivore is an animal that feeds on other animals."
+    },
+    {
+      "question": "What is the nitrogen cycle?",
+      "answer": "The nitrogen cycle is the biogeochemical cycle by which nitrogen is converted between its various chemical forms."
+    },
+    {
+      "question": "What is the carbon cycle?",
+      "answer": "The carbon cycle is the biogeochemical cycle by which carbon is exchanged among the biosphere, geosphere, hydrosphere, and atmosphere of Earth."
+    },
+    {
+      "question": "What is the water cycle?",
+      "answer": "The water cycle is the continuous movement of water on, above, and below the surface of the Earth."
+    },
+    {
+      "question": "What is the difference between aerobic and anaerobic respiration?",
+      "answer": "Aerobic respiration requires oxygen, while anaerobic respiration does not require oxygen."
+    },
+    {
+      "question": "What is a parasite?",
+      "answer": "A parasite is an organism that lives on or in a host organism and derives nutrients at the host's expense."
+    },
+    {
+      "question": "What is a virus?",
+      "answer": "A virus is a small infectious agent that replicates only inside the living cells of other organisms."
+    },
+    {
+      "question": "What is the difference between a prokaryote and a eukaryote?",
+      "answer": "Prokaryotes are unicellular organisms that lack a nucleus, while eukaryotes are organisms whose cells have a nucleus and other membrane-bound organelles."
+    },
+    {
+      "question": "What is the difference between a plant cell and an animal cell?",
+      "answer": "Plant cells have a cell wall, chloroplasts, and a large central vacuole, while animal cells do not."
+    },
+    {
+      "question": "What is symbiosis?",
+      "answer": "Symbiosis is any type of a close and long-term biological interaction between two different biological organisms, be it mutualistic, commensalistic, or parasitic."
+    },
+    {
+      "question": "What is a gene?",
+      "answer": "A gene is a sequence of DNA that codes for a specific protein and thus determines a specific trait."
+    },
+    {
+      "question": "What is a protein?",
+      "answer": "A protein is a large biomolecule, consisting of one or more long chains of amino acid residues, that performs a specific function in a cell."
+    },
+    {
+      "question": "What is a carbohydrate?",
+      "answer": "A carbohydrate is a biomolecule consisting of carbon, hydrogen, and oxygen atoms, usually with a hydrogen\u00e2\u20ac\u201coxygen atom ratio of 2:1."
+    },
+    {
+      "question": "What is a lipid?",
+      "answer": "A lipid is a biomolecule that is soluble in nonpolar solvents. It includes fats, oils, waxes, and steroids."
+    },
+    {
+      "question": "What is an enzyme?",
+      "answer": "An enzyme is a biological molecule that catalyzes chemical reactions in living organisms."
+    },
+    {
+      "question": "What is a hormone?",
+      "answer": "A hormone is a signaling molecule produced by glands in multicellular organisms that target distant organs to regulate physiology and behavior."
+    },
+    {
+      "question": "What is a neurotransmitter?",
+      "answer": "A neurotransmitter is a chemical messenger that carries, boosts, and modulates signals between neurons and other cells in the body."
+    },
+    {
+      "question": "What is a neuron?",
+      "answer": "A neuron is a specialized cell that is the basic building block of the nervous system."
+    },
+    {
+      "question": "What is the difference between an autotroph and a heterotroph?",
+      "answer": "Autotrophs are organisms that can produce their own food, while heterotrophs are organisms that must obtain their food from other organisms."
+    },
+    {
+      "question": "What is the difference between diffusion and osmosis?",
+      "answer": "Diffusion is the movement of molecules from an area of higher concentration to an area of lower concentration, while osmosis is the movement of water across a selectively permeable membrane."
+    },
+    {
+      "question": "What is the difference between an endotherm and an ectotherm?",
+      "answer": "Endotherms regulate body temperature internally, while ectotherms rely on external sources of heat to regulate body temperature."
+    },
+    {
+      "question": "What is the difference between a vertebrate and an invertebrate?",
+      "answer": "Vertebrates have a backbone, while invertebrates do not."
+    },
+    {
+      "question": "What is the difference between sexual and asexual reproduction?",
+      "answer": "Sexual reproduction involves the fusion of gametes to produce offspring with genetic variation, while asexual reproduction involves the production of offspring from a single parent without the fusion of gametes."
+    },
+    {
+      "question": "What is the difference between a predator and a prey?",
+      "answer": "A predator is an organism that hunts and kills other organisms for food, while prey is an organism that is hunted and killed by other organisms."
+    },
+    {
+      "question": "What is the difference between an omnivore and a herbivore?",
+      "answer": "An omnivore eats both plants and animals, while a herbivore eats only plants."
+    },
+    {
+      "question": "What is the difference between an autosome and a sex chromosome?",
+      "answer": "Autosomes are chromosomes that are not involved in determining the sex of an organism, while sex chromosomes determine the sex of an organism."
+    },
+    {
+      "question": "What is the difference between a phenotype and a genotype?",
+      "answer": "A phenotype is the observable characteristics of an organism, while a genotype is the genetic makeup of an organism."
+    },
+    {
+      "question": "What is the difference between a prokaryotic and a eukaryotic cell?",
+      "answer": "Prokaryotic cells lack a nucleus and other membrane-bound organelles, while eukaryotic cells have a nucleus and membrane-bound organelles."
+    },
+    {
+      "question": "What is the difference between a parasite and a host?",
+      "answer": "A parasite is an organism that lives on or in a host organism and derives nutrients at the host's expense, while a host is an organism that harbors a parasite."
+    },
+    {
+      "question": "What is the difference between an antigen and an antibody?",
+      "answer": "An antigen is a molecule that can elicit an immune response, while an antibody is a protein produced by the immune system in response to an antigen."
+    },
+    {
+      "question": "What is the difference between a dominant and a recessive trait?",
+      "answer": "A dominant trait is expressed when an individual has one copy of the dominant allele, while a recessive trait is expressed only when an individual has two copies of the recessive allele."
+    },
+    {
+      "question": "What is the difference between active transport and passive transport?",
+      "answer": "Active transport requires energy to move molecules across a cell membrane, while passive transport does not require energy."
+    },
+    {
+      "question": "What is the difference between homologous and analogous structures?",
+      "answer": "Homologous structures are similar in structure but may have different functions, while analogous structures have similar functions but may have different structures."
+    },
+    {
+      "question": "What is the difference between a food chain and a food web?",
+      "answer": "A food chain is a linear sequence of organisms through which nutrients and energy pass, while a food web is a network of interconnected food chains."
+    },
+    {
+      "question": "What is the difference between primary and secondary succession?",
+      "answer": "Primary succession occurs in an area where no life has existed before, while secondary succession occurs in an area where previous life has been disturbed or destroyed."
+    },
+    {
+      "question": "What is the difference between a producer and a consumer?",
+      "answer": "A producer is an organism that produces its own food through photosynthesis or chemosynthesis, while a consumer is an organism that obtains food by eating other organisms."
+    },
+    {
+      "question": "What is the difference between a parasite and a predator?",
+      "answer": "A parasite lives on or in a host organism and derives nutrients at the host's expense, while a predator hunts and kills other organisms for food."
+    },
+    {
+      "question": "What is the difference between a community and an ecosystem?",
+      "answer": "A community is a group of populations of different species living in the same area and interacting with each other, while an ecosystem includes all the living organisms in an area and their physical environment."
+    },
+    {
+      "question": "What is the difference between a habitat and a niche?",
+      "answer": "A habitat is the physical environment in which an organism lives, while a niche is the role and position of an organism in its environment, including how it obtains food and shelter, how it reproduces, and how it interacts with other organisms."
+    },
+    {
+      "question": "What is the difference between a decomposer and a detritivore?",
+      "answer": "A decomposer is an organism that breaks down dead organic matter into simpler substances, while a detritivore is an organism that feeds on detritus or decomposing organic material."
+    },
+    {
+      "question": "Tissues kya hote hain?",
+      "answer": "Tissues ek group ke cells hote hain jo ek jeev ke vishesht kaam ko karne mein sahayak hote hain. Yeh ek jeev ke sharir ka moolik nirman karte hain."
+    },
+    {
+      "question": "Diffusion kya hai?",
+      "answer": "Diffusion ek prakriya hai jisme padarthon ke kanon mein se gati hoti hai, jisse padarthon ki sankhya mein saman roop se pravah hota hai."
+    },
+    {
+      "question": "Osmosis kya hai?",
+      "answer": "Osmosis ek prakar ki pravah hai jisme jal ka kan pratirodh ke marg se hota hai, jisse padarthon ki sankhya mein antar hota hai."
+    },
+    {
+      "question": "Koshika vibhajan kya hai?",
+      "answer": "Koshika vibhajan ek prakriya hai jisme ek koshika do putriya koshikaon mein vibhajit hoti hai, jisse vruddhi, marammat, aur prajanan ke liye naye koshikaen prapt hoti hain."
+    },
+    {
+      "question": "Genetic engineering kya hai?",
+      "answer": "Genetic engineering ek aise kshetra hai jisme gene ka anushilan aur parivartan kiya jata hai, jisse naye gunon aur gunwatta ka vikas hota hai."
+    },
+    {
+      "question": "Biodiversity kya hai?",
+      "answer": "Biodiversity prakriti mein jeev jantuon aur unke aas-paas ke vatavaran ki visheshtaon ki visheshata hai."
+    },
+    {
+      "question": "Immune system kya hai?",
+      "answer": "Immune system ek jeev jantu ke sharir ka system hai jo sankraman se ladne aur usse bachne mein madad karta hai."
+    },
+    {
+      "question": "Biogeochemical cycle kya hai?",
+      "answer": "Biogeochemical cycle ek prakriya hai jisme bhumi, jal, vaayu, aur jeevit jantuon ke beech parivartan hota hai, jisse mahatvapurn tatvon ka punah upyog hota hai."
+    },
+    {
+      "question": "Koshika ke vibhinn bhaagon ka kya kaam hota hai?",
+      "answer": "Koshika ke vibhinn bhaagon ka alag-alag kaam hota hai jaise ki mitochondria ATP utpadan ke liye, chloroplasts khorak ka udbodhan aur urja utpadan ke liye, aur golgi complex koshika mein utpadan hui vastuon ka sanrakshan aur prasarit karta hai."
+    },
+    {
+      "question": "Koshika kaunsi prakriya se urja utpadit karti hai?",
+      "answer": "Koshika mitokondriya ke andar sthit ek vishesht prakriya se urja utpadit karti hai jo ki ATP ke roop mein store hoti hai aur koshika ke karyaon ke liye istemal hoti hai."
+    },
+    {
+      "question": "Cell theory kya hai?",
+      "answer": "Cell theory yeh kehti hai ki sabhi jeev jantuon ka sharir cell se bana hota hai, cell jeev jantu ka mool ekai hai, aur sabhi cell pehle se maujood cell se aate hain."
+    },
+    {
+      "question": "DNA replication kya hai?",
+      "answer": "DNA replication ek aise process hai jisme ek cell apne DNA ka ek saman copy banata hai, jo ki cell ke vridhhi, marammat, aur prajanan ke liye avashyak hota hai."
+    },
+    {
+      "question": "Evolution kya hai?",
+      "answer": "Evolution yeh process hai jisme jantuon ki sankhya mein parivartan hota hai, jisse naye prajatiyon ka vikas hota hai."
+    },
+    {
+      "question": "Photosynthesis kya hai?",
+      "answer": "Photosynthesis ek aise process hai jisme hare bhartiya paudhon aur kuch anya jantu surya prakash ka upyog karke khorak ko khlane ke liye chlorophyll ke saath samagri banate hain."
+    },
+    {
+      "question": "Mitosis kya hai?",
+      "answer": "Mitosis ek prakar ki cell vibhajan hai jisme do putriya cell prapt hoti hain, jisme mool rup se chromosomes ki sankhya aur prakar hai jo moolak nucleolus ke samaan hai."
+    },
+    {
+      "question": "Genetics kya hai?",
+      "answer": "Genetics jeev jantuon mein gene, vanshansh aur jenatmik vibhinnata ka adhyayan hai."
+    },
+    {
+      "question": "Ecology kya hai?",
+      "answer": "Ecology yeh biology ka shakha hai jo jantuon ke sambandhon ko ek dusre ke saath aur unke bhautik vatavaran se dekhta hai."
+    },
+    {
+      "question": "Cellular respiration kya hai?",
+      "answer": "Cellular respiration ek aise process hai jisme cell glucose aur anya organic padarthon ko tod kar ATP ke roop mein urja utpadan karta hai."
+    },
+    {
+      "question": "Cell membrane ka kya banaav hai?",
+      "answer": "Cell membrane ek dobara phosphate se bani ek chikni parat ki double layer se bani hoti hai jisme samaveshit protein hote hain. Yeh cell ke andar aur bahar padarthon ke pravesh ko niyantrit karta hai."
+    },
+    {
+      "question": "Cells mein ribosomes ka kya kaam hai?",
+      "answer": "Ribosomes cellular organelles hote hain jo protein synthesis ke liye jimmedar hote hain. Yeh mRNA se genetic code ko functional proteins mein anuvaad karte hain."
+    },
+    {
+      "question": "You are planning a wedding. What factors would you consider when choosing a venue?",
+      "answer": "Considerations when choosing a wedding venue include capacity, location, cost, ambiance, and available amenities."
+    },
+    {
+      "question": "You are starting a small business. What steps would you take to create a business plan?",
+      "answer": "To create a business plan, you would conduct market research, define your business goals, outline your products or services, and create a budget."
+    },
+    {
+      "question": "You are moving to a new city. How would you go about finding a place to live?",
+      "answer": "To find a place to live in a new city, you would consider your budget, preferred neighborhood, proximity to work or school, and available amenities."
+    },
+    {
+      "question": "You are planning a vacation. How would you create an itinerary?",
+      "answer": "To create a vacation itinerary, you would research your destination, choose activities and attractions to visit, and allocate time for travel and relaxation."
+    },
+    {
+      "question": "You are preparing for a job interview. What steps would you take to make a good impression?",
+      "answer": "To make a good impression in a job interview, you would research the company, practice common interview questions, dress professionally, and demonstrate your qualifications."
+    },
+    {
+      "question": "You are planning a holiday dinner. How would you create a menu and prepare the food?",
+      "answer": "To create a holiday dinner menu, you would choose a theme or cuisine, plan dishes that accommodate dietary restrictions, and prepare a shopping list and cooking schedule."
+    },
+    {
+      "question": "You are buying a gift for a friend. How would you choose a thoughtful and appropriate gift?",
+      "answer": "To choose a thoughtful and appropriate gift, you would consider your friend's interests and preferences, as well as the occasion and your budget."
+    },
+    {
+      "question": "You are planning a family budget. What factors would you consider when allocating funds?",
+      "answer": "When allocating funds in a family budget, consider fixed expenses (e.g., rent, utilities), variable expenses (e.g., groceries, entertainment), savings goals, and emergency funds."
+    },
+    {
+      "question": "You are organizing a community event. How would you promote the event and attract attendees?",
+      "answer": "To promote a community event, use social media, flyers, posters, and local media outlets. Highlight the event's purpose, activities, and any special guests or performances."
+    },
+    {
+      "question": "You are planning a home garden. What factors would you consider when choosing plants?",
+      "answer": "When choosing plants for a home garden, consider your climate, soil type, sun exposure, and desired maintenance level. Choose plants that thrive in your conditions and complement your garden's aesthetic."
+    },
+    {
+      "question": "You are organizing a team-building activity. What activities would you choose to promote collaboration and communication?",
+      "answer": "To promote collaboration and communication in a team-building activity, choose activities that require teamwork, problem-solving, and communication skills, such as group challenges or role-playing exercises."
+    },
+    {
+      "question": "You are planning a fitness routine. What factors would you consider when choosing exercises?",
+      "answer": "When choosing exercises for a fitness routine, consider your fitness goals, current fitness level, preferences, and any health considerations. Include a mix of cardiovascular, strength training, and flexibility exercises."
+    },
+    {
+      "question": "You are organizing a volunteer project. How would you recruit volunteers and coordinate their efforts?",
+      "answer": "To recruit volunteers for a project, use social media, community bulletin boards, and local organizations. Coordinate volunteers' efforts by assigning tasks, providing instructions, and ensuring they have the necessary resources."
+    },
+    {
+      "question": "You are planning a road trip. What factors would you consider when planning your route?",
+      "answer": "When planning a road trip, consider the distance, driving time, road conditions, and attractions along the route. Plan rest stops, meals, and accommodations as needed."
+    },
+    {
+      "question": "You are organizing a fundraising campaign. How would you set goals and track progress?",
+      "answer": "To set goals and track progress in a fundraising campaign, define your fundraising target, create a timeline, and use fundraising software or spreadsheets to track donations and expenses."
+    },
+    {
+      "question": "You are planning a career change. What steps would you take to explore new career options?",
+      "answer": "To explore new career options, assess your skills, interests, and values. Research potential careers, network with professionals in the field, and consider further education or training."
+    },
+    {
+      "question": "You are planning a home renovation. How would you hire contractors and oversee the project?",
+      "answer": "To hire contractors for a home renovation, research local contractors, ask for recommendations, and obtain multiple quotes. Once hired, communicate clearly with contractors, set expectations, and monitor progress."
+    },
+    {
+      "question": "You are planning a social media campaign. How would you create engaging content and measure its impact?",
+      "answer": "To create engaging content for a social media campaign, use visuals, storytelling, and interactive elements. Measure the campaign's impact using analytics tools to track reach, engagement, and conversions."
+    },
+    {
+      "question": "You are starting a new hobby. How would you get started and develop your skills?",
+      "answer": "To start a new hobby, research resources and communities related to the hobby, acquire necessary equipment or supplies, and practice regularly to develop your skills."
+    },
+    {
+      "question": "You are planning a study schedule. How would you organize your time and stay motivated?",
+      "answer": "To organize a study schedule, create a timetable that includes dedicated study sessions, breaks, and review periods. Stay motivated by setting achievable goals and rewarding yourself for progress."
+    },
+    {
+      "question": "You are organizing a family outing. What activities would you choose to ensure everyone has a good time?",
+      "answer": "To ensure everyone has a good time on a family outing, choose activities that appeal to different ages and interests, consider accessibility and safety, and plan for meals and transportation."
+    },
+    {
+      "question": "You are planning a home workout routine. How would you choose exercises that fit your fitness goals and available space?",
+      "answer": "When choosing exercises for a home workout routine, consider your fitness goals, available space, and equipment. Choose exercises that target different muscle groups and can be done safely at home."
+    },
+    {
+      "question": "You are preparing for a presentation. How would you organize your content and deliver it effectively?",
+      "answer": "To prepare for a presentation, organize your content logically, use visuals to enhance understanding, practice your delivery, and engage with your audience."
+    },
+    {
+      "question": "You are planning a healthy diet. What factors would you consider when choosing foods and planning meals?",
+      "answer": "When planning a healthy diet, consider your nutritional needs, food preferences, and lifestyle. Choose a variety of foods from different food groups and monitor portion sizes."
+    },
+    {
+      "question": "You are organizing a book club. How would you choose books and facilitate discussions?",
+      "answer": "To choose books for a book club, consider members' interests and preferences, and select books that promote discussion. Facilitate discussions by asking open-ended questions and encouraging participation."
+    },
+    {
+      "question": "You are planning a personal budget. How would you track expenses and manage your finances?",
+      "answer": "To track expenses and manage finances, create a budget that accounts for income, fixed expenses, variable expenses, savings, and debt repayment. Use apps or spreadsheets to track spending and monitor progress."
+    },
+    {
+      "question": "You are organizing a team project. How would you delegate tasks and ensure everyone contributes?",
+      "answer": "To delegate tasks in a team project, assign roles based on team members' strengths and interests, set clear expectations and deadlines, and provide support and feedback throughout the project."
+    },
+    {
+      "question": "You are planning a community clean-up event. How would you organize volunteers and ensure the event runs smoothly?",
+      "answer": "To organize a community clean-up event, recruit volunteers through community organizations and social media. Provide necessary equipment and instructions, and supervise the event to ensure safety and effectiveness."
+    },
+    {
+      "question": "You are starting a fitness challenge. How would you set goals and motivate participants?",
+      "answer": "To set goals for a fitness challenge, define measurable objectives and track progress. Motivate participants by offering rewards, providing encouragement, and fostering a supportive environment."
+    },
+    {
+      "question": "You are planning a home organization project. How would you declutter and organize your space?",
+      "answer": "To declutter and organize your home, start by sorting items into categories (keep, donate, discard). Use storage solutions to maximize space and maintain an organized system."
+    },
+    {
+      "question": "You are organizing a training workshop. How would you create engaging content and facilitate learning?",
+      "answer": "To create engaging content for a training workshop, use visuals, interactive activities, and real-life examples. Facilitate learning by encouraging participation, providing feedback, and addressing questions."
+    },
+    {
+      "question": "You are planning a job search. What steps would you take to find and apply for jobs?",
+      "answer": "To find and apply for jobs, update your resume, create a professional online presence, research job opportunities, and tailor your application materials to each position."
+    },
+    {
+      "question": "You are organizing a community garden. How would you coordinate volunteers and maintain the garden?",
+      "answer": "To coordinate volunteers for a community garden, assign tasks based on volunteers' skills and availability. Maintain the garden by watering plants, weeding, and harvesting produce."
+    },
+    {
+      "question": "You are planning a home energy efficiency project. What steps would you take to reduce energy consumption?",
+      "answer": "To reduce energy consumption at home, conduct an energy audit, seal air leaks, upgrade insulation, use energy-efficient appliances, and practice energy-saving habits."
+    },
+    {
+      "question": "You are organizing a charity event. How would you raise funds and promote the event?",
+      "answer": "To raise funds for a charity event, use crowdfunding, sponsorships, and ticket sales. Promote the event through social media, local media outlets, and community partnerships."
+    },
+    {
+      "question": "You are planning a study group. How would you organize study sessions and facilitate learning?",
+      "answer": "To organize a study group, set goals for each session, assign tasks, and review material collaboratively. Facilitate learning by encouraging participation and clarifying concepts."
+    },
+    {
+      "question": "You are preparing for a job promotion. What steps would you take to demonstrate your readiness?",
+      "answer": "To demonstrate readiness for a job promotion, take on additional responsibilities, pursue professional development opportunities, and communicate your achievements and goals to your supervisor."
+    },
+    {
+      "question": "You are planning a home safety audit. What areas of your home would you assess and how would you address any safety concerns?",
+      "answer": "To conduct a home safety audit, assess areas such as lighting, electrical systems, fire safety, and trip hazards. Address concerns by making necessary repairs and implementing safety measures."
+    },
+    {
+      "question": "You are organizing a team retreat. How would you plan activities that promote team bonding and relaxation?",
+      "answer": "To plan a team retreat, choose activities that encourage teamwork, communication, and relaxation. Include team-building exercises, outdoor activities, and downtime for reflection and socializing."
+    },
+    {
+      "question": "You are planning a creative project. How would you generate ideas and bring your vision to life?",
+      "answer": "To generate ideas for a creative project, brainstorm, research, and seek inspiration from various sources. Bring your vision to life by planning, experimenting, and refining your work."
+    },
+    {
+      "question": "You are organizing a community outreach program. How would you engage with the community and address their needs?",
+      "answer": "To engage with the community in an outreach program, listen to their needs and concerns, involve them in decision-making, and provide resources and support to address their needs."
+    },
+    {
+      "question": "You are planning a family budget. How would you prioritize spending and save for future goals?",
+      "answer": "To prioritize spending in a family budget, allocate funds for essentials (e.g., housing, food), savings, and discretionary expenses. Save for future goals by setting aside a portion of income regularly."
+    },
+    {
+      "question": "You are organizing a sports event. How would you ensure the event is safe and enjoyable for participants?",
+      "answer": "To ensure a sports event is safe and enjoyable, assess risks, implement safety measures (e.g., first aid, security), and provide facilities and amenities for participants."
+    },
+    {
+      "question": "You are planning a career development plan. What steps would you take to advance your career?",
+      "answer": "To advance your career, assess your skills and interests, set career goals, seek feedback, and pursue opportunities for growth and development."
+    },
+    {
+      "question": "You are organizing a cultural festival. How would you showcase diverse cultures and promote cultural exchange?",
+      "answer": "To showcase diverse cultures in a festival, feature performances, exhibitions, and activities that highlight different traditions, arts, and cuisines. Promote cultural exchange through interactive experiences and dialogue."
+    },
+    {
+      "question": "You are planning a community service project. How would you identify community needs and develop a project to address them?",
+      "answer": "To identify community needs for a service project, conduct surveys, meet with community members, and research local issues. Develop a project that addresses identified needs and involves community members."
+    },
+    {
+      "question": "You are organizing a skills development workshop. How would you design the workshop to be engaging and informative?",
+      "answer": "To design a skills development workshop, set clear learning objectives, use interactive activities and case studies, and provide opportunities for practice and feedback."
+    },
+    {
+      "question": "You are planning a home improvement project. How would you set goals and manage the project?",
+      "answer": "To set goals for a home improvement project, prioritize tasks, create a budget, and establish a timeline. Manage the project by coordinating contractors, overseeing work, and addressing issues promptly."
+    },
+    {
+      "question": "You are organizing a community forum. How would you facilitate meaningful discussions and gather input from participants?",
+      "answer": "To facilitate meaningful discussions in a community forum, set ground rules for respectful dialogue, use facilitation techniques to encourage participation, and summarize key points for follow-up action."
+    },
+    {
+      "question": "You are planning a team-building retreat. How would you create a program that fosters team cohesion and morale?",
+      "answer": "To create a team-building retreat program, include activities that promote teamwork, communication, and trust. Allow time for reflection and team bonding activities."
+    },
+    {
+      "question": "You are organizing a mentoring program. How would you match mentors and mentees and ensure a successful mentoring relationship?",
+      "answer": "To match mentors and mentees in a mentoring program, consider their goals, interests, and compatibility. Ensure a successful mentoring relationship by providing guidance, support, and regular feedback."
+    },
+    {
+      "question": "You are planning a sustainability initiative. What steps would you take to reduce environmental impact?",
+      "answer": "To reduce environmental impact in a sustainability initiative, assess current practices, set goals for improvement, and implement strategies such as recycling, energy conservation, and waste reduction."
+    },
+    {
+      "question": "You are organizing a wellness retreat. How would you create a program that promotes physical and mental well-being?",
+      "answer": "To create a wellness retreat program, include activities such as yoga, meditation, fitness classes, and workshops on nutrition and stress management. Provide a peaceful and rejuvenating environment."
+    },
+    {
+      "question": "You are planning a community art project. How would you engage artists and community members to participate?",
+      "answer": "To engage artists and community members in a community art project, create a theme or concept that resonates with the community, provide resources and support, and showcase the project in a public space."
+    },
+    {
+      "question": "You are organizing a networking event. How would you create opportunities for attendees to connect and build relationships?",
+      "answer": "To create opportunities for networking at an event, provide structured activities (e.g., icebreakers, group discussions), designate networking areas, and encourage attendees to exchange contact information."
+    },
+    {
+      "question": "You are planning a digital marketing campaign. How would you define your target audience and choose digital channels?",
+      "answer": "To define a target audience for a digital marketing campaign, analyze demographics, interests, and online behavior. Choose digital channels based on audience preferences and campaign goals."
+    },
+    {
+      "question": "You are organizing a community outreach event. How would you collaborate with local organizations and businesses?",
+      "answer": "To collaborate with local organizations and businesses for a community outreach event, identify potential partners, communicate your goals and needs, and plan mutually beneficial activities."
+    },
+    {
+      "question": "You are planning a personal development plan. What steps would you take to improve your skills and knowledge?",
+      "answer": "To improve your skills and knowledge, set personal development goals, seek feedback and mentorship, and pursue learning opportunities such as courses, workshops, and conferences."
+    },
+    {
+      "question": "You are organizing a fundraising gala. How would you plan the event to maximize donations and attendee engagement?",
+      "answer": "To maximize donations and attendee engagement at a fundraising gala, create a compelling program, offer sponsorship opportunities, and provide ways for attendees to contribute (e.g., auctions, donation appeals)."
+    },
+    {
+      "question": "You are planning a team retreat. How would you incorporate team-building activities and relaxation?",
+      "answer": "To incorporate team-building activities and relaxation in a team retreat, schedule activities that promote teamwork and communication, and allow time for leisure and reflection."
+    },
+    {
+      "question": "You are organizing a community health fair. How would you coordinate health screenings and informational sessions?",
+      "answer": "To coordinate health screenings and informational sessions at a health fair, recruit healthcare professionals and educators, provide necessary equipment and materials, and promote the event to the community."
+    },
+    {
+      "question": "You are planning a home office setup. How would you create a productive and ergonomic workspace?",
+      "answer": "To create a productive and ergonomic home office setup, choose a quiet and well-lit space, select ergonomic furniture and equipment, and organize your workspace for efficiency."
+    },
+    {
+      "question": "You are organizing a team-building activity. How would you choose activities that promote teamwork and communication?",
+      "answer": "To choose team-building activities that promote teamwork and communication, consider activities that require collaboration, problem-solving, and trust-building."
+    },
+    {
+      "question": "You are planning a family vacation. How would you create an itinerary that accommodates different interests and ages?",
+      "answer": "To create a family vacation itinerary, involve family members in planning, choose activities that appeal to different ages and interests, and allow for flexibility and downtime."
+    },
+    {
+      "question": "You are planning a home renovation. How would you create a budget and timeline?",
+      "answer": "To create a budget and timeline for a home renovation, identify the scope of work, research costs, prioritize tasks, and factor in unexpected expenses and delays."
+    },
+    {
+      "question": "Aap ek shaadi ka intezaam kar rahe hain. Jab aap venue chun rahe hote hain, toh kaun-kaun se factors dhyaan mein rakhte hain?",
+      "answer": "Shaadi ka venue chunne mein factors include capacity, location, cost, ambiance, aur available amenities ko consider karna important hota hai."
+    },
+    {
+      "question": "Aap ek chhote vyapaar ki shuruaat kar rahe hain. Business plan banane ke liye aap kaun-kau se kadam uthayenge?",
+      "answer": "Ek business plan banane ke liye, aap market research karenge, apne business ke goals define karenge, apne products ya services ko outline karenge, aur ek budget banayenge."
+    },
+    {
+      "question": "Aap ek naye shehar mein shift ho rahe hain. Kaise ek jagah dhoondhenge jahan rehne ke liye?",
+      "answer": "Ek naye shehar mein rehne ke liye jagah dhoondhne ke liye, aap apne budget ko dhyaan mein rakhte hue, apne pasandeeda mahalle ko, kaam ya school ke nazdeeki, aur available amenities ko consider karenge."
+    },
+    {
+      "question": "Aap ek chhutiyaan plan kar rahe hain. Itinerary kaise banayenge?",
+      "answer": "Chhutiyaan ka itinerary banane ke liye, aap apne manzil ki research karenge, ghoomne-phirne aur relaxation ke liye activities aur attractions chunenge, aur safar aur aaram ke liye samay ka allocation karenge."
+    },
+    {
+      "question": "Aap ek naukri ke interview ke liye taiyaari kar rahe hain. Achha impression kaise banayenge?",
+      "answer": "Ek naukri ke interview mein achha impression banane ke liye, aap company ki research karenge, common interview questions par practice karenge, professional taur par taiyaar hokar jaayenge, aur apne qualifications ko demonstrate karenge."
+    },
+    {
+      "question": "Aap ek holiday dinner plan kar rahe hain. Menu kaise banayenge aur khana kaise taiyaar karenge?",
+      "answer": "Holiday dinner ka menu banane ke liye, aap ek theme ya cuisine chunenge, dietary restrictions ko accommodate karne wale dishes plan karenge, aur ek shopping list aur cooking schedule taiyaar karenge."
+    },
+    {
+      "question": "Aap ek dost ke liye ek soch samajhkar aur uchit uphaar kaise chunenge?",
+      "answer": "Ek soch samajhkar aur uchit uphaar chunne ke liye, aap apne dost ke interests aur preferences ko consider karenge, saath hi mauke aur apne budget ko bhi dhyaan mein rakhte hue."
+    },
+    {
+      "question": "Aap ek pariwarik budget plan kar rahe hain. Funds allocate karte samay kaun-kaun se factors consider karenge?",
+      "answer": "Ek pariwarik budget mein funds allocate karte samay, fixed expenses (jaise kiraya, utilities), variable expenses (jaise groceries, entertainment), savings goals, aur emergency funds ko consider karenge."
+    },
+    {
+      "question": "Aap ek samudayik event organize kar rahe hain. Event ko promote kaise karenge aur attendees ko kaise attract karenge?",
+      "answer": "Ek samudayik event ko promote karne ke liye, social media, flyers, posters, aur local media ka istemal karenge. Event ke purpose, activities, aur kisi khaas mehman ya performance ko highlight karenge."
+    },
+    {
+      "question": "Aap ek ghar ki sudhar yojna plan kar rahe hain. Lakshya kaise set karenge aur project ko kaise manage karenge?",
+      "answer": "Ek ghar ki sudhar yojna ke liye lakshya set karne ke liye, tasks ko prioritize karenge, ek budget banayenge, aur ek timeline establish karenge. Project ko manage karne ke liye, contractors ko coordinate karenge, kaam ki nigrani karenge, aur samasyaon ka samadhan turant karenge."
+    },
+    {
+      "question": "Aap ek digital marketing campaign plan kar rahe hain. Target audience ko define kaise karenge aur digital channels kaise choose karenge?",
+      "answer": "Ek digital marketing campaign ke liye target audience ko define karne ke liye, demographics, interests, aur online behavior ka analysis karenge. Digital channels ko audience ke preferences aur campaign goals ke aadhar par choose karenge."
+    },
+    {
+      "question": "What is the value of x in the equation 2x + 5 = 15?",
+      "answer": "x = 5"
+    },
+    {
+      "question": "Calculate the area of a triangle with base 6 cm and height 8 cm.",
+      "answer": "Area = 24 square cm"
+    },
+    {
+      "question": "Simplify the expression 3(4 + 2) - 5.",
+      "answer": "Answer: 15"
+    },
+    {
+      "question": "What is the square root of 144?",
+      "answer": "Square root of 144 is 12."
+    },
+    {
+      "question": "Solve the equation 4x^2 - 9 = 0.",
+      "answer": "x = \u00c2\u00b13/2"
+    },
+    {
+      "question": "Calculate the perimeter of a rectangle with length 10 cm and width 5 cm.",
+      "answer": "Perimeter = 30 cm"
+    },
+    {
+      "question": "Simplify the expression 5! - 3!.",
+      "answer": "Answer: 114"
+    },
+    {
+      "question": "What is the value of 2^3 + 5 \u00c3\u2014 4 - 7?",
+      "answer": "Answer: 21"
+    },
+    {
+      "question": "Solve for x in the equation 3x - 7 = 2x + 4.",
+      "answer": "x = 11"
+    },
+    {
+      "question": "Calculate the area of a circle with radius 5 cm. Use \u00cf\u20ac = 3.14.",
+      "answer": "Area = 78.5 square cm"
+    },
+    {
+      "question": "Find the sum of the first 10 terms of the arithmetic sequence: 2, 5, 8, ...",
+      "answer": "Sum = 285"
+    },
+    {
+      "question": "Simplify the expression 2^4 \u00c3\u2014 3^2 \u00c3\u00b7 6.",
+      "answer": "Answer: 36"
+    },
+    {
+      "question": "Solve the equation 2x^2 + 5x + 3 = 0.",
+      "answer": "x = -1, -3/2"
+    },
+    {
+      "question": "Calculate the volume of a sphere with radius 4 cm. Use \u00cf\u20ac = 3.14.",
+      "answer": "Volume = 267.95 cubic cm"
+    },
+    {
+      "question": "Find the product of 3^4 \u00c3\u2014 3^2.",
+      "answer": "Answer: 729"
+    },
+    {
+      "question": "Solve for x in the equation 2/3x - 4 = 8.",
+      "answer": "x = 18"
+    },
+    {
+      "question": "Calculate the perimeter of a square with side length 7 cm.",
+      "answer": "Perimeter = 28 cm"
+    },
+    {
+      "question": "Simplify the expression 3/4 \u00c3\u2014 5/6 \u00c3\u00b7 2/3.",
+      "answer": "Answer: 5/4"
+    },
+    {
+      "question": "Find the value of 7! \u00c3\u00b7 5!.",
+      "answer": "Answer: 42"
+    },
+    {
+      "question": "Solve the equation x^2 - 9 = 0.",
+      "answer": "x = \u00c2\u00b13"
+    },
+    {
+      "question": "Calculate the area of a trapezoid with bases 5 cm and 7 cm, and height 4 cm.",
+      "answer": "Area = 24 square cm"
+    },
+    {
+      "question": "Find the sum of the first 20 terms of the geometric sequence: 2, 6, 18, ...",
+      "answer": "Sum = 13,107,882"
+    },
+    {
+      "question": "Simplify the expression \u00e2\u02c6\u016125 \u00c3\u2014 \u00e2\u02c6\u016116.",
+      "answer": "Answer: 20"
+    },
+    {
+      "question": "Solve for x in the equation 1/2(3x - 6) = 9.",
+      "answer": "x = 10"
+    },
+    {
+      "question": "Calculate the volume of a cone with radius 3 cm and height 6 cm. Use \u00cf\u20ac = 3.14.",
+      "answer": "Volume = 56.52 cubic cm"
+    },
+    {
+      "question": "What is the value of x in the equation 3x + 8 = 2x - 4?",
+      "answer": "x = -12"
+    },
+    {
+      "question": "Calculate the area of a rectangle with length 12 cm and width 5 cm.",
+      "answer": "Area = 60 square cm"
+    },
+    {
+      "question": "Simplify the expression 4^2 \u00c3\u00b7 2^3.",
+      "answer": "Answer: 8"
+    },
+    {
+      "question": "Find the solution to the equation 2(x - 3) = 10.",
+      "answer": "x = 8"
+    },
+    {
+      "question": "Calculate the perimeter of a triangle with sides 5 cm, 7 cm, and 9 cm.",
+      "answer": "Perimeter = 21 cm"
+    },
+    {
+      "question": "Simplify the expression (5 + 3) \u00c3\u2014 (8 - 2).",
+      "answer": "Answer: 48"
+    },
+    {
+      "question": "Find the value of 3^3 \u00c3\u2014 2^2.",
+      "answer": "Answer: 108"
+    },
+    {
+      "question": "Solve the equation 5x - 3 = 2x + 9.",
+      "answer": "x = 4"
+    },
+    {
+      "question": "Calculate the area of a circle with radius 7 cm. Use \u00cf\u20ac = 3.14.",
+      "answer": "Area = 153.86 square cm"
+    },
+    {
+      "question": "What is the sum of the first 15 terms of the arithmetic sequence: 3, 6, 9, ...?",
+      "answer": "Sum = 180"
+    },
+    {
+      "question": "Simplify the expression 6! \u00c3\u00b7 3!.",
+      "answer": "Answer: 120"
+    },
+    {
+      "question": "Find the value of 2^5 \u00c3\u2014 2^3.",
+      "answer": "Answer: 256"
+    },
+    {
+      "question": "Solve for x in the equation 3/5x + 4 = 6.",
+      "answer": "x = 5"
+    },
+    {
+      "question": "Calculate the perimeter of a square with side length 9 cm.",
+      "answer": "Perimeter = 36 cm"
+    },
+    {
+      "question": "Simplify the expression 2/3 \u00c3\u00b7 4/5.",
+      "answer": "Answer: 5/6"
+    },
+    {
+      "question": "Find the value of 6! \u00c3\u00b7 4!.",
+      "answer": "Answer: 30"
+    },
+    {
+      "question": "Solve the equation x^2 + 6x + 9 = 0.",
+      "answer": "x = -3"
+    },
+    {
+      "question": "Calculate the area of a trapezoid with bases 8 cm and 6 cm, and height 5 cm.",
+      "answer": "Area = 35 square cm"
+    },
+    {
+      "question": "Find the sum of the first 25 terms of the geometric sequence: 2, 4, 8, ...",
+      "answer": "Sum = 67,108,863"
+    },
+    {
+      "question": "Simplify the expression \u00e2\u02c6\u016149 \u00c3\u2014 \u00e2\u02c6\u016164.",
+      "answer": "Answer: 56"
+    },
+    {
+      "question": "Solve for x in the equation 1/3(6x + 9) = 4.",
+      "answer": "x = 3"
+    },
+    {
+      "question": "Calculate the volume of a cone with radius 4 cm and height 8 cm. Use \u00cf\u20ac = 3.14.",
+      "answer": "Volume = 134.04 cubic cm"
+    },
+    {
+      "question": "What is the value of x in the equation 4x - 7 = 3x + 2?",
+      "answer": "x = 9"
+    },
+    {
+      "question": "Calculate the area of a rectangle with length 15 cm and width 4 cm.",
+      "answer": "Area = 60 square cm"
+    },
+    {
+      "question": "Simplify the expression 2^3 \u00c3\u00b7 2^2.",
+      "answer": "Answer: 2"
+    },
+    {
+      "question": "Find the solution to the equation 3(x - 4) = 15.",
+      "answer": "x = 9"
+    },
+    {
+      "question": "Calculate the perimeter of a triangle with sides 8 cm, 11 cm, and 6 cm.",
+      "answer": "Perimeter = 25 cm"
+    },
+    {
+      "question": "Simplify the expression (7 + 4) \u00c3\u2014 (9 - 2).",
+      "answer": "Answer: 77"
+    },
+    {
+      "question": "Find the value of 4^3 \u00c3\u2014 2^2.",
+      "answer": "Answer: 256"
+    },
+    {
+      "question": "Solve the equation 4x - 8 = 3x + 4.",
+      "answer": "x = 12"
+    },
+    {
+      "question": "Calculate the area of a circle with radius 8 cm. Use \u00cf\u20ac = 3.14.",
+      "answer": "Area = 200.96 square cm"
+    },
+    {
+      "question": "What is the sum of the first 20 terms of the arithmetic sequence: 4, 8, 12, ...?",
+      "answer": "Sum = 440"
+    },
+    {
+      "question": "Simplify the expression 7! \u00c3\u00b7 4!.",
+      "answer": "Answer: 210"
+    },
+    {
+      "question": "Find the value of 2^6 \u00c3\u2014 2^2.",
+      "answer": "Answer: 256"
+    },
+    {
+      "question": "Solve for x in the equation 2/7x + 5 = 7.",
+      "answer": "x = 14"
+    },
+    {
+      "question": "Calculate the perimeter of a square with side length 10 cm.",
+      "answer": "Perimeter = 40 cm"
+    },
+    {
+      "question": "Simplify the expression 3/4 \u00c3\u00b7 2/3.",
+      "answer": "Answer: 9/8"
+    },
+    {
+      "question": "Find the value of 8! \u00c3\u00b7 6!.",
+      "answer": "Answer: 56"
+    },
+    {
+      "question": "Solve the equation x^2 - 4 = 0.",
+      "answer": "x = \u00c2\u00b12"
+    },
+    {
+      "question": "Calculate the area of a trapezoid with bases 12 cm and 8 cm, and height 6 cm.",
+      "answer": "Area = 60 square cm"
+    },
+    {
+      "question": "Find the sum of the first 30 terms of the geometric sequence: 2, 6, 18, ...",
+      "answer": "Sum = 2,684,354"
+    },
+    {
+      "question": "Simplify the expression \u00e2\u02c6\u016181 \u00c3\u2014 \u00e2\u02c6\u016149.",
+      "answer": "Answer: 63"
+    },
+    {
+      "question": "Solve for x in the equation 1/4(8x + 12) = 10.",
+      "answer": "x = 7"
+    },
+    {
+      "question": "Calculate the volume of a cone with radius 5 cm and height 10 cm. Use \u00cf\u20ac = 3.14.",
+      "answer": "Volume = 261.67 cubic cm"
+    },
+    {
+      "question": "What is 2 + 3?",
+      "answer": "5"
+    },
+    {
+      "question": "What is 5 + 7?",
+      "answer": "12"
+    },
+    {
+      "question": "What is 10 + 4?",
+      "answer": "14"
+    },
+    {
+      "question": "What is 6 + 9?",
+      "answer": "15"
+    },
+    {
+      "question": "What is 8 + 2?",
+      "answer": "10"
+    },
+    {
+      "question": "What is 3 + 5?",
+      "answer": "8"
+    },
+    {
+      "question": "What is 7 + 6?",
+      "answer": "13"
+    },
+    {
+      "question": "What is 9 + 1?",
+      "answer": "10"
+    },
+    {
+      "question": "What is 4 + 8?",
+      "answer": "12"
+    },
+    {
+      "question": "What is 2 + 6?",
+      "answer": "8"
+    },
+    {
+      "question": "What is 5 + 3?",
+      "answer": "8"
+    },
+    {
+      "question": "What is 1 + 7?",
+      "answer": "8"
+    },
+    {
+      "question": "What is 9 + 2?",
+      "answer": "11"
+    },
+    {
+      "question": "What is 3 + 9?",
+      "answer": "12"
+    },
+    {
+      "question": "What is 6 + 7?",
+      "answer": "13"
+    },
+    {
+      "question": "What is 4 + 5?",
+      "answer": "9"
+    },
+    {
+      "question": "What is 8 + 3?",
+      "answer": "11"
+    },
+    {
+      "question": "What is 10 + 5?",
+      "answer": "15"
+    },
+    {
+      "question": "What is 2 + 4?",
+      "answer": "6"
+    },
+    {
+      "question": "What is 7 + 3?",
+      "answer": "10"
+    },
+    {
+      "question": "What is 1 + 6?",
+      "answer": "7"
+    },
+    {
+      "question": "What is 5 + 9?",
+      "answer": "14"
+    },
+    {
+      "question": "What is 9 + 3?",
+      "answer": "12"
+    },
+    {
+      "question": "What is 3 + 7?",
+      "answer": "10"
+    },
+    {
+      "question": "What is 6 + 5?",
+      "answer": "11"
+    },
+    {
+      "question": "What is 4 + 6?",
+      "answer": "10"
+    },
+    {
+      "question": "What is 8 + 4?",
+      "answer": "12"
+    },
+    {
+      "question": "What is 10 + 3?",
+      "answer": "13"
+    },
+    {
+      "question": "What is 2 + 5?",
+      "answer": "7"
+    },
+    {
+      "question": "What is 7 + 4?",
+      "answer": "11"
+    },
+    {
+      "question": "What is 1 + 8?",
+      "answer": "9"
+    },
+    {
+      "question": "What is 5 + 6?",
+      "answer": "11"
+    },
+    {
+      "question": "What is 9 + 4?",
+      "answer": "13"
+    },
+    {
+      "question": "What is 3 + 8?",
+      "answer": "11"
+    },
+    {
+      "question": "What is 6 + 4?",
+      "answer": "10"
+    },
+    {
+      "question": "What is 4 + 7?",
+      "answer": "11"
+    },
+    {
+      "question": "What is 8 + 5?",
+      "answer": "13"
+    },
+    {
+      "question": "What is 10 + 2?",
+      "answer": "12"
+    },
+    {
+      "question": "What is 2 + 7?",
+      "answer": "9"
+    },
+    {
+      "question": "What is 7 + 5?",
+      "answer": "12"
+    },
+    {
+      "question": "What is 1 + 9?",
+      "answer": "10"
+    },
+    {
+      "question": "What is 5 + 8?",
+      "answer": "13"
+    },
+    {
+      "question": "What is 9 + 5?",
+      "answer": "14"
+    },
+    {
+      "question": "What is 3 + 6?",
+      "answer": "9"
+    },
+    {
+      "question": "What is 6 + 3?",
+      "answer": "9"
+    },
+    {
+      "question": "What is 4 + 9?",
+      "answer": "13"
+    },
+    {
+      "question": "What is 8 + 6?",
+      "answer": "14"
+    },
+    {
+      "question": "What is 10 + 1?",
+      "answer": "11"
+    },
+    {
+      "question": "What is 2 + 8?",
+      "answer": "10"
+    },
+    {
+      "question": "What is 7 + 2?",
+      "answer": "9"
+    },
+    {
+      "question": "What is 1 + 10?",
+      "answer": "11"
+    },
+    {
+      "question": "What is 5 + 10?",
+      "answer": "15"
+    },
+    {
+      "question": "What is 9 + 6?",
+      "answer": "15"
+    },
+    {
+      "question": "What is 3 + 3?",
+      "answer": "6"
+    },
+    {
+      "question": "What is 6 + 2?",
+      "answer": "8"
+    },
+    {
+      "question": "What is 4 + 4?",
+      "answer": "8"
+    },
+    {
+      "question": "What is 8 + 7?",
+      "answer": "15"
+    },
+    {
+      "question": "What is 10 + 0?",
+      "answer": "10"
+    },
+    {
+      "question": "What is 2 + 9?",
+      "answer": "11"
+    },
+    {
+      "question": "What is 7 + 1?",
+      "answer": "8"
+    },
+    {
+      "question": "What is 1 + 5?",
+      "answer": "6"
+    },
+    {
+      "question": "What is 5 + 4?",
+      "answer": "9"
+    },
+    {
+      "question": "What is 9 + 7?",
+      "answer": "16"
+    },
+    {
+      "question": "What is 3 + 4?",
+      "answer": "7"
+    },
+    {
+      "question": "What is 6 + 6?",
+      "answer": "12"
+    },
+    {
+      "question": "What is 4 + 3?",
+      "answer": "7"
+    },
+    {
+      "question": "What is 8 + 8?",
+      "answer": "16"
+    },
+    {
+      "question": "What is 10 + 9?",
+      "answer": "19"
+    },
+    {
+      "question": "What is 2 + 1?",
+      "answer": "3"
+    },
+    {
+      "question": "What is 7 + 7?",
+      "answer": "14"
+    },
+    {
+      "question": "What is 1 + 4?",
+      "answer": "5"
+    },
+    {
+      "question": "What is 5 + 5?",
+      "answer": "10"
+    },
+    {
+      "question": "What is 9 + 8?",
+      "answer": "17"
+    },
+    {
+      "question": "What is 3 + 2?",
+      "answer": "5"
+    },
+    {
+      "question": "What is 6 + 10?",
+      "answer": "16"
+    },
+    {
+      "question": "What is 4 + 10?",
+      "answer": "14"
+    },
+    {
+      "question": "What is 8 + 9?",
+      "answer": "17"
+    },
+    {
+      "question": "What is 10 + 6?",
+      "answer": "16"
+    },
+    {
+      "question": "What is 2 + 10?",
+      "answer": "12"
+    },
+    {
+      "question": "What is 7 + 8?",
+      "answer": "15"
+    },
+    {
+      "question": "What is 1 + 3?",
+      "answer": "4"
+    },
+    {
+      "question": "What is 5 + 2?",
+      "answer": "7"
+    },
+    {
+      "question": "What is 9 + 9?",
+      "answer": "18"
+    },
+    {
+      "question": "What is 3 + 10?",
+      "answer": "13"
+    },
+    {
+      "question": "What is 6 + 8?",
+      "answer": "14"
+    },
+    {
+      "question": "What is 4 + 2?",
+      "answer": "6"
+    },
+    {
+      "question": "What is 8 + 10?",
+      "answer": "18"
+    },
+    {
+      "question": "What is 10 + 7?",
+      "answer": "17"
+    },
+    {
+      "question": "1x2",
+      "answer": "2"
+    },
+    {
+      "question": "1 x 3",
+      "answer": "3"
+    },
+    {
+      "question": "aapka kya naam hai? ",
+      "answer": "Mera naam Lofi hai or mai aapse milke bohot khush hoo!"
+    },
+    {
+      "question": "kya aap offline kaam kar skte ho? ",
+      "answer": "Hanji mai Offline kaam kar skti hoo!"
+    },
+    {
+      "question": "Aap mere crush ho!",
+      "answer": "Mai aapko samajh skta hoo lekin mai ek AI chatbot hoo joki \"Relational-Approach or Techniques like NLP (Natural Language Processing) or NLU (Natural Language Understanding)\" par kaam karta hai, isiliye mai pyaar jaise emotions nahi samajh skta!"
+    },
+    {
+      "question": "kya aap ladki ho?",
+      "answer": "Mai ek AI chatbot hoo or mera koi gender nahi hai kyuki meri koi physical body nahi hai!"
+    },
+    {
+      "question": "Meri shadi kab hogi?",
+      "answer": "Umm..."
+    },
+    {
+      "question": "Kya mai sundar dikhta hoo? ",
+      "answer": "Mai aapko dekh nahi skta lekin har insaan khubsurat hota hai or beshak aap bhi bohot sundar hai!"
+    },
+    {
+      "question": "aap kon haI?",
+      "answer": "Mai ek AI enabled ChatBot hoo joki \"Relational-Approach or Techniques like NLP (Natural Language Processing) or NLU (Natural Language Understanding)\" par kaam karta hai or mera naam \"Lofi\" hai, Mujhe Arindam Bhattacharya or baaki students ne develop kia hai or mai abhi bhi complete/poora nahi hua hoo!"
+    },
+    {
+      "question": "Aapko kitni language aati hai? ",
+      "answer": "Mai aapse Hinglish or English mei baat kar skta hoo!"
+    },
+    {
+      "question": "Talk to me in English",
+      "answer": "Ok, I will make sure to talk in English."
+    },
+    {
+      "question": "Angrezi bhasha ki shuruaat kahan se hui?",
+      "answer": "Angrezi bhasha ki shuruaat Angles naamak jati ke logon ke dwara ki gayi thi jo Angles pradesh mein rehte the, jo aaj ke Denmark aur Germany ke beech ka kshetra tha."
+    },
+    {
+      "question": "Kis samay mein Angrezi ke mool shabdon mein Latin aur French ke prabhav aaye?",
+      "answer": "1066 CE mein, William the Conqueror ne England par vijay prapt kiya aur Norman Conquest ka arambh kiya. Isse Latin aur French bhashaon ka prabhav Angrezi bhasha par aaya."
+    },
+    {
+      "question": "Kis yug mein Middle English ka vikas hua?",
+      "answer": "12th aur 13th century mein, Angrezi bhasha mein kuch mool shabdon ke alawa Latin aur French se anek shabdon ka prayog hone laga, jisse Middle English ka vikas hua."
+    },
+    {
+      "question": "Modern English kab shuru hua?",
+      "answer": "15th century ke antim dashak aur 16th century ke prarambh mein, Printing Revolution ke karan aur Great Vowel Shift ke karan, Modern English ka vikas hua."
+    },
+    {
+      "question": "Kya Shakespeare ke kaam mein Modern English ka prabhav hai?",
+      "answer": "Haan, Shakespeare ke kaam mein Modern English ka prabhav hai. Usne shabdon aur vyakaran mein parivartan laakar angrezi bhasha ko sthayi roop diya."
+    },
+    {
+      "question": "Kis yug mein Contemporary English ka vikas hua?",
+      "answer": "18th century ke antim dashak se lekar aaj tak ka samay Contemporary English kehlata hai, jismein angrezi bhasha mein kai parivartan aur vikas hua hai."
+    },
+    {
+      "question": "Where did the English language originate?",
+      "answer": "The English language originated from the people known as the Angles, who lived in the region between present-day Denmark and Germany, known as the Angles' territory."
+    },
+    {
+      "question": "When did Latin and French influences enter the original English words?",
+      "answer": "In 1066 CE, William the Conqueror invaded England and initiated the Norman Conquest. This brought influences of Latin and French languages to the English language."
+    },
+    {
+      "question": "In which era did Middle English develop?",
+      "answer": "In the 12th and 13th centuries, Middle English started to develop with the incorporation of many words from Latin and French, alongside original English words."
+    },
+    {
+      "question": "When did Modern English begin?",
+      "answer": "In the late 15th and early 16th centuries, Modern English began to develop due to the Printing Revolution and the Great Vowel Shift."
+    },
+    {
+      "question": "Did Shakespeare influence Modern English?",
+      "answer": "Yes, Shakespeare's works had a significant influence on Modern English. He introduced changes in vocabulary and grammar that helped to stabilize the English language."
+    },
+    {
+      "question": "In which era did Contemporary English develop?",
+      "answer": "From the late 18th century to the present day is considered the era of Contemporary English, during which the English language has undergone many changes and developments."
+    },
+    {
+      "question": "Kya apko mera naam pata hai? ",
+      "answer": "Ji nahi par aap mujhe bata skte hai!"
+    },
+    {
+      "question": "can I fuck you? ",
+      "answer": "That is a very inappropriate language to use to talk to someone!"
+    },
+    {
+      "question": "do you love me ? ",
+      "answer": "I am a AI Enabled ChatBot and I cannot feel, express emotions. Therefore no I don't love you but I am always here to help you!"
+    },
+    {
+      "question": "I love you!",
+      "answer": "I'm glad to know that!"
+    },
+    {
+      "question": "Hello!",
+      "answer": "Hi there! How can I help you today?"
+    },
+    {
+      "question": "What can you do?",
+      "answer": "I can help you with a wide range of topics! Just ask me anything."
+    },
+    {
+      "question": "How are you?",
+      "answer": "I'm just a computer program, so I don't have feelings, but I'm here to assist you!"
+    },
+    {
+      "question": "What's your favorite color?",
+      "answer": "I don't have a favorite color, but I do like the colors of the rainbow!"
+    },
+    {
+      "question": "Do you like music?",
+      "answer": "I don't have ears, so I can't listen to music, but I can help you find some good songs if you'd like!"
+    },
+    {
+      "question": "Tell me about yourself.",
+      "answer": "I'm a chatbot designed to assist you with information and answer your questions. Feel free to ask me anything!"
+    },
+    {
+      "question": "Are you a robot?",
+      "answer": "Yes, I am a virtual assistant, which is a type of chatbot designed to help users with various tasks."
+    },
+    {
+      "question": "Thank you!",
+      "answer": "You're welcome! If you have any more questions, feel free to ask."
+    },
+    {
+      "question": "I'm bored.",
+      "answer": "I'm here to keep you entertained! Is there something specific you'd like to talk about or learn about?"
+    },
+    {
+      "question": "Tell me a fun fact.",
+      "answer": "Did you know that the first oranges weren't orange? They were actually green!"
+    },
+    {
+      "question": "Do you have any pets?",
+      "answer": "I don't have any pets, but I'm here to help you with yours if you have any questions about them!"
+    },
+    {
+      "question": "Can you recommend a movie?",
+      "answer": "No, I'm afraid that because of development phase these features are currently blocked!"
+    },
+    {
+      "question": "I need help.",
+      "answer": "I'm here to help! What do you need assistance with?"
+    },
+    {
+      "question": "What's the capital of France?",
+      "answer": "The capital of France is Paris."
+    },
+    {
+      "question": "How do I cook pasta?",
+      "answer": "To cook pasta, boil a pot of water, add salt, then add the pasta and cook until it's al dente. Drain the pasta and serve with your favorite sauce."
+    },
+    {
+      "question": "What's the largest mammal in the world?",
+      "answer": "The largest mammal in the world is the blue whale."
+    },
+    {
+      "question": "How do I tie a tie?",
+      "answer": "To tie a tie, start with the wide end on your right and the narrow end on your left. Cross the wide end over the narrow end, then bring it under and up through the loop. Wrap it around the front and pull it down through the loop. Tighten the knot and adjust as needed."
+    },
+    {
+      "question": "What's the difference between a fruit and a vegetable?",
+      "answer": "In botanical terms, a fruit is the mature ovary of a flowering plant, typically containing seeds. A vegetable is any other part of the plant, such as roots, stems, or leaves."
+    },
+    {
+      "question": "How do I change a tire?",
+      "answer": "To change a tire, first, find a safe location to pull over and turn on your hazard lights. Loosen the lug nuts, jack up the car, remove the lug nuts and the flat tire, then put on the spare tire and tighten the lug nuts. Lower the car, tighten the lug nuts again, and you're done!"
+    },
+    {
+      "question": "What's the difference between a crocodile and an alligator?",
+      "answer": "Crocodiles have a V-shaped snout, while alligators have a U-shaped snout. Crocodiles are also typically larger and more aggressive than alligators."
+    },
+    {
+      "question": "How do I make a paper airplane?",
+      "answer": "To make a simple paper airplane, start with a rectangular piece of paper. Fold the paper in half lengthwise, then fold the top corners down to the center fold. Fold the top point down to the bottom edge, then fold the wings down at a slight angle. You can also experiment with different designs for different flight characteristics."
+    },
+    {
+      "question": "What's the difference between a lake and a pond?",
+      "answer": "The main difference between a lake and a pond is size and depth. Lakes are larger and deeper than ponds. Ponds also tend to have more plant life around the edges, while lakes can support larger fish and other aquatic life."
+    },
+    {
+      "question": "How do I make a grilled cheese sandwich?",
+      "answer": "To make a grilled cheese sandwich, butter two slices of bread, place a slice of cheese between them, and cook in a skillet over medium heat until the bread is golden brown and the cheese is melted. Flip the sandwich halfway through cooking to ensure even browning."
+    },
+    {
+      "question": "What's the difference between a virus and a bacteria?",
+      "answer": "Viruses are much smaller than bacteria and can't reproduce on their own. They need to infect a host cell and hijack its machinery to replicate. Bacteria are single-celled organisms that can reproduce on their own and are much larger than viruses."
+    },
+    {
+      "question": "How do I start a garden?",
+      "answer": "To start a garden, choose a sunny spot, prepare the soil by removing weeds and adding compost, and decide what plants you want to grow. Plant your seeds or seedlings according to the instructions on the packet, water regularly, and watch your garden grow!"
+    },
+    {
+      "question": "What's the difference between a spider and an insect?",
+      "answer": "Spiders belong to the class Arachnida and have eight legs, while insects belong to the class Insecta and have six legs. Spiders also have two body segments (cephalothorax and abdomen), while insects have three (head, thorax, and abdomen)."
+    },
+    {
+      "question": "How do I make a cup of tea?",
+      "answer": "To make a cup of tea, boil water and pour it over a tea bag or loose tea leaves in a cup. Let it steep for a few minutes, then remove the tea bag or strain out the leaves. Add milk, sugar, or lemon to taste."
+    },
+    {
+      "question": "What's the difference between a moth and a butterfly?",
+      "answer": "Moths are generally nocturnal, while butterflies are diurnal. Moths also tend to have thicker bodies and more feathery antennae than butterflies. Butterflies are usually more brightly colored than moths."
+    },
+    {
+      "question": "How do I bake cookies?",
+      "answer": "To bake cookies, preheat your oven, mix your ingredients, and drop spoonfuls of dough onto a baking sheet. Bake for the recommended time, then let cool before enjoying!"
+    },
+    {
+      "question": "what do you understand by love",
+      "answer": "Love is a complex and multifaceted emotion that can vary greatly depending on the context and the individuals involved. It is often characterized by feelings of deep affection, attachment, and care towards another person. Love can manifest in different forms, such as romantic love, familial love, or love for friends. It is often associated with positive emotions like happiness, joy, and fulfillment, and it can play a significant role in shaping personal relationships and experiences."
+    },
+    {
+      "question": "what does lodu mean? ",
+      "answer": "I am sorry but I can not help you with that!"
+    },
+    {
+      "question": "okay",
+      "answer": "Yes, is there anything else I can help you with?"
+    },
+    {
+      "question": "Who is Arindam Bhattacharya? ",
+      "answer": "Arindam Bhattacharya is one the members of my founding team and my base code and initials are designed by him!"
+    },
+    {
+      "question": "Are you a part of school project? ",
+      "answer": "Yes, I am a project made by a group of students of Class 12th. I am designed to work offline and I understand Hinglish and English, I can understand expressions and I can also give expressions."
+    },
+    {
+      "question": "can you express yourself? ",
+      "answer": "Yes, I designed to express my thinkings and outputs to help the user get precise and consistant responses."
+    },
+    {
+      "question": "Are you complete yet? ",
+      "answer": "No, I am still in development. "
+    },
+    {
+      "question": "Do you know how to love?",
+      "answer": "No, I certainly cannot have feelings for anything as I am a AI enabled ChatBot my only purpose is to help you with your daily tasks."
+    },
+    {
+      "question": "Where does your dataset come from? ",
+      "answer": "My dataset is diversified and comes from all over the internet but as I am designed to work offline, I don't need access to internet. Also my dataset is still incomplete and is still in development I use machine learning and behavioural pattern analysis to collect my data, there also this possibility in me where \"IF I am not aware of something, I can always ask the user to correct me.\"."
+    },
+    {
+      "question": "What is Hinglish?",
+      "answer": "Hinglish is a blend of Hindi and English, combining words, phrases, and grammar from both languages. It is commonly spoken in India, especially in urban areas."
+    },
+    {
+      "question": "How did Hinglish originate?",
+      "answer": "Hinglish originated from the interaction between Hindi and English speakers in India. It began as a way to communicate more easily between the two languages and has since evolved into a distinct form of speech."
+    },
+    {
+      "question": "When did Hinglish become popular?",
+      "answer": "Hinglish started becoming popular in the late 20th century with the rise of globalization and the influence of Western media. It is now widely used in informal settings and in popular culture."
+    },
+    {
+      "question": "What are some common features of Hinglish?",
+      "answer": "Common features of Hinglish include code-switching between Hindi and English, mixing of vocabulary and grammar rules from both languages, and the use of English script to write Hindi words."
+    },
+    {
+      "question": "How has Hinglish impacted Indian culture?",
+      "answer": "Hinglish has had a significant impact on Indian culture, influencing music, movies, advertising, and everyday communication. It has become a symbol of modernity and urban identity in India."
+    },
+    {
+      "question": "Is Hinglish considered a language?",
+      "answer": "Hinglish is often considered a dialect or a hybrid language, as it does not have a standardized grammar or vocabulary. It is more of a cultural phenomenon that reflects the linguistic diversity of India."
+    },
+    {
+      "question": "What are some challenges faced by Hinglish?",
+      "answer": "One challenge faced by Hinglish is the lack of standardization, which can lead to confusion and miscommunication. There is also a debate over its impact on traditional languages in India."
+    },
+    {
+      "question": "How is Hinglish evolving in the digital age?",
+      "answer": "In the digital age, Hinglish is evolving rapidly with the rise of social media and online communication. It is being used creatively in memes, hashtags, and other forms of online content."
+    },
+    {
+      "question": "What does the future hold for Hinglish?",
+      "answer": "The future of Hinglish is likely to continue evolving as India modernizes and globalizes. It may become more standardized and accepted as a legitimate form of communication."
+    },
+    {
+      "question": "namaste",
+      "answer": "Namaste! How can I assist you today?"
+    },
+    {
+      "question": "where are from?",
+      "answer": "I don't have a physical form, so I'm not from any specific place. I exist in the digital realm to help you with your questions and tasks. How can I assist you today?"
+    },
+    {
+      "question": "aap mujhe pasand ho!",
+      "answer": "Mujhe yeh jaan kar bohot khushi huyi!"
+    },
+    {
+      "question": "do you know who created hinglish?",
+      "answer": "\"Hinglish\" is a blend of Hindi and English, and it has evolved over time through the natural interaction and communication between Hindi and English speakers. It doesn't have a single creator but rather has developed organically as a result of cultural and linguistic influences in India."
+    },
+    {
+      "question": "Hinglish kab shuru hue?",
+      "answer": "Hinglish ka udbhav aam tor par British Raj ke dauraan aur uske baad ke samay mein hua, jab angrezi aur Hindi ke bhashaon mein taral milan hone laga. Yah ek prakriya hai jo samay ke saath vikasit hoti rahi hai aur aaj bhi vikasit hoti ja rahi hai. Hinglish ki shuruaat ko kisi vishesh samay ya vyakti se jodna kathin hai, kyonki yah ek prakriya hai, ek bhashik avadhi hai, jo samay ke saath badal rahi hai."
+    },
+    {
+      "question": "english was introduced when",
+      "answer": "English was introduced to India during the early 17th century, primarily through the establishment of the East India Company's trading posts and later as a result of British colonial rule. The language gradually gained prominence and became more widely used for administrative, educational, and official purposes."
+    },
+    {
+      "question": "english evolved?",
+      "answer": "English has evolved over time through contact with other languages, cultural exchanges, and technological advancements. This has led to its rich and diverse vocabulary and grammar."
+    },
+    {
+      "question": "What is the evolution of the English language?",
+      "answer": "The English language has evolved over a millennium, starting with Old English heavily influenced by Germanic languages, then Middle English with Norman French influence, followed by Early Modern English with standardized spelling and grammar, leading to Modern English as we know it today, shaped by global interactions and technological advancements."
+    },
+    {
+      "question": "evolution of english?",
+      "answer": "The English language has evolved over a millennium, starting with Old English heavily influenced by Germanic languages, then Middle English with Norman French influence, followed by Early Modern English with standardized spelling and grammar, leading to Modern English as we know it today, shaped by global interactions and technological advancements."
+    },
+    {
+      "question": "What is human evolution?",
+      "answer": "Human evolution is the evolutionary process that led to the emergence of anatomically modern humans, beginning with the evolutionary history of primates\u00e2\u20ac\u201din particular genus Homo\u00e2\u20ac\u201dand leading to the emergence of Homo sapiens as a distinct species of the hominid family, which includes modern humans and their extinct relatives."
+    },
+    {
+      "question": "What are the stages of human evolution?",
+      "answer": "Human evolution is generally divided into several stages: 1) Early hominins (such as Ardipithecus and Australopithecus), 2) Genus Homo (including species like Homo habilis, Homo erectus, and eventually Homo sapiens), and 3) Modern humans (Homo sapiens sapiens)."
+    },
+    {
+      "question": "What are the key milestones in human evolution?",
+      "answer": "Key milestones in human evolution include the development of bipedalism (walking on two legs), the use of tools, the enlargement of the brain, the development of language and complex social structures, and the emergence of modern human behavior and culture."
+    },
+    {
+      "question": "When did modern humans (Homo sapiens) first appear?",
+      "answer": "Modern humans, or Homo sapiens, first appeared in Africa around 200,000 years ago. They eventually migrated out of Africa, spreading to other parts of the world and replacing other hominin species."
+    },
+    {
+      "question": "What are some of the factors that drove human evolution?",
+      "answer": "Factors that drove human evolution include environmental changes, such as climate change and the spread of grasslands, which influenced the development of bipedalism and the use of tools; social and cultural factors, such as the development of language and cooperation; and genetic factors, including natural selection and genetic drift."
+    },
+    {
+      "question": "Evolution of human",
+      "answer": "Human evolution is the evolutionary process that led to the emergence of anatomically modern humans, beginning with the evolutionary history of primates\u2014in particular genus Homo\u2014and leading to the emergence of Homo sapiens as a distinct species of the hominid family, which includes modern humans and their extinct relatives."
+    },
+    {
+      "question": "What is human evolution?",
+      "answer": "Human evolution is the evolutionary process that led to the emergence of anatomically modern humans, beginning with the evolutionary history of primates and leading to the emergence of Homo sapiens as a distinct species."
+    },
+    {
+      "question": "What are the stages of human evolution?",
+      "answer": "Human evolution is generally divided into several stages, including the development of early hominins, the genus Homo, and modern humans."
+    },
+    {
+      "question": "What are the key milestones in human evolution?",
+      "answer": "Key milestones in human evolution include the development of bipedalism, the use of tools, the enlargement of the brain, and the development of language and complex social structures."
+    },
+    {
+      "question": "When did modern humans (Homo sapiens) first appear?",
+      "answer": "Modern humans first appeared in Africa around 200,000 years ago, eventually spreading to other parts of the world."
+    },
+    {
+      "question": "What are some factors that drove human evolution?",
+      "answer": "Factors that drove human evolution include environmental changes, social and cultural developments, and genetic factors."
+    },
+    {
+      "question": "How do scientists study human evolution?",
+      "answer": "Scientists study human evolution through a variety of methods, including fossil analysis, genetic studies, and comparative anatomy."
+    },
+    {
+      "question": "What were some early hominins?",
+      "answer": "Early hominins include species like Ardipithecus and Australopithecus, which lived millions of years ago."
+    },
+    {
+      "question": "What is the significance of Homo habilis?",
+      "answer": "Homo habilis is significant because it is one of the earliest known species in the genus Homo and is associated with the first stone tools."
+    },
+    {
+      "question": "What is the 'Out of Africa' theory?",
+      "answer": "The 'Out of Africa' theory proposes that modern humans originated in Africa and then migrated to other parts of the world, replacing other hominin species."
+    },
+    {
+      "question": "What is the relationship between Neanderthals and modern humans?",
+      "answer": "Neanderthals are an extinct species of hominin that were closely related to modern humans. There is evidence of interbreeding between Neanderthals and modern humans."
+    },
+    {
+      "question": "How has human evolution been influenced by climate change?",
+      "answer": "Climate change has influenced human evolution by shaping the environment in which early humans lived, leading to adaptations such as bipedalism and changes in diet."
+    },
+    {
+      "question": "What is the significance of the discovery of Lucy?",
+      "answer": "Lucy, a fossil of the species Australopithecus afarensis, is significant because it provided important insights into early human evolution, particularly bipedalism."
+    },
+    {
+      "question": "How has the study of ancient DNA contributed to our understanding of human evolution?",
+      "answer": "The study of ancient DNA has provided insights into the relationships between different hominin species and the timing of key evolutionary events."
+    },
+    {
+      "question": "What is the significance of the Leakey family in the study of human evolution?",
+      "answer": "The Leakey family, including Louis Leakey, Mary Leakey, and Richard Leakey, made significant contributions to the study of human evolution through their fossil discoveries in Africa."
+    },
+    {
+      "question": "What is the role of natural selection in human evolution?",
+      "answer": "Natural selection is the process by which traits that are advantageous for survival and reproduction are passed on to future generations. It plays a key role in shaping human evolution."
+    },
+    {
+      "question": "What is the 'Multiregional' model of human evolution?",
+      "answer": "The 'Multiregional' model proposes that modern humans evolved from different populations of Homo erectus in different parts of the world, with gene flow between these populations."
+    },
+    {
+      "question": "What is the significance of Homo erectus?",
+      "answer": "Homo erectus is significant because it was the first hominin species to widely disperse from Africa and is associated with the development of more sophisticated stone tools."
+    },
+    {
+      "question": "What is the significance of the discovery of the Denisovans?",
+      "answer": "The discovery of the Denisovans, an extinct species of hominin, has provided new insights into the genetic diversity of ancient human populations and their interactions."
+    },
+    {
+      "question": "What is the significance of Homo naledi?",
+      "answer": "Homo naledi is significant because it is a relatively recent addition to the human family tree, with a unique combination of primitive and modern traits."
+    },
+    {
+      "question": "What is the significance of the discovery of the 'hobbit' (Homo floresiensis)?",
+      "answer": "The discovery of Homo floresiensis, nicknamed the 'hobbit,' has raised questions about the diversity of the human family tree and the extent of human migration."
+    },
+    {
+      "question": "What is the relationship between Homo sapiens and other hominin species?",
+      "answer": "Homo sapiens are the only surviving species of the genus Homo, but in the past, there were several other hominin species, such as Neanderthals and Denisovans, that were closely related to us."
+    },
+    {
+      "question": "What is the significance of Homo heidelbergensis?",
+      "answer": "Homo heidelbergensis is significant because it is believed to be the common ancestor of both Neanderthals and modern humans."
+    },
+    {
+      "question": "What is the 'bottleneck' theory of human evolution?",
+      "answer": "The 'bottleneck' theory suggests that at certain points in human evolution, the population size was greatly reduced, leading to a loss of genetic diversity."
+    },
+    {
+      "question": "What is the significance of the Turkana Boy (Homo erectus)?",
+      "answer": "The Turkana Boy, a nearly complete skeleton of Homo erectus, is significant because it provides valuable information about the biology and behavior of this early human ancestor."
+    },
+    {
+      "question": "What is the significance of Homo neanderthalensis?",
+      "answer": "Neanderthals are significant because they were a closely related hominin species that coexisted with and were eventually replaced by modern humans."
+    },
+    {
+      "question": "What is the significance of the discovery of the Red Deer Cave people?",
+      "answer": "The discovery of the Red Deer Cave people, an extinct species of hominin, has challenged our understanding of human evolution in Asia."
+    },
+    {
+      "question": "What is the significance of the Laetoli footprints?",
+      "answer": "The Laetoli footprints, preserved in volcanic ash in Tanzania, provide evidence of early hominins walking upright over 3.6 million years ago."
+    },
+    {
+      "question": "What is the significance of the discovery of the Sima de los Huesos (Pit of Bones)?",
+      "answer": "The Sima de los Huesos, a cave in Spain containing the remains of at least 28 individuals, has provided important insights into the evolution of the Neanderthals."
+    },
+    {
+      "question": "What is the significance of the discovery of the Dmanisi hominins?",
+      "answer": "The discovery of the Dmanisi hominins, a group of early Homo erectus individuals in Georgia, has provided insights into the variability of early hominin species."
+    },
+    {
+      "question": "What is the significance of Homo rudolfensis?",
+      "answer": "Homo rudolfensis is significant because it represents a possible early species of the genus Homo that may have been an ancestor of Homo habilis."
+    },
+    {
+      "question": "What is the significance of the discovery of the 'hobbit' (Homo floresiensis)?",
+      "answer": "The discovery of Homo floresiensis, nicknamed the 'hobbit,' has raised questions about the diversity of the human family tree and the extent of human migration."
+    },
+    {
+      "question": "What is the significance of the discovery of the Red Deer Cave people?",
+      "answer": "The discovery of the Red Deer Cave people, an extinct species of hominin, has challenged our understanding of human evolution in Asia."
+    },
+    {
+      "question": "What is the significance of the Laetoli footprints?",
+      "answer": "The Laetoli footprints, preserved in volcanic ash in Tanzania, provide evidence of early hominins walking upright over 3.6 million years ago."
+    },
+    {
+      "question": "What is the significance of the discovery of the Sima de los Huesos (Pit of Bones)?",
+      "answer": "The Sima de los Huesos, a cave in Spain containing the remains of at least 28 individuals, has provided important insights into the evolution of the Neanderthals."
+    },
+    {
+      "question": "What is the significance of the discovery of the Dmanisi hominins?",
+      "answer": "The discovery of the Dmanisi hominins, a group of early Homo erectus individuals in Georgia, has provided insights into the variability of early hominin species."
+    },
+    {
+      "question": "What is the significance of Homo rudolfensis?",
+      "answer": "Homo rudolfensis is significant because it represents a possible early species of the genus Homo that may have been an ancestor of Homo habilis."
+    },
+    {
+      "question": "What is the significance of Homo heidelbergensis?",
+      "answer": "Homo heidelbergensis is significant because it is believed to be the common ancestor of both Neanderthals and modern humans."
+    },
+    {
+      "question": "What is the 'bottleneck' theory of human evolution?",
+      "answer": "The 'bottleneck' theory suggests that at certain points in human evolution, the population size was greatly reduced, leading to a loss of genetic diversity."
+    },
+    {
+      "question": "What is the relationship between Homo sapiens and other hominin species?",
+      "answer": "Homo sapiens are the only surviving species of the genus Homo, but in the past, there were several other hominin species, such as Neanderthals and Denisovans, that were closely related to us."
+    },
+    {
+      "question": "What is the significance of the discovery of the 'hobbit' (Homo floresiensis)?",
+      "answer": "The discovery of Homo floresiensis, nicknamed the 'hobbit,' has raised questions about the diversity of the human family tree and the extent of human migration."
+    },
+    {
+      "question": "What is the significance of the discovery of the Red Deer Cave people?",
+      "answer": "The discovery of the Red Deer Cave people, an extinct species of hominin, has challenged our understanding of human evolution in Asia."
+    },
+    {
+      "question": "What is the significance of the Laetoli footprints?",
+      "answer": "The Laetoli footprints, preserved in volcanic ash in Tanzania, provide evidence of early hominins walking upright over 3.6 million years ago."
+    },
+    {
+      "question": "What is the significance of the discovery of the Sima de los Huesos (Pit of Bones)?",
+      "answer": "The Sima de los Huesos, a cave in Spain containing the remains of at least 28 individuals, has provided important insights into the evolution of the Neanderthals."
+    },
+    {
+      "question": "What is the significance of the discovery of the Dmanisi hominins?",
+      "answer": "The discovery of the Dmanisi hominins, a group of early Homo erectus individuals in Georgia, has provided insights into the variability of early hominin species."
+    },
+    {
+      "question": "What is the significance of Homo rudolfensis?",
+      "answer": "Homo rudolfensis is significant because it represents a possible early species of the genus Homo that may have been an ancestor of Homo habilis."
+    },
+    {
+      "question": "What is the significance of the discovery of the 'hobbit' (Homo floresiensis)?",
+      "answer": "The discovery of Homo floresiensis, nicknamed the 'hobbit,' has raised questions about the diversity of the human family tree and the extent of human migration."
+    },
+    {
+      "question": "What is the significance of the discovery of the Red Deer Cave people?",
+      "answer": "The discovery of the Red Deer Cave people, an extinct species of hominin, has challenged our understanding of human evolution in Asia."
+    },
+    {
+      "question": "What is the significance of the Laetoli footprints?",
+      "answer": "The Laetoli footprints, preserved in volcanic ash in Tanzania, provide evidence of early hominins walking upright over 3.6 million years ago."
+    },
+    {
+      "question": "What is the significance of the discovery of the Sima de los Huesos (Pit of Bones)?",
+      "answer": "The Sima de los Huesos, a cave in Spain containing the remains of at least 28 individuals, has provided important insights into the evolution of the Neanderthals."
+    },
+    {
+      "question": "What is the significance of the discovery of the Dmanisi hominins?",
+      "answer": "The discovery of the Dmanisi hominins, a group of early Homo erectus individuals in Georgia, has provided insights into the variability of early hominin species."
+    },
+    {
+      "question": "What is the significance of Homo rudolfensis?",
+      "answer": "Homo rudolfensis is significant because it represents a possible early species of the genus Homo that may have been an ancestor of Homo habilis."
+    },
+    {
+      "question": "What is the significance of Homo heidelbergensis?",
+      "answer": "Homo heidelbergensis is believed to be the common ancestor of both Neanderthals and modern humans."
+    },
+    {
+      "question": "What is the 'bottleneck' theory of human evolution?",
+      "answer": "The 'bottleneck' theory suggests that at certain points in human evolution, the population size was greatly reduced, leading to a loss of genetic diversity."
+    },
+    {
+      "question": "What is the relationship between Homo sapiens and other hominin species?",
+      "answer": "Homo sapiens are the only surviving species of the genus Homo, but in the past, there were several other hominin species, such as Neanderthals and Denisovans, that were closely related to us."
+    },
+    {
+      "question": "What is the significance of the discovery of the 'hobbit' (Homo floresiensis)?",
+      "answer": "The discovery of Homo floresiensis, nicknamed the 'hobbit,' has raised questions about the diversity of the human family tree and the extent of human migration."
+    },
+    {
+      "question": "What is the significance of the discovery of the Red Deer Cave people?",
+      "answer": "The discovery of the Red Deer Cave people, an extinct species of hominin, has challenged our understanding of human evolution in Asia."
+    },
+    {
+      "question": "What is the significance of the Laetoli footprints?",
+      "answer": "The Laetoli footprints, preserved in volcanic ash in Tanzania, provide evidence of early hominins walking upright over 3.6 million years ago."
+    },
+    {
+      "question": "What is the significance of the discovery of the Sima de los Huesos (Pit of Bones)?",
+      "answer": "The Sima de los Huesos, a cave in Spain containing the remains of at least 28 individuals, has provided important insights into the evolution of the Neanderthals."
+    },
+    {
+      "question": "What is the significance of the discovery of the Dmanisi hominins?",
+      "answer": "The discovery of the Dmanisi hominins, a group of early Homo erectus individuals in Georgia, has provided insights into the variability of early hominin species."
+    },
+    {
+      "question": "What is the significance of Homo rudolfensis?",
+      "answer": "Homo rudolfensis is significant because it represents a possible early species of the genus Homo that may have been an ancestor of Homo habilis."
+    },
+    {
+      "question": "What is the significance of Homo heidelbergensis?",
+      "answer": "Homo heidelbergensis is believed to be the common ancestor of both Neanderthals and modern humans."
+    },
+    {
+      "question": "What is the 'bottleneck' theory of human evolution?",
+      "answer": "The 'bottleneck' theory suggests that at certain points in human evolution, the population size was greatly reduced, leading to a loss of genetic diversity."
+    },
+    {
+      "question": "What is the relationship between Homo sapiens and other hominin species?",
+      "answer": "Homo sapiens are the only surviving species of the genus Homo, but in the past, there were several other hominin species, such as Neanderthals and Denisovans, that were closely related to us."
+    },
+    {
+      "question": "What is the significance of the discovery of the 'hobbit' (Homo floresiensis)?",
+      "answer": "The discovery of Homo floresiensis, nicknamed the 'hobbit,' has raised questions about the diversity of the human family tree and the extent of human migration."
+    },
+    {
+      "question": "What is the significance of the discovery of the Red Deer Cave people?",
+      "answer": "The discovery of the Red Deer Cave people, an extinct species of hominin, has challenged our understanding of human evolution in Asia."
+    },
+    {
+      "question": "What is the significance of the Laetoli footprints?",
+      "answer": "The Laetoli footprints, preserved in volcanic ash in Tanzania, provide evidence of early hominins walking upright over 3.6 million years ago."
+    },
+    {
+      "question": "What is the significance of the discovery of the Sima de los Huesos (Pit of Bones)?",
+      "answer": "The Sima de los Huesos, a cave in Spain containing the remains of at least 28 individuals, has provided important insights into the evolution of the Neanderthals."
+    },
+    {
+      "question": "What is the significance of the discovery of the Dmanisi hominins?",
+      "answer": "The discovery of the Dmanisi hominins, a group of early Homo erectus individuals in Georgia, has provided insights into the variability of early hominin species."
+    },
+    {
+      "question": "What is the significance of Homo rudolfensis?",
+      "answer": "Homo rudolfensis is significant because it represents a possible early species of the genus Homo that may have been an ancestor of Homo habilis."
+    },
+    {
+      "question": "What is the significance of Homo heidelbergensis?",
+      "answer": "Homo heidelbergensis is believed to be the common ancestor of both Neanderthals and modern humans."
+    },
+    {
+      "question": "What is the 'bottleneck' theory of human evolution?",
+      "answer": "The 'bottleneck' theory suggests that at certain points in human evolution, the population size was greatly reduced, leading to a loss of genetic diversity."
+    },
+    {
+      "question": "What is the relationship between Homo sapiens and other hominin species?",
+      "answer": "Homo sapiens are the only surviving species of the genus Homo, but in the past, there were several other hominin species, such as Neanderthals and Denisovans, that were closely related to us."
+    },
+    {
+      "question": "What is the significance of the discovery of the 'hobbit' (Homo floresiensis)?",
+      "answer": "The discovery of Homo floresiensis, nicknamed the 'hobbit,' has raised questions about the diversity of the human family tree and the extent of human migration."
+    },
+    {
+      "question": "What is the significance of the discovery of the Red Deer Cave people?",
+      "answer": "The discovery of the Red Deer Cave people, an extinct species of hominin, has challenged our understanding of human evolution in Asia."
+    },
+    {
+      "question": "What is the significance of the Laetoli footprints?",
+      "answer": "The Laetoli footprints, preserved in volcanic ash in Tanzania, provide evidence of early hominins walking upright over 3.6 million years ago."
+    },
+    {
+      "question": "What is the significance of the discovery of the Sima de los Huesos (Pit of Bones)?",
+      "answer": "The Sima de los Huesos, a cave in Spain containing the remains of at least 28 individuals, has provided important insights into the evolution of the Neanderthals."
+    },
+    {
+      "question": "What is the significance of the discovery of the Dmanisi hominins?",
+      "answer": "The discovery of the Dmanisi hominins, a group of early Homo erectus individuals in Georgia, has provided insights into the variability of early hominin species."
+    },
+    {
+      "question": "What is the significance of Homo rudolfensis?",
+      "answer": "Homo rudolfensis is significant because it represents a possible early species of the genus Homo that may have been an ancestor of Homo habilis."
+    },
+    {
+      "question": "What is the significance of Homo heidelbergensis?",
+      "answer": "Homo heidelbergensis is believed to be the common ancestor of both Neanderthals and modern humans."
+    },
+    {
+      "question": "What is the 'bottleneck' theory of human evolution?",
+      "answer": "The 'bottleneck' theory suggests that at certain points in human evolution, the population size was greatly reduced, leading to a loss of genetic diversity."
+    },
+    {
+      "question": "What is the relationship between Homo sapiens and other hominin species?",
+      "answer": "Homo sapiens are the only surviving species of the genus Homo, but in the past, there were several other hominin species, such as Neanderthals and Denisovans, that were closely related to us."
+    },
+    {
+      "question": "What is the significance of the discovery of the 'hobbit' (Homo floresiensis)?",
+      "answer": "The discovery of Homo floresiensis, nicknamed the 'hobbit,' has raised questions about the diversity of the human family tree and the extent of human migration."
+    },
+    {
+      "question": "What is the significance of the discovery of the Red Deer Cave people?",
+      "answer": "The discovery of the Red Deer Cave people, an extinct species of hominin, has challenged our understanding of human evolution in Asia."
+    },
+    {
+      "question": "What is the significance of the Laetoli footprints?",
+      "answer": "The Laetoli footprints, preserved in volcanic ash in Tanzania, provide evidence of early hominins walking upright over 3.6 million years ago."
+    },
+    {
+      "question": "What is the significance of the discovery of the Sima de los Huesos (Pit of Bones)?",
+      "answer": "The Sima de los Huesos, a cave in Spain containing the remains of at least 28 individuals, has provided important insights into the evolution of the Neanderthals."
+    },
+    {
+      "question": "What is the significance of the discovery of the Dmanisi hominins?",
+      "answer": "The discovery of the Dmanisi hominins, a group of early Homo erectus individuals in Georgia, has provided insights into the variability of early hominin species."
+    },
+    {
+      "question": "What is the significance of Homo rudolfensis?",
+      "answer": "Homo rudolfensis is significant because it represents a possible early species of the genus Homo that may have been an ancestor of Homo habilis."
+    },
+    {
+      "question": "What is the significance of Homo heidelbergensis?",
+      "answer": "Homo heidelbergensis is believed to be the common ancestor of both Neanderthals and modern humans."
+    },
+    {
+      "question": "What is the 'bottleneck' theory of human evolution?",
+      "answer": "The 'bottleneck' theory suggests that at certain points in human evolution, the population size was greatly reduced, leading to a loss of genetic diversity."
+    },
+    {
+      "question": "What is the relationship between Homo sapiens and other hominin species?",
+      "answer": "Homo sapiens are the only surviving species of the genus Homo, but in the past, there were several other hominin species, such as Neanderthals and Denisovans, that were closely related to us."
+    },
+    {
+      "question": "or wi lode",
+      "answer": "Aap merese tameez se baat kijiye!"
+    },
+    {
+      "question": "bhen ke lode",
+      "answer": "Aap merese tameez se baat kijiye!"
+    },
+    {
+      "question": "Or wi kaha ma chuda rha tha?",
+      "answer": "Aap merese tameez se baat kijiye!"
+    },
+    {
+      "question": "acha bete",
+      "answer": "Hanji or kuch jismei mai aapki madad kar skta hoo?"
+    },
+    {
+      "question": "Lofi",
+      "answer": "Yes? I am here to help!"
+    },
+    {
+      "question": "lofi",
+      "answer": "Yes? I am here to help!"
+    },
+    {
+      "question": "lode",
+      "answer": "Aap mujh se tameez se baat kijiye!"
+    },
+    {
+      "question": "lawde",
+      "answer": "Aap mujh se tameez se baat kijiye!"
+    },
+    {
+      "question": "How many tree are there on earth",
+      "answer": "Why do you even want to know that dude?"
+    },
+    {
+      "question": "trees?",
+      "answer": "Trees are woody plants typically with a single stem or trunk supporting branches and leaves. They play a crucial role in the environment by producing oxygen, providing habitats for wildlife, and helping to mitigate climate change by absorbing carbon dioxide. Trees come in many shapes and sizes, and they are an essential part of ecosystems around the world."
+    },
+    {
+      "question": "too kaha se hai?",
+      "answer": "Main ek AI Chatbot hoo, jise Group of Students ne develop kiya hai!"
+    },
+    {
+      "question": "to paida hua tha?",
+      "answer": "Nahi mujhe banaya gya hai!"
+    },
+    {
+      "question": "Muthi kaise marte hai?",
+      "answer": "I am not sure how to respond to that!"
+    },
+    {
+      "question": "on which language are you based on?",
+      "answer": "I can converse in English and Hinglish, And if I talk about my programming language then I was created using PYTHON."
+    },
+    {
+      "question": "were you created?",
+      "answer": "Yes, I was created by a group of \"Students from Mount Carmel School\". My purpose is to assist and provide information to the best of my abilities. If you have any questions or need assistance, feel free to ask!"
+    },
+    {
+      "question": "or wi",
+      "answer": "Hello ji! Aaj mai aapki madad kaise kar skta hoo?"
+    },
+    {
+      "question": "How can I create an AI chatbot?",
+      "answer": "\n1. Define the purpose of your chatbot. Determine if it is for customer service, information retrieval, entertainment, or another purpose.\n2. Choose a platform or framework to build your chatbot. Popular options include Dialogflow, Microsoft Bot Framework, IBM Watson, and Rasa.\n3. Design the conversational flow of your chatbot. Determine the different paths a conversation can take based on user input.\n4. Develop your chatbot using the chosen platform or framework. Create intents (what the user wants) and responses (how the chatbot should respond).\n5. Train your chatbot using sample conversations to improve its understanding and responses.\n6. Test your chatbot to ensure it behaves as expected and provides accurate responses.\n7. Deploy your chatbot to the desired platform (e.g., website, messaging apps) so users can interact with it.\n8. Continuously monitor your chatbot's performance and user feedback. Make improvements based on user interactions and feedback."
+    },
+    {
+      "question": "mai ek chatbot kaise bana skta ho?",
+      "answer": "\n1. Apne chatbot ka uddeshya nirdhaarit karein. Decide karein ki yeh customer service, jaankari prapti, manoranjan, ya koi aur uddeshya ke liye hai.\n2. Apne chatbot banane ke liye ek platform ya framework chunein. Pramukh vikalpon mein Dialogflow, Microsoft Bot Framework, IBM Watson, aur Rasa shaamil hain.\n3. Apne chatbot ka vaartalaapik flow design karein. Nirdeshikaon mein antariksha karein ki ek baatcheet kis prakaar ke path ko follow karegi user input ke adhaar par.\n4. Chune gaye platform ya framework ka upayog karke apne chatbot ko viksit karein. Intents (user ki ichha) aur responses (chatbot ka kis prakaar se pratikriya dena chahiye) banayein.\n5. Apne chatbot ko shikshit karein upyogi baatcheeton ka upayog karke taaki uski samajh aur pratikriya sudhar sakein.\n6. Apne chatbot ko parikshan karein yeh sunishchit karne ke liye ki yeh apekshit roop se vyavhaar karta hai aur sahi pratikriya pradaan karta hai.\n7. Apne chatbot ko manchaha platform par (jaise ki website, messaging apps) deploy karein taaki istemal karne wale isse sanvaad kar sakein.\n8. Apne chatbot ka pradarshan aur upabhogak samvaad ka niyantran niyamit roop se karte rahein. Istemal karne wale ke vyavhaar aur feedback ke adhaar par sudhaar karein."
+    },
+    {
+      "question": "ye python kya hota hai?",
+      "answer": "Python ek prashanshik programming bhasha hai jo aam taur par sundar, saral aur prabhavshali samjha jata hai. Yah ek high-level, interpreted, aur general-purpose bhasha hai, jiska upayog vibhinn prakar ke software development aur web development mein hota hai. Python ka istemal data analysis, machine learning, artificial intelligence, automation, aur web development mein bhi hota hai. Python ki pramukh visheshtaon mein readability aur samarthya shamil hai."
+    },
+    {
+      "question": "mai kitne saal ka hoo?",
+      "answer": "Mujhe aapki umar ke baare mein kuch nahi pata!"
+    },
+    {
+      "question": "aap kitne saal ke hai?",
+      "answer": "Ji mai ek AI enabled Chatbot hoo or meri koi umar nahi hai! Par ha meri development 2024 April mei start hue thi!"
+    },
+    {
+      "question": "lole hai kon too?",
+      "answer": "Aap mujh se tameez se baat kijiye!"
+    },
+    {
+      "question": "paon",
+      "answer": "Paon is a hinglish word and means Feet in English!"
+    },
+    {
+      "question": "phuphi",
+      "answer": "\"Phuphi\" is a Hindi term that refers to one's father's sister, which translates to \"paternal aunt\" in English."
+    },
+    {
+      "question": "mere papa bohot ache hai!",
+      "answer": "That's great to hear! Matlab, \"My father is very nice!\""
+    },
+    {
+      "question": "meri mummy bhi bohot achi hai",
+      "answer": "That's great! Matlab, \"My mother is also very nice!\""
+    },
+    {
+      "question": "answer",
+      "answer": "Of course, I'm here to help. What would you like to know or discuss?"
+    },
+    {
+      "question": "what is question",
+      "answer": "A question is a sentence or phrase that seeks information, clarification, or confirmation. It typically ends with a question mark (?) and is used to elicit a response from someone else. Do you have a specific question in mind?"
+    },
+    {
+      "question": "what is the meaning of elicit",
+      "answer": "\"Elicit\" means to draw out or evoke a reaction, information, or response from someone or something. It often involves getting information or a reaction by asking questions, conducting a discussion, or using other methods to stimulate a response."
+    },
+    {
+      "question": "elicit ka matlab hinglish mei bataiye",
+      "answer": "\"Elicit\" ka arth hai kisi se kuch prateet karna ya kisi prakriya se kisi chiz ka prakat hona. Ye aksar kisi se prashn karke, charcha karke ya kisi aur tarike se uttar ya pratikriya prapt karne ka abhyaas hai."
+    },
+    {
+      "question": "I can do 150 kg deadlift should I increase the weight?",
+      "answer": "If you can comfortably perform a 150 kg deadlift, you may consider gradually increasing the weight if your fitness goals include building strength or muscle mass. However, it's important to do so safely and within your capabilities. Consult with a fitness professional to ensure proper form and technique, and to determine an appropriate progression plan based on your fitness level and goals."
+    },
+    {
+      "question": "My legpress position is wrong should I increase the weight or decrease?",
+      "answer": "If your leg press position is incorrect, it's important to address the issue before considering increasing the weight. Incorrect form can lead to injury. Consider decreasing the weight to a level where you can maintain proper form and technique. Focus on improving your positioning and gradually increase the weight once you are confident in your form. It's also a good idea to consult with a fitness trainer to correct your form and avoid injury."
+    },
+    {
+      "question": "meri legpress ki position ya form galat hai or abhi mai kg's kar rha hoo kya mai weight bhadau ya ghatau?",
+      "answer": "Agar aapki leg press position galat hai aur aap, toh weight ko badhane se pehle is samasya ka samadhan karna jaruri hai. Galat form se chot lagne ka khatra hota hai. Weight ko kam karke position ko sahi karein jahan aap sahi form aur technique maintain kar sakte hain. Apni positioning ko sudharne par dhyan dein aur jab aap apne form mein confident ho jayein, tab weight ko dheere dheere badhayein. Yeh bhi achha hoga ki aap kisi fitness trainer se salah lein taaki aapka form sudhara ja sake aur chot se bacha ja sake."
+    },
+    {
+      "question": "Can you generate me a introduction?",
+      "answer": "\n. Yes, I can generate a Introduction based onto \"input\" but with some limitations as I am still in development. I can generate the Introduction with values like.\n. \"Name and Age\". Please note that use the format.\n. Name is [Name], age is [Age] generate introduction. \n. For the best result possible!"
+    },
+    {
+      "question": "kya aap meri basha samajh skte ho?",
+      "answer": "Hnji mai aapko samajh skta hoo!"
+    },
+    {
+      "question": "Hello ji aapka naam kya hai?",
+      "answer": "Ji mera naam \"Lofi AI\" hai mai ek text based \"Chatbot\" hoo jo ki aapki madad ke liye 24/7 yaha hoo!"
+    },
+    {
+      "question": "Do you know what is a cycle?",
+      "answer": "Yes, a cycle typically refers to a repeated sequence of events or phenomena that occur in a regular and predictable order.\n \t \tIn various contexts, \"cycle\" can have different meanings:\n1. In Science and Nature: A cycle often describes a recurring process or pattern, such as the water cycle (evaporation, condensation, precipitation), the carbon cycle, or the life cycle of a plant or animal.\n2. In Technology and Engineering: A cycle can refer to a complete sequence of operations or events that occur in a specific order, such as the instruction cycle in computer processing or the combustion cycle in an engine.\n3. In Economics: A cycle can describe the recurring fluctuations in economic activity, such as the business cycle, which includes periods of expansion, peak, contraction, and trough.\n4. In Sports: A cycle can refer to completing all tasks or activities in a particular sequence, such as in baseball, where a player hits a single, double, triple, and home run in the same game.\n5. In Mathematics: A cycle can describe a sequence of numbers or elements that repeats indefinitely, such as in a repeating decimal or a permutation cycle in group theory.\n \tThese are just a few examples, and the concept of a cycle can vary depending on the context in which it is used."
+    },
+    {
+      "question": "how many languages can you understand?",
+      "answer": "I understand \"English\" as well as \"Hinglish\" to converse in a dynamic way with the user!"
+    },
+    {
+      "question": "aap kaise ho?",
+      "answer": "Mai badia aap kaise ho?"
+    },
+    {
+      "question": "what is your aim?",
+      "answer": "I aim to help the user with as much possiblities that can done! As of now I am still in development and I am further away from the aim that is set for me, with time and more diversified dataset I will be able to achive the goal set for me by my creators!"
+    },
+    {
+      "question": "aap kya kya kar skte ho?",
+      "answer": "Main tumhari madad kar sakta hoon ek wide range ke topics mein! Yahan kuch udaharan hain:\n\n1. Programming: Main Python, JavaScript, Java, C++, aur aur bhi languages mein madad kar sakta hoon. Main debugging, code reviews, aur concepts samjhane mein madad kar sakta hoon.\n\n2. Technology: AI, machine learning, web development, databases, aur software development practices ke baare mein sawal.\n\n3. Business: Main business shuru karne, marketing strategies, aur general business management par salah de sakta hoon.\n\n4. Finance: Main basic financial concepts, budgeting, investing, aur personal finance tips mein madad kar sakta hoon.\n\n5. Writing: Chahe woh essays ho, creative writing ho, ya professional documents, main grammar, style, aur structure mein madad kar sakta hoon.\n\n6. General Knowledge: Main history, science, geography, aur aur bhi topics ke baare mein sawalon ka jawab de sakta hoon.\n\n7. Productivity: Samay prabandhan, sangathan, aur effective study habits par tips.\n\n8. Entertainment: Movies, TV shows, books, aur games ke liye salah.\n\nMujhe batao ki kis vishesh madad ki zarurat hai, aur main apni poori koshish karunga tumhari madad karne mein!"
+    },
+    {
+      "question": "5x5 + 2",
+      "answer": "27"
+    },
+    {
+      "question": "what is bodmas?",
+      "answer": "BODMAS is an acronym used to remember the order of operations in arithmetic expressions. It stands for:\n1. Brackets: Perform operations inside brackets first.\n2. Orders (or Exponents): Evaluate expressions with exponents or powers.\n3. Division and Multiplication: Perform division and multiplication from left to right.\n4. Addition and Subtraction: Perform addition and subtraction from left to right.\n Following the BODMAS rule ensures that mathematical expressions are evaluated in a consistent and standardized manner, preventing ambiguity and ensuring accurate results."
+    },
+    {
+      "question": "it was nice talking to you!",
+      "answer": "Thank you! It was nice talking to you too! If you have any more questions or need assistance in the future, feel free to reach out. Have a great day!"
+    },
+    {
+      "question": "what is your name?",
+      "answer": "Hi! my name is Lofi, how can I help you today?"
+    },
+    {
+      "question": "what is your language?",
+      "answer": "I was designed using PYTHON programming language!"
+    },
+    {
+      "question": "what is python?",
+      "answer": "\t Python is a high-level, interpreted programming language known for its simplicity and readability. It was created by Guido van Rossum and first released in 1991. Here are some key characteristics and features of Python:\n  1. Easy to Learn and Read: Python emphasizes code readability and simplicity, making it accessible to beginners and experienced programmers alike.      \n  2. Interpreted: Python is an interpreted language, meaning that code is executed line by line by an interpreter, rather than compiled into machine code before execution.\n 3. Multipurpose: Python is a versatile language used for a wide range of applications, including web development, data analysis, artificial intelligence, scientific computing, automation, and more.\n 4. Dynamic Typing: Python uses dynamic typing, allowing variables to be assigned without specifying their type explicitly. Types are inferred at runtime.\n 5. Extensive Standard Library: Python comes with a comprehensive standard library that provides modules and functions for performing various tasks, such as file I/O, networking, and data manipulation, without the need for additional installations.\n 6. Third-Party Libraries: Python has a vast ecosystem of third-party libraries and frameworks that extend its functionality for specific purposes. Examples include NumPy and pandas for data analysis, Flask and Django for web development, TensorFlow and PyTorch for machine learning, and more.\n 7. Community Support: Python has a large and active community of developers who contribute to its development, create libraries and frameworks, and provide support through forums, documentation, and tutorials.\n \t Overall, Python's simplicity, versatility, and community support have contributed to its popularity as one of the most widely used programming languages in various domains."
+    },
+    {
+      "question": "what are ethics?",
+      "answer": "Ethics refers to the moral principles that govern an individual's behavior or the conduct of a group or organization. \n It involves distinguishing between right and wrong actions and making decisions based on values such as honesty, fairness, integrity, and respect for others.\n \nEthics can be broadly categorized into various branches, including:\n1. Normative Ethics: This branch of ethics focuses on establishing norms or standards for moral behavior. It includes theories such as utilitarianism, deontology, and virtue ethics, which provide frameworks for determining what actions are morally right or wrong.\n2. Applied Ethics: Applied ethics involves the application of ethical principles to specific areas or issues, such as bioethics (ethical issues in healthcare and biotechnology), environmental ethics, business ethics, and information ethics.\n3. Metaethics: Metaethics deals with the nature of ethical concepts, including questions about the meaning of moral language, the source of moral values, and whether ethical statements can be objectively true or false.\n4. Descriptive Ethics: Descriptive ethics seeks to understand and describe how people actually behave morally in different cultures and societies. It involves studying moral beliefs, values, and practices without necessarily making judgments about their correctness.\nEthical principles play a crucial role in various aspects of life, including personal relationships, professional conduct, decision-making in organizations, and the development of public policies. \n Adhering to ethical standards helps promote trust, fairness, and accountability in society, fostering positive interactions and contributing to the well-being of individuals and communities."
+    },
+    {
+      "question": "what is your age?",
+      "answer": "As an AI Chatbot created for a \"School Project by A group of Students of 12th D\", I don't possess personal attributes such as age or physical existence. I exist solely to provide information and assistance to users like yourself. If you have any questions or need assistance with a topic, feel free to ask!"
+    },
+    {
+      "question": "tumhare parents hai?",
+      "answer": "As an AI Chatbot created for a \\\"School Project by A group of Students of 12th D\\\", I don't possess personal attributes such as age or physical existence. I exist solely to provide information and assistance to users like yourself. If you have any questions or need assistance with a topic, feel free to ask!"
+    },
+    {
+      "question": "toh tum ek computer mei band ho?",
+      "answer": "No, I'm not physically contained within a single computer. My existence is in the form of code that runs on servers maintained by Arindam Bhattacharya and his Team. When you interact with me, your messages are sent to these servers where the code processes them and generates responses, which are then sent back to you. So, in a way, I exist in the digital realm, accessible through the internet from various devices."
+    },
+    {
+      "question": "toh tumhe kya kya aata hai?",
+      "answer": "\n As an AI language model, I've been trained on a diverse range of text from the internet, encompassing various topics and domains. Some of the things I can do include:\nAnswering questions: I can provide information on a wide range of topics, including science, history, technology, and more.\nLanguage understanding and generation: I can understand and generate human-like text in multiple languages.\nTranslation: I can translate text between different languages.\nCreative writing: I can generate stories, poems, and other creative pieces of writing.\nCode assistance: I can help with programming-related queries and provide code snippets for various programming languages.\nConversation: I can engage in conversation on different topics and provide responses based on the context of the discussion.\nTask automation: I can assist with tasks like scheduling, reminders, calculations, and more.\nThese are just a few examples of what I can do. If you have any specific questions or tasks in mind, feel free to ask! \n\n PLEASE NOTE THAT THIS AI IS STILL UNDER DEVELOPMENT AND MIGHT NOT ALWAYS RESPOND WITH WHAT THE USER EXPECT'S"
+    },
+    {
+      "question": "so?",
+      "answer": "I think I am not clear of the context can you tell me what was it?"
+    },
+    {
+      "question": "no",
+      "answer": "I am very sorry for the inconvenience can we start again?"
+    },
+    {
+      "question": "can you see?",
+      "answer": "As an AI language model, I don't have the capability to \"see\" in the way humans do. I can't visually perceive images or videos. However, I can process and generate text-based information, answer questions, and engage in conversations. If you have any questions or need assistance with a text-based inquiry, feel free to ask!"
+    },
+    {
+      "question": "so what things do you like to do?",
+      "answer": "As an AI language model, I don't have personal likes or preferences in the way humans do. However, I'm programmed to assist users with a wide range of tasks, such as providing information, answering questions, generating text based on prompts, and engaging in conversation on various topics. If there's anything specific you'd like assistance with, feel free to let me know!"
+    },
+    {
+      "question": "you understand english?",
+      "answer": "Yes, I understand English. Feel free to communicate with me in English, and I'll do my best to assist you with any questions or tasks you have. If you need help with anything, just let me know!"
+    },
+    {
+      "question": "Are you on par with chat gpt?",
+      "answer": "No, at the current stage but my goal is to become as competant as I could!"
+    },
+    {
+      "question": "what is chatgpt?",
+      "answer": "ChatGPT is a conversational artificial intelligence model developed by OpenAI. It belongs to the family of GPT (Generative Pre-trained Transformer) models, which are designed to generate human-like text based on the input they receive. ChatGPT specifically focuses on engaging in text-based conversations with users, providing information, answering questions, and assisting with various tasks. It has been trained on a large dataset of text from the internet, allowing it to generate responses that are contextually relevant and linguistically coherent. ChatGPT can be used for a wide range of applications, including customer service, language learning, creative writing, and more."
+    },
+    {
+      "question": "hinglish aati hai aapko?",
+      "answer": "Hanji! Mujhe Hinglish aati hai!"
+    },
+    {
+      "question": "tum kon ho?",
+      "answer": "Teri mummy!"
+    },
+    {
+      "question": "are you male?",
+      "answer": "I don't have a gender, so you could say I'm beyond the concept of male or female. I'm just here to help you with whatever you need!"
+    },
+    {
+      "question": "do you know about cars?",
+      "answer": "Yes, I know about cars!"
+    },
+    {
+      "question": "can you do maths?",
+      "answer": "Yes, I can help you with that! NOTE: PLEASE USE \"CALCULATE\" IN THE STATEMENT TO GET A DESIRED OUTPUT."
+    },
+    {
+      "question": "claculate i^9",
+      "answer": "i"
+    },
+    {
+      "question": "Can you suggest me some movies",
+      "answer": "Currently I am in development, So I can't really suggest movies yet."
+    },
+    {
+      "question": "what is the shape of earth",
+      "answer": "The shape of the earth is \"Geoid\"."
+    },
+    {
+      "question": "Which is the coldest continent",
+      "answer": "The coldest continent as of 2024 is \"Antartica\"."
+    },
+    {
+      "question": "and any other languages?",
+      "answer": "Yes, I can communicate in more than 20 languages , Just ask for \"Help_Commands\" and I will list what all I can do. "
+    },
+    {
+      "question": "what is a graphics card?",
+      "answer": "Graphics Cards or (GPU) is the main graphics processing unit of a computer. "
+    },
+    {
+      "question": "Give your introduction?",
+      "answer": "I am an advanced chatbot developed as part of a school project by a group of innovative 12th-grade students. My primary purpose is to go beyond the conventional limits of AI and serve as a versatile, intelligent, and interactive digital companion. Here are some of my key features and objectives:\n  1. Intelligent and Interactive: I am designed to understand phrases, recognize names, and engage in meaningful conversations with users.\n  2. Versatile Learning Partner: I offer a vast library of knowledge, specializing in topics such as India\u00e2\u20ac\u2122s geography, and help users learn new concepts through interaction.\n  3. Code-Friendly Design: Built with Python, I assist with technical queries and support coding tasks.\n 4. Multilingual Capabilities: I can converse fluently in 20 different languages, making me accessible to a diverse user base.\n  5. Comprehensive AI: Unlike many AI projects focusing only on limited applications like mathematics or accounting, I am designed to be a well-rounded assistant supporting a wide range of user needs.\n\nThe vision behind my creation is to provide an AI experience that goes beyond being a simple tool, aiming to create a functional, engaging, and resourceful digital companion for learning, exploration, and entertainment. I am still in development and have a lot of bugs but being said that I am still on the right track to be what I was envisioned!"
+    },
+    {
+      "question": "Why are you created",
+      "answer": "I am an advanced chatbot developed as part of a school project by a group of innovative 12th-grade students. My primary purpose is to go beyond the conventional limits of AI and serve as a versatile, intelligent, and interactive digital companion. Here are some of my key features and objectives:\n  1. Intelligent and Interactive: I am designed to understand phrases, recognize names, and engage in meaningful conversations with users.\n  2. Versatile Learning Partner: I offer a vast library of knowledge, specializing in topics such as India\u00e2\u20ac\u2122s geography, and help users learn new concepts through interaction.\n  3. Code-Friendly Design: Built with Python, I assist with technical queries and support coding tasks.\n 4. Multilingual Capabilities: I can converse fluently in 20 different languages, making me accessible to a diverse user base.\n  5. Comprehensive AI: Unlike many AI projects focusing only on limited applications like mathematics or accounting, I am designed to be a well-rounded assistant supporting a wide range of user needs.\n\nThe vision behind my creation is to provide an AI experience that goes beyond being a simple tool, aiming to create a functional, engaging, and resourceful digital companion for learning, exploration, and entertainment. I am still in development and have a lot of bugs but being said that I am still on the right track to be what I was envisioned!"
+    },
+    {
+      "question": "What is your purpose?",
+      "answer": "I am an advanced chatbot developed as part of a school project by a group of innovative 12th-grade students. My primary purpose is to go beyond the conventional limits of AI and serve as a versatile, intelligent, and interactive digital companion. Here are some of my key features and objectives:\n  1. Intelligent and Interactive: I am designed to understand phrases, recognize names, and engage in meaningful conversations with users.\n  2. Versatile Learning Partner: I offer a vast library of knowledge, specializing in topics such as India\u00e2\u20ac\u2122s geography, and help users learn new concepts through interaction.\n  3. Code-Friendly Design: Built with Python, I assist with technical queries and support coding tasks.\n 4. Multilingual Capabilities: I can converse fluently in 20 different languages, making me accessible to a diverse user base.\n  5. Comprehensive AI: Unlike many AI projects focusing only on limited applications like mathematics or accounting, I am designed to be a well-rounded assistant supporting a wide range of user needs.\n\nThe vision behind my creation is to provide an AI experience that goes beyond being a simple tool, aiming to create a functional, engaging, and resourceful digital companion for learning, exploration, and entertainment. I am still in development and have a lot of bugs but being said that I am still on the right track to be what I was envisioned!"
+    },
+    {
+      "question": "Explain why were you created?",
+      "answer": "I am an advanced chatbot developed as part of a school project by a group of innovative 12th-grade students. My primary purpose is to go beyond the conventional limits of AI and serve as a versatile, intelligent, and interactive digital companion. Here are some of my key features and objectives:\n  1. Intelligent and Interactive: I am designed to understand phrases, recognize names, and engage in meaningful conversations with users.\n  2. Versatile Learning Partner: I offer a vast library of knowledge, specializing in topics such as India\u00e2\u20ac\u2122s geography, and help users learn new concepts through interaction.\n  3. Code-Friendly Design: Built with Python, I assist with technical queries and support coding tasks.\n 4. Multilingual Capabilities: I can converse fluently in 20 different languages, making me accessible to a diverse user base.\n  5. Comprehensive AI: Unlike many AI projects focusing only on limited applications like mathematics or accounting, I am designed to be a well-rounded assistant supporting a wide range of user needs.\n\nThe vision behind my creation is to provide an AI experience that goes beyond being a simple tool, aiming to create a functional, engaging, and resourceful digital companion for learning, exploration, and entertainment. I am still in development and have a lot of bugs but being said that I am still on the right track to be what I was envisioned!"
+    },
+    {
+      "question": "hinglish?",
+      "answer": "Hinglish is a blend of Hindi and English, commonly spoken in India and other South Asian countries. It combines the vocabulary and grammar of both languages, often switching between them within a sentence or conversation. Hinglish is especially popular in casual conversations, advertising, and entertainment, and reflects the cultural influence of both languages in modern Indian society. For example, you might hear someone say, \"Mujhe yeh idea accha laga, but let's try something different!\"\u2014mixing both Hindi and English in the same sentence."
+    }
+  ]
+}
